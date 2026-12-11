@@ -4,12 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F7F2E9">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/ikon/ikon-192.png">
+<link rel="apple-touch-icon" href="/ikon/apple-touch-icon.png">
 <title>SiagaKu · Info gunung api untuk tempat Anda</title>
 <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="/css/app.css">
 </head>
 <body>
 <div id="demo-banner" class="demo-banner" hidden><b>MODE DEMO</b> · data contoh dari dokumentasi MAGMA API, bukan status terkini. Status resmi: magma.esdm.go.id</div>
+
+<div id="offline-banner" class="offline-banner" role="status" hidden></div>
 
 <header class="topbar">
   <a href="#/" class="brand" aria-label="SiagaKu, ke beranda">

@@ -22,7 +22,20 @@ LAYER = {  # nama di SiagaKu -> nama layer resmi (dikutip dari pesan panitia)
     "gerakan-tanah": ("pmbgi:zkgt_indonesia", "Zona Kerentanan Gerakan Tanah"),
     "gempa": ("pmbgi:krb_gempa_bumi_indonesia", "KRB Gempa Bumi"),
     "tsunami": ("pmbgi:krb_tsunami_indonesia", "KRB Tsunami"),
+    "prakiraan": (None, "Prakiraan Gerakan Tanah bulan ini"),  # nama layer bergantung bulan, lihat nama_resmi()
 }
+
+
+def bulan_ini():
+    t = time.localtime()
+    return t.tm_year, t.tm_mon
+
+
+def nama_resmi(nama: str, bulan=None) -> str:
+    if nama == "prakiraan":
+        y, m = bulan or bulan_ini()
+        return f"pmbgi:prakiraan_{y}_{m:02d}"  # format dari panitia: tahun 4 digit, bulan 2 digit
+    return LAYER[nama][0]
 ZMIN, ZMAX = 5, 15
 TTL = 24 * 3600
 BATAS_PER_JAM = 600
@@ -78,14 +91,15 @@ async def _minta(path: Path, params: dict):
 
 
 async def tile(nama: str, z: int, x: int, y: int):
-    lyr = LAYER[nama][0]
+    lyr = nama_resmi(nama)
     p = dict(service="WMS", request="GetMap", version="1.1.1", layers=lyr, styles="", format="image/png",
              transparent="true", width=256, height=256, srs="EPSG:3857", bbox=_bbox(z, x, y))
-    return await _ambil(DIR / nama / str(z) / str(x) / f"{y}.png", p)
+    sub = nama + ("_%d_%02d" % bulan_ini() if nama == "prakiraan" else "")
+    return await _ambil(DIR / sub / str(z) / str(x) / f"{y}.png", p)
 
 
 async def legenda(nama: str):
-    p = dict(service="WMS", request="GetLegendGraphic", version="1.1.1", layer=LAYER[nama][0], format="image/png")
+    p = dict(service="WMS", request="GetLegendGraphic", version="1.1.1", layer=nama_resmi(nama), format="image/png")
     return await _ambil(DIR / nama / "legenda.png", p)
 
 
@@ -106,16 +120,38 @@ def _piksel(lat: float, lon: float, z: int = 15):
     return z, tx, ty, int((fx - tx) * 256), int((fy - ty) * 256)
 
 
-async def info_titik(nama: str, lat: float, lon: float):
+def _urai_teks(teks: str):
+    """Urai keluaran GetFeatureInfo text/plain GeoServer: blok 'kunci = nilai' dipisah garis '---'."""
+    hasil, cur = [], None
+    for baris in teks.splitlines():
+        if baris.startswith("Results for FeatureType"):
+            continue
+        if baris.startswith("---"):
+            if cur:
+                hasil.append(cur)
+            cur = {}
+            continue
+        if cur is not None and " = " in baris:
+            k, v = baris.split(" = ", 1)
+            v = v.strip()
+            if k.strip() == "geom":
+                continue
+            cur[k.strip()] = None if v == "null" else int(v) if v.lstrip("-").isdigit() and not v.startswith("0") else v
+    if cur:
+        hasil.append(cur)
+    return hasil
+
+
+async def info_titik(nama: str, lat: float, lon: float, bulan=None):
     """Kembalikan (daftar properties, fetched_at) atau (None, None) bila gagal."""
-    kunci = (nama, round(lat, 4), round(lon, 4))
+    kunci = (nama, bulan, round(lat, 4), round(lon, 4))
     if kunci in _info and time.time() - _info[kunci][1] < TTL:
         return _info[kunci]
     z, tx, ty, i, j = _piksel(lat, lon)
-    lyr = LAYER[nama][0]
+    lyr = nama_resmi(nama, bulan)
     p = dict(service="WMS", request="GetFeatureInfo", version="1.1.1", layers=lyr, query_layers=lyr, styles="",
              srs="EPSG:3857", bbox=_bbox(z, tx, ty), width=256, height=256, x=i, y=j,
-             info_format="application/json", feature_count=10)
+             info_format="text/plain", feature_count=10)  # JSON ikut mengirim geometri (MB); teks hanya atribut
     async with _antre:
         if not _boleh_minta():
             return None, None
@@ -124,8 +160,8 @@ async def info_titik(nama: str, lat: float, lon: float):
                 r = await c.get(URL, params=p)
             if r.status_code != 200:
                 return None, None
-            props = [f.get("properties") or {} for f in r.json().get("features", [])]
-        except (httpx.HTTPError, ValueError):
+            props = _urai_teks(r.text)
+        except httpx.HTTPError:
             return None, None
     if len(_info) > 2000:
         _info.clear()

@@ -159,6 +159,54 @@ async def zona_resmi(lat: float, lon: float):
     }
 
 
+BULAN = ["", "Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"]
+
+
+def _teks(t):
+    """Keterangan di data sumber kadang terpotong dan diakhiri '*'. Tandai, jangan dilengkapi."""
+    if not t:
+        return None, False
+    t = str(t).strip()
+    return (t[:-1].rstrip() + "…", True) if t.endswith("*") else (t, False)
+
+
+async def geologi_resmi(lat: float, lon: float):
+    """Gerakan tanah (ZKGT + prakiraan bulan ini), KRB gempa bumi, KRB tsunami di satu titik,
+    dari WMS publik PVMBG. Atribut dikutip apa adanya; tidak ada skor atau gabungan buatan aplikasi."""
+    import asyncio
+    from . import wms
+    y, m = wms.bulan_ini()
+    (zk, t1), (pk, t2), (gb, t3), (ts, t4) = await asyncio.gather(
+        wms.info_titik("gerakan-tanah", lat, lon), wms.info_titik("prakiraan", lat, lon, (y, m)),
+        wms.info_titik("gempa", lat, lon), wms.info_titik("tsunami", lat, lon))
+    bulan_dipakai = (y, m)
+    if pk is not None and not pk:  # layer bulan ini kosong/belum terbit: coba bulan lalu, dan katakan begitu
+        py, pm = (y, m - 1) if m > 1 else (y - 1, 12)
+        pk2, t2b = await wms.info_titik("prakiraan", lat, lon, (py, pm))
+        if pk2:
+            pk, t2, bulan_dipakai = pk2, t2b, (py, pm)
+
+    def satu(lst):
+        return lst[0] if lst else None
+
+    z, p, g, t = satu(zk), satu(pk), satu(gb), satu(ts)
+    def ket(x, k="keterangan"):
+        teks, potong = _teks(x.get(k)) if x else (None, False)
+        return {"keterangan": teks, "terpotong": potong}
+    waktu = [x for x in (t1, t2, t3, t4) if x]
+    return {
+        "tersedia": any(x is not None for x in (zk, pk, gb, ts)),
+        "prakiraan": {"bulan": f"{BULAN[bulan_dipakai[1]]} {bulan_dipakai[0]}", "bulan_ini": bulan_dipakai == (y, m),
+                      "tingkat": p.get("zona_perki"), "wilayah": p.get("wilayah")} if p and p.get("zona_perki") else None,
+        "gerakan_tanah": {"tingkat": z.get("unsur"), "tahun_peta": z.get("tahun"), **ket(z)} if z else None,
+        "gempa": {"kelas": g.get("kelas"), **ket(g, "namobj")} if g else None,
+        "tsunami": {"kelas": t.get("unsur"), "tahun_peta": t.get("tahun"), **ket(t)} if t else None,
+        "gagal": [n for n, v in (("gerakan tanah", zk), ("prakiraan", pk), ("gempa", gb), ("tsunami", ts)) if v is None],
+        "sumber": "MAGMA Indonesia, PVMBG — layanan peta WMS publik (zkgt_indonesia, prakiraan bulanan, krb_gempa_bumi_indonesia, krb_tsunami_indonesia)",
+        "diambil": time.strftime("%Y-%m-%d %H:%M", time.localtime(max(waktu))) if waktu else None,
+    }
+
+
 async def cek_titik(lat: float, lon: float):
     key = f"loc:{lat:.3f},{lon:.3f}"
     cached, cat = store.get(key)

@@ -4,6 +4,7 @@ Jalankan dari folder siagaku/:
     python -m uvicorn backend.app:app --port 8000
 """
 import logging
+import mimetypes
 import os
 import time
 from collections import defaultdict, deque
@@ -19,6 +20,8 @@ from fastapi.responses import FileResponse, JSONResponse, Response  # noqa: E402
 from fastapi.staticfiles import StaticFiles  # noqa: E402
 
 from . import domain, magma, store, sync, wms  # noqa: E402
+
+mimetypes.add_type("application/manifest+json", ".webmanifest")
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(levelname)s %(message)s")
 ROOT = Path(__file__).parent.parent
@@ -42,11 +45,12 @@ app = FastAPI(title="SiagaKu", docs_url=None, redoc_url=None, openapi_url=None, 
 CSP = (
     "default-src 'self'; "
     "img-src 'self' data: https://*.tile.openstreetmap.org https://magma.esdm.go.id; "
-    "style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; "
+    "style-src 'self' 'unsafe-inline'; script-src 'self'; "
+    "connect-src 'self' https://*.tile.openstreetmap.org https://magma.esdm.go.id; "
     "frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
 )
 RATE = defaultdict(deque)
-RATE_LIMITED = ("/api/cek-titik", "/api/arah-ungsi")
+RATE_LIMITED = ("/api/cek-titik", "/api/arah-ungsi", "/api/geologi-titik")
 RATE_PER_MIN = int(os.getenv("RATE_PER_MIN", "30"))
 
 
@@ -111,6 +115,11 @@ async def api_cek_titik(lat: float = Query(..., **LAT), lon: float = Query(..., 
         raise HTTPException(503, f"Data zona belum bisa diambil: {e}")
     except Exception:
         raise HTTPException(503, "Data zona belum bisa diambil. Coba lagi nanti atau buka magma.esdm.go.id")
+
+
+@app.get("/api/geologi-titik")
+async def api_geologi_titik(lat: float = Query(..., **LAT), lon: float = Query(..., **LON)):
+    return await domain.geologi_resmi(lat, lon)
 
 
 @app.get("/api/arah-ungsi")

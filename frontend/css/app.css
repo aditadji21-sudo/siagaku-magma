@@ -271,3 +271,20 @@ a{text-underline-offset:.18em}
   .topbar nav a{padding:8px 7px;font-size:13px;white-space:nowrap}
 }
 
+
+/* bahaya geologi lain */
+.prakiraan{border:1px solid var(--rule);border-radius:12px;padding:12px 14px;margin-bottom:12px;background:var(--paper)}
+.prakiraan .prak-v{font:600 22px/1.25 var(--serif);margin:4px 0}
+.prakiraan.t-tinggi{background:#FBE3DC;border-color:#EBB4A3}
+.prakiraan.t-menengah{background:#FBF0D6;border-color:#E8CF94}
+.geo-list2{list-style:none;margin:0;padding:0}
+.geo-list2 li{padding:10px 0;border-top:1px solid var(--rule)}
+.geo-list2 li:first-child{border-top:0}
+.geo-h{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.geo-h b{text-align:right}
+.geo-list2 p{margin:4px 0 0;font-size:14.5px}
+
+/* offline */
+.offline-banner{background:#3A332C;color:#F7F2E9;font-size:14px;padding:9px 14px;text-align:center}
+.side-menu a small{white-space:nowrap}
+.side-menu a{display:flex;gap:8px;align-items:baseline}

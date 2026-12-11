@@ -87,3 +87,27 @@ def test_lokasi_terdekat_urut_jarak():
     j = [f["properties"]["jarak_km"] for f in a["lokasi_terdekat"]]
     assert j == sorted(j) and j
     assert "bukan jarak tempuh" in a["jarak_label"]
+
+
+def test_urai_featureinfo_teks():
+    from backend import wms
+    teks = """Results for FeatureType 'pmbgi:prakiraan_2026_12':
+--------------------------------------------
+objectid = 112386
+unsur = Menengah
+keterangan = Daerah ... Gerakan tanah l*
+zona = 003
+zona_perki = Tinggi
+tim = null
+geom = [GEOMETRY (MultiPolygon) with 89390 points]
+--------------------------------------------
+"""
+    p = wms._urai_teks(teks)
+    assert p == [{"objectid": 112386, "unsur": "Menengah", "keterangan": "Daerah ... Gerakan tanah l*",
+                  "zona": "003", "zona_perki": "Tinggi", "tim": None}]
+
+
+def test_teks_terpotong_ditandai_tidak_dilengkapi():
+    t, potong = domain._teks("Gerakan tanah l*")
+    assert potong and t == "Gerakan tanah l…"
+    assert domain._teks("lengkap.") == ("lengkap.", False)
