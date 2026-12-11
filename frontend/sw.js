@@ -4,7 +4,7 @@
      supaya aplikasi menampilkan label "data tersimpan per ..." (Ket. Teknis 8.4).
    - Tile peta: hanya tile yang pernah dilihat pengguna (tidak ada unduh massal; sesuai kebijakan
      tile OpenStreetMap dan arahan panitia soal WMS). */
-const V = "v7";
+const V = "v8";
 const SHELL = `siagaku-shell-${V}`, DATA = `siagaku-data-${V}`, TILE = `siagaku-tile-${V}`;
 const ASET = ["/", "/css/app.css", "/js/app.js", "/vendor/leaflet/leaflet.css", "/vendor/leaflet/leaflet.js",
   "/vendor/leaflet/images/marker-icon.png", "/vendor/leaflet/images/marker-icon-2x.png", "/vendor/leaflet/images/marker-shadow.png",
@@ -71,7 +71,7 @@ self.addEventListener("fetch", (e) => {
   const lokal = url.origin === location.origin;
   if (lokal && url.pathname.startsWith("/api/wms/")) return e.respondWith(tileCacheFirst(req));
   if (lokal && url.pathname.startsWith("/api/")) return e.respondWith(dataNetworkFirst(req));
-  if (/\.tile\.openstreetmap\.org$/.test(url.hostname) || url.hostname === "magma.esdm.go.id" && url.pathname.startsWith("/storage/"))
+  if (/\.tile\.openstreetmap\.org$/.test(url.hostname) || url.hostname === "magma.esdm.go.id" && url.pathname.startsWith("/storage/") || url.hostname === "vsi.esdm.go.id" && url.pathname.startsWith("/data/api/files/"))
     return e.respondWith(tileCacheFirst(req));
   if (!lokal) return;
   if (req.mode === "navigate") return e.respondWith(shellNetworkFirst(req, url.pathname.startsWith("/papan/") ? "/papan.html" : "/"));

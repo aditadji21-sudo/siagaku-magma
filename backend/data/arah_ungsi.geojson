@@ -2,7 +2,10 @@
  "type": "FeatureCollection",
  "metadata": {
   "status": "HASIL DIGITASI OTOMATIS, BELUM DIPERIKSA TIM",
-  "gunung": "SMR",
+  "gunung": [
+   "SMR",
+   "LWK"
+  ],
   "catatan": "Hanya simbol yang tercantum di peta resmi. Tidak ada titik tambahan. Wajib dicek 2 orang terhadap gambar asli sebelum submit."
  },
  "features": [
@@ -1463,6 +1466,719 @@
     },
     "arah_derajat": 0,
     "catatan": "panah terpotong garis jalan, digabung manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.746265,
+     -8.505066
+    ]
+   },
+   "properties": {
+    "id": "LWK-01",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     1093,
+     400
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 259
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.718603,
+     -8.50666
+    ]
+   },
+   "properties": {
+    "id": "LWK-02",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     375,
+     442
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.739964,
+     -8.509285
+    ]
+   },
+   "properties": {
+    "id": "LWK-03",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     930,
+     510
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 236
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.738374,
+     -8.51296
+    ]
+   },
+   "properties": {
+    "id": "LWK-04",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     888,
+     606
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 327
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.723904,
+     -8.513611
+    ]
+   },
+   "properties": {
+    "id": "LWK-05",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     512,
+     623
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 325
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.730625,
+     -8.517194
+    ]
+   },
+   "properties": {
+    "id": "LWK-06",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     687,
+     717
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 329
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.828473,
+     -8.518137
+    ]
+   },
+   "properties": {
+    "id": "LWK-07",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     3229,
+     741
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 133
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.720159,
+     -8.520957
+    ]
+   },
+   "properties": {
+    "id": "LWK-08",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     415,
+     815
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 242
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.832907,
+     -8.523118
+    ]
+   },
+   "properties": {
+    "id": "LWK-09",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     3344,
+     871
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 144
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.711652,
+     -8.5251
+    ]
+   },
+   "properties": {
+    "id": "LWK-10",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     194,
+     923
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.836083,
+     -8.528242
+    ]
+   },
+   "properties": {
+    "id": "LWK-11",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     3427,
+     1005
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.714589,
+     -8.531284
+    ]
+   },
+   "properties": {
+    "id": "LWK-12",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     270,
+     1084
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 358,
+    "catatan": "arah dibalik manual setelah cek visual (ujung panah hampir sama lebar)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.721071,
+     -8.543168
+    ]
+   },
+   "properties": {
+    "id": "LWK-13",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     439,
+     1394
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 328
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.724797,
+     -8.547866
+    ]
+   },
+   "properties": {
+    "id": "LWK-14",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     536,
+     1517
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 12
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.725351,
+     -8.550004
+    ]
+   },
+   "properties": {
+    "id": "LWK-15",
+    "jenis": "pos",
+    "nama": "Pos Pengamatan Gunungapi",
+    "px": [
+     550,
+     1573
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.836783,
+     -8.576019
+    ]
+   },
+   "properties": {
+    "id": "LWK-16",
+    "jenis": "puskesmas",
+    "nama": "Pusat Kesehatan Masyarakat",
+    "px": [
+     3445,
+     2252
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.82057,
+     -8.590374
+    ]
+   },
+   "properties": {
+    "id": "LWK-17",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     3024,
+     2626
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.818268,
+     -8.590838
+    ]
+   },
+   "properties": {
+    "id": "LWK-18",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     2964,
+     2638
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 109
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.74809,
+     -8.60461
+    ]
+   },
+   "properties": {
+    "id": "LWK-19",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1141,
+     2998
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.783566,
+     -8.604748
+    ]
+   },
+   "properties": {
+    "id": "LWK-20",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     2062,
+     3002
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 240
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.770339,
+     -8.606583
+    ]
+   },
+   "properties": {
+    "id": "LWK-21",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     1719,
+     3049
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 281
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.737847,
+     -8.606737
+    ]
+   },
+   "properties": {
+    "id": "LWK-22",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     875,
+     3053
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.740021,
+     -8.607074
+    ]
+   },
+   "properties": {
+    "id": "LWK-23",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     931,
+     3062
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 267
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.745607,
+     -8.607388
+    ]
+   },
+   "properties": {
+    "id": "LWK-24",
+    "jenis": "arah",
+    "nama": "Arah Penyelamatan Diri",
+    "px": [
+     1076,
+     3070
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2009,
+     "url": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi dari sudut bingkai peta yang tercetak (08°30'00\"–08°37'30\" LS, 122°42'30\"–122°50'45\" BT; ±4,2 m/piksel); arah = sumbu utama simbol, sisi terlebar = kepala panah, semua arah dicek visual",
+     "akurasi": "perkiraan ±30 m; dicek: kawah Lewotobi Laki-laki di peta berjarak ±120 m dari koordinat MAGMA",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 94
    }
   }
  ]

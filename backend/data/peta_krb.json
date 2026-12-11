@@ -8,15 +8,37 @@
    "halaman": "https://magma.esdm.go.id/volcano/krb-map-download",
    "diakses": "2026-12-11",
    "memuat_info_pengungsian": true,
-   "ukuran_px": [1825, 2560],
+   "ukuran_px": [
+    1825,
+    2560
+   ],
    "overlay": {
-    "crop_px": [92, 127, 1640, 1499],
-    "bounds": [[-8.29027, 112.96486], [-8.14534, 113.12401]],
+    "crop_px": [
+     92,
+     127,
+     1640,
+     1499
+    ],
+    "bounds": [
+     [
+      -8.29027,
+      112.96486
+     ],
+     [
+      -8.14534,
+      113.12401
+     ]
+    ],
     "metode": "Georeferensi dari grid UTM yang tercetak di peta (WGS84 UTM 49S): tick 720.000/725.000/730.000 mE dan 9.095.000/9.090.000/9.085.000 mN, dideteksi per piksel (467,5 px = 5 km). Gambar tidak diubah, hanya ditumpangkan.",
     "akurasi": "perkiraan; selisih posisi bisa puluhan meter (resolusi ±11 m/piksel dan rotasi grid ±0,27°)",
     "diperiksa_oleh": []
    },
-   "legenda_crop_px": [70, 2158, 530, 138],
+   "legenda_crop_px": [
+    70,
+    2158,
+    530,
+    138
+   ],
    "legenda_pengungsian": [
     "Lokasi Pengungsian",
     "Arah Pengungsian",
@@ -24,6 +46,55 @@
     "Pos Pengamatan",
     "Puskesmas"
    ]
+  }
+ ],
+ "LWK": [
+  {
+   "judul": "Peta Kawasan Rawan Bencana Gunungapi Lewotobi Laki-laki - Perempuan, Provinsi Nusa Tenggara Timur",
+   "penerbit": "Badan Geologi",
+   "tahun": 2009,
+   "url_gambar": "https://vsi.esdm.go.id/data/api/files/9c32f293-9796-4a1d-9631-a41fe4a6a9ef",
+   "halaman": "https://magma.esdm.go.id/volcano/krb-map-download",
+   "diakses": "2026-12-11",
+   "memuat_info_pengungsian": true,
+   "ukuran_px": [
+    5710,
+    4085
+   ],
+   "overlay": {
+    "crop_px": [
+     108,
+     268,
+     3572,
+     3262
+    ],
+    "bounds": [
+     [
+      -8.625,
+      122.70833333333333
+     ],
+     [
+      -8.5,
+      122.84583333333333
+     ]
+    ],
+    "metode": "Georeferensi dari koordinat sudut bingkai peta yang tercetak (08°30'00\" dan 08°37'30\" LS, 122°42'30\" dan 122°50'45\" BT), bingkai dideteksi per piksel (3572 × 3262 px). Dicek dengan kawah Lewotobi Laki-laki dan Perempuan dari data MAGMA (selisih ±120 m). Gambar tidak diubah, hanya ditumpangkan.",
+    "akurasi": "perkiraan; selisih posisi bisa puluhan meter, cek ±120 m di kawah",
+    "diperiksa_oleh": []
+   },
+   "legenda_crop_px": [
+    3740,
+    1965,
+    430,
+    330
+   ],
+   "legenda_pengungsian": [
+    "Pos Pengamatan Gunungapi",
+    "Pusat Kesehatan Masyarakat",
+    "Lokasi Pengungsian",
+    "Arah Penyelamatan Diri"
+   ],
+   "catatan": "Peta terbit 2009, sebelum erupsi besar 2024. Kawasan rawan dan arahan pengungsian terbaru mengikuti PVMBG dan BPBD Flores Timur."
   }
  ]
 }

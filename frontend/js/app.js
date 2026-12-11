@@ -168,6 +168,7 @@
     svg.append(im);
     return svg;
   }
+  const namaPeta = (p) => p.judul.replace(/^Peta Kawasan Rawan Bencana Gunungapi /, "").replace(/, Provinsi.*$/, "");
   const overlayKrb = (m, p, opacity = 0.8) =>
     L.svgOverlay(svgCrop(p.url_gambar, p.ukuran_px, p.overlay.crop_px), p.overlay.bounds, { opacity, interactive: false }).addTo(m);
   function provPeta(p) {
@@ -256,6 +257,7 @@
     return [
       h("p", { style: "margin:0" }, "Menurut ", h("b", {}, `${p.judul} (${p.penerbit}, ${p.tahun})`), " ",
         infoBtn("Peta KRB resmi", provPeta(p), "Gambar asli tidak diubah, hanya ditempatkan di peta digital memakai grid koordinat yang tercetak di peta itu.")),
+      p.catatan ? h("p", { class: "warn", style: "margin:8px 0 0" }, p.catatan) : null,
       box,
       (r.arah_ungsi?.lokasi_terdekat || []).length ? h("div", { class: "near" },
         h("p", { class: "qlabel", style: "margin:0 0 6px" }, "Lokasi Pengungsian tercantum di peta, terdekat dari titik Anda (garis lurus, bukan jarak tempuh):"),
@@ -306,11 +308,16 @@
     const tempat = demo ? "" : [r.kab_kota, r.provinsi].filter(Boolean).join(", ");
     const tahuZona = zr || !demo;
     const judul = zUtama ? [istilah(zonaTeks), zUtama.gunung ? ` · ${zUtama.gunung}` : ""]
-      : tahuZona ? "Di luar KRB gunung api menurut peta PVMBG" : (g ? `Dekat Gunung ${g.nama}` : "Info untuk titik Anda");
+      : tahuZona ? "Tidak tercantum di peta vektor KRB PVMBG" : (g ? `Dekat Gunung ${g.nama}` : "Info untuk titik Anda");
     const rincianZona = zr && (zr.krb.length || zr.zona_rekomendasi.length) ? h("div", { class: "zona-rinci" },
       zr.krb.map((z) => h("div", {}, h("b", {}, `KRB ${KRB_ROMAWI[z.tingkat] || z.tingkat}`, KRB_JENIS[z.kode] ? ` (bahaya ${KRB_JENIS[z.kode]})` : ""), ` · ${z.keterangan}`)),
       zr.zona_rekomendasi.map((z) => h("div", {}, h("b", {}, `Di dalam Zona Rekomendasi Gunung ${z.gunung}`), ` (peta zona rekomendasi PVMBG ${z.tahun || ""}). Baca isi rekomendasinya di bawah.`)),
       h("div", { class: "calc" }, `Dikutip dari ${zr.sumber}, diambil ${zr.diambil}. `, infoBtn("Zona resmi di titik ini", { sumber: zr.sumber, penerbit: "MAGMA Indonesia, PVMBG", diambil: zr.diambil, metode: "atribut zona di titik ini (GetFeatureInfo), dikutip apa adanya" }))) : null;
+
+    // Peta vektor bisa tidak memuat semua kawasan yang tercetak di peta KRB (mis. lingkaran lontaran batu/hujan abu Lewotobi).
+    const catatanVektor = zr && !zr.krb.length ? h("p", { class: "warn", style: "margin:10px 0 0" },
+      "Peta vektor PVMBG tidak selalu memuat semua kawasan yang tercetak di peta KRB, misalnya lingkaran lontaran batu dan hujan abu. ",
+      r.peta_krb_titik?.length ? "Cocokkan dengan peta KRB resmi di bagian 2." : h("a", { href: g?.peta_krb_halaman || "https://magma.esdm.go.id/volcano/krb-map-download", target: "_blank", rel: "noopener" }, "Lihat peta KRB gunung ini di MAGMA")) : null;
 
     APP.replaceChildren(h("div", { class: "wrap" },
       h("div", { class: "print-only" }, h("b", {}, "Laporan Titik SiagaKu"), " · laporan rujukan, bukan dokumen resmi · dicetak ", new Date().toLocaleString("id-ID")),
@@ -322,9 +329,9 @@
           h("div", { class: "loc" }, `📍 ${lat.toFixed(4)}, ${lon.toFixed(4)}${tempat ? " · " + tempat : ""}`),
           h("h1", { id: "sum-h" }, judul),
           rincianZona ? null : h("p", { class: "muted", style: "margin:0" }, zUtama ? (zUtama.keterangan || "") : tahuZona ? "Ini bukan pernyataan bahwa lokasi aman." : "Layanan peta PVMBG tidak dapat dihubungi; zona belum bisa dicek."),
-          rincianZona),
+          rincianZona, catatanVektor),
         h("div", { class: "facts" },
-          h("div", { class: "fact" }, h("div", { class: "k" }, "Zona"), h("div", { class: "v" }, zUtama ? istilah(zonaTeks) : tahuZona ? "Di luar KRB" : "-"), h("div", { class: "s" }, zSumber)),
+          h("div", { class: "fact" }, h("div", { class: "k" }, "Zona"), h("div", { class: "v" }, zUtama ? istilah(zonaTeks) : tahuZona ? "Tidak tercantum" : "-"), h("div", { class: "s" }, zSumber)),
           h("div", { class: "fact" }, h("div", { class: "k" }, g ? `Gunung ${g.nama}` : "Gunung"), h("div", { class: "v" }, g ? lv(g.level, g.status) : "-"), h("div", { class: "s" }, g?.sejak ? `berlaku sejak ${g.sejak}` : "")),
           h("div", { class: "fact" }, h("div", { class: "k" }, "Jarak ke puncak"), h("div", { class: "v" }, r.jarak_km != null ? fmtKm(r.jarak_km) : "-"), h("div", { class: "s" }, "dihitung aplikasi, garis lurus")))),
 
@@ -548,19 +555,20 @@
       if (on) layer.addTo(m);
       return h("div", { class: "layer" }, h("label", {}, cb, h("span", {}, h("b", {}, judul), h("small", {}, ket))), prov);
     };
+    const krbItem = item("Peta KRB resmi (gambar)", peta.length ? peta.map((p) => `${namaPeta(p)} (${p.tahun})`).join(" · ") : "belum ada", L_krb, fokus, pk ? infoBtn("Peta KRB resmi", provPeta(pk)) : null);
     lapisanBox.replaceChildren(
       h("div", { class: "layer" }, h("label", {}, h("input", { type: "checkbox", checked: true, onchange: (e) => { e.target.checked ? L_gunung.addTo(m) : L_gunung.remove(); } }),
         h("span", {}, h("b", {}, "Gunung api & status hari ini"), h("small", { class: "legend-mini" }, [1, 2, 3, 4].map((l) => h("span", {}, h("i", { class: `dot l${l}` }), ["", "Normal", "Waspada", "Siaga", "Awas"][l]))))),
         infoBtn("Status gunung api", MAGMA_PROV)),
       item("Radius dari rekomendasi", `${radius.length} gunung · digambar aplikasi dari teks rekomendasi`, L_radius, false,
         infoBtn("Radius dari rekomendasi", { ...MAGMA_PROV, metode: "angka 'radius N km' diambil dari teks rekomendasi resmi; ketentuan sektor tidak digambar, baca kalimat aslinya" })),
-      item("Peta KRB resmi (gambar)", pk ? `Semeru Sektor Tenggara (Badan Geologi, ${pk.tahun})` : "belum ada", L_krb, fokus, pk ? infoBtn("Peta KRB resmi", provPeta(pk)) : null, fokusSmr),
-      item("Simbol pengungsian", `${simbol.features.length} simbol dari peta KRB Semeru · belum diperiksa tim`, L_simbol, true,
-        simbol.features[0] ? infoBtn("Simbol pengungsian", simbol.features[0].properties.provenance, "Hasil digitasi otomatis dari peta resmi, lalu dicek visual. Belum diperiksa dua anggota tim.") : null, fokusSmr),
+      krbItem,
+      item("Simbol pengungsian", `${simbol.features.length} simbol dari peta KRB ${peta.map((p) => namaPeta(p).split(" ")[0]).join(" dan ")} · belum diperiksa tim`, L_simbol, true,
+        simbol.features[0] ? infoBtn("Simbol pengungsian", simbol.features[0].properties.provenance, "Hasil digitasi otomatis dari peta resmi, lalu dicek visual. Belum diperiksa dua anggota tim.") : null),
       ...lapisanWms(m),
       h("div", { class: "simbol-leg" }, [["lokasi", "Lokasi Pengungsian"], ["arah", "Arah Pengungsian"], ["arah_bersyarat", "Arah bersyarat (Jembatan Gladak Perak)"], ["puskesmas", "Puskesmas"], ["pos", "Pos Pengamatan"]]
         .map(([j, t]) => { const i = h("i", {}); i.innerHTML = svgSimbol(j, j.startsWith("arah") ? 90 : null); return h("span", {}, i, t); })),
-      pk ? h("button", { class: "btn sm", type: "button", onclick: () => { side.classList.remove("open"); fokusSmr(); }, style: "margin-top:8px;width:100%" }, "🧭 Lihat contoh: Semeru Sektor Tenggara") : null);
+      ...peta.map((p) => h("button", { class: "btn sm", type: "button", onclick: () => { side.classList.remove("open"); if (!m.hasLayer(L_krb)) { L_krb.addTo(m); krbItem.querySelector("input").checked = true; } m.fitBounds(p.overlay.bounds, { paddingTopLeft: [lebar(), 0] }); }, style: "margin-top:8px;width:100%" }, `🧭 Lihat peta KRB ${namaPeta(p)}`)));
     if (fokus) fokusSmr();
   }
 

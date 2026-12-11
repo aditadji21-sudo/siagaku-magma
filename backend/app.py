@@ -44,9 +44,9 @@ app = FastAPI(title="SiagaKu", docs_url=None, redoc_url=None, openapi_url=None, 
 # ---------- keamanan ----------
 CSP = (
     "default-src 'self'; "
-    "img-src 'self' data: https://*.tile.openstreetmap.org https://magma.esdm.go.id; "
+    "img-src 'self' data: https://*.tile.openstreetmap.org https://magma.esdm.go.id https://vsi.esdm.go.id; "
     "style-src 'self' 'unsafe-inline'; script-src 'self'; "
-    "connect-src 'self' https://*.tile.openstreetmap.org https://magma.esdm.go.id; "
+    "connect-src 'self' https://*.tile.openstreetmap.org https://magma.esdm.go.id https://vsi.esdm.go.id; "
     "frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
 )
 RATE = defaultdict(deque)

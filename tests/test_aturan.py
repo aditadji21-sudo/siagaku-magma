@@ -78,7 +78,8 @@ def test_simbol_pengungsian_hanya_dari_peta_resmi():
             assert 0 <= pr["arah_derajat"] < 360
         # titik harus di dalam cakupan peta asal
         lon, lat = f["geometry"]["coordinates"]
-        (s, w), (n, e) = domain.PETA_KRB["SMR"][0]["overlay"]["bounds"]
+        asal = next(p for d in domain.PETA_KRB.values() for p in d if p["url_gambar"] == pr["provenance"]["url"])
+        (s, w), (n, e) = asal["overlay"]["bounds"]
         assert s <= lat <= n and w <= lon <= e, pr["id"]
 
 
@@ -111,3 +112,11 @@ def test_teks_terpotong_ditandai_tidak_dilengkapi():
     t, potong = domain._teks("Gerakan tanah l*")
     assert potong and t == "Gerakan tanah l…"
     assert domain._teks("lengkap.") == ("lengkap.", False)
+
+
+def test_lewotobi_tercakup_dan_kawah_cocok():
+    """Georeferensi peta Lewotobi: kawah dari data MAGMA harus di dalam cakupan, titik di sekitarnya dapat lokasi pengungsian."""
+    lat, lon = -8.5389, 122.7682  # kawah Lewotobi Laki-laki (volcano_list)
+    assert any(p["kode"] == "LWK" for p in domain.peta_krb_di_titik(lat, lon))
+    a = domain.arah_ungsi(-8.56, 122.74)
+    assert a["lokasi_terdekat"] and all(f["properties"]["id"].startswith("LWK") for f in a["lokasi_terdekat"])
