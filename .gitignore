@@ -1,0 +1,8 @@
+.env
+.env.example
+node_modules/
+__pycache__/
+backend/data/cache.db
+*.pyc
+.pytest_cache/
+cache_tiles/

@@ -1,0 +1,29 @@
+{
+ "SMR": [
+  {
+   "judul": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+   "penerbit": "Badan Geologi",
+   "tahun": 2021,
+   "url_gambar": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+   "halaman": "https://magma.esdm.go.id/volcano/krb-map-download",
+   "diakses": "2026-12-11",
+   "memuat_info_pengungsian": true,
+   "ukuran_px": [1825, 2560],
+   "overlay": {
+    "crop_px": [92, 127, 1640, 1499],
+    "bounds": [[-8.29027, 112.96486], [-8.14534, 113.12401]],
+    "metode": "Georeferensi dari grid UTM yang tercetak di peta (WGS84 UTM 49S): tick 720.000/725.000/730.000 mE dan 9.095.000/9.090.000/9.085.000 mN, dideteksi per piksel (467,5 px = 5 km). Gambar tidak diubah, hanya ditumpangkan.",
+    "akurasi": "perkiraan; selisih posisi bisa puluhan meter (resolusi ±11 m/piksel dan rotasi grid ±0,27°)",
+    "diperiksa_oleh": []
+   },
+   "legenda_crop_px": [70, 2158, 530, 138],
+   "legenda_pengungsian": [
+    "Lokasi Pengungsian",
+    "Arah Pengungsian",
+    "Arah pengungsian ketika Jembatan Gladak Perak di Curah Kobokan belum berfungsi",
+    "Pos Pengamatan",
+    "Puskesmas"
+   ]
+  }
+ ]
+}

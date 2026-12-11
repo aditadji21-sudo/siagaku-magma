@@ -1,0 +1,2793 @@
+[
+ {
+  "gunung_api": {
+   "code": "LEW",
+   "nama": "Ili Lewotolok",
+   "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.272°LU, Longitude 123.505°BT dan memiliki ketinggian 1423.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -8.272,
+    "longitude": 123.505
+   },
+   "elevation": 1423.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Yeremias Kristianto Pugel, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas sedang hingga tebal tinggi sekitar 20-100 meter dari puncak. ",
+    "lainnya": "Nihil ",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/LEW/LEW202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat dan barat laut. Suhu udara sekitar 25.0-31.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "21 kali gempa Hembusan dengan amplitudo 7.8-29.0 mm dan lama gempa 20.0-54.0 detik. ",
+     "3 kali gempa Tektonik Jauh dengan amplitudo 5.8-39.0 mm, S-P 18.0-26.0 detik dan lama gempa 65.0-85.0 detik. ",
+     "1 kali gempa Tektonik Lokal dengan amplitudo 11.7 mm, S-P 4.8 detik dan lama gempa 28.0 detik. ",
+     "2 kali gempa Letusan/Erupsi dengan amplitudo 39.0 mm, dan lama gempa 34.0-41.0 detik. ",
+     "38 kali gempa Guguran dengan amplitudo 2.0-29.0 mm dan lama gempa 50.0-87.0 detik. ",
+     "2 kali gempa Vulkanik Dalam dengan amplitudo 7.8-40.0 mm, S-P 0.8-0.9 detik dan lama gempa 18.0-20.0 detik. ",
+     "1 kali Tremor Non-Harmonik dengan amplitudo 9.7 mm dan lama gempa 118.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat di sekitar G. Ili Lewotolok maupun pengunjung/pendaki/wisatawan agar tidak memasuki dan tidak melakukan aktivitas di dalam wilayah radius 2 km dan 3 km sektor selatan dan tenggara dari pusat aktivitas G. Ili Lewotolok.\n\n2. Mewaspadai potensi ancaman bahaya guguran/longsoran lava dan awan panas pada sektor selatan dan tenggara, sektor barat, serta sektor timur laut G. Ili Lewotolok. \n\n3. Masyarakat yang berada di sekitar G. Ili Lewotolok diimbau menggunakan masker pelindung mulut dan hidung serta perlengkapan lain untuk melindungi mata dan kulit serta menghindari gangguan pernapasan (ISPA) maupun gangguan kesehatan Iainnya, serta menutup tempat penampungan air bersih agar terhindar dari paparan abu vulkanik.\n\n4. Pemerintah daerah dan masyarakat senantiasa berkoordinasi dengan Pos Pengamatan G. Ili Lewotolok di Desa Laranwutun, Kecamatan Ile Ape atau Pusat Vulkanologi dan Mitigasi Bencana Geologi atau Badan Geologi di Bandung untuk mendapatkan informasi terkait aktivitas G. Ili Lewotolok. \n\n5. Perkembangan aktivitas serta rekomendasi teknis G. Ili Lewotolok dapat juga dipantau melalui aplikasi/website Magma Indonesia (www.vsi.esdm.go.id atau https://magma.esdm.go.id) dan media sosial Badan Geologi, serta website Badan Geologi (www.geologi.esdm.go.id)."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/LEW/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/c61a115d-494e-4d7c-8edf-c5cef5c91f21/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Ili Lewotolok. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/c61a115d-494e-4d7c-8edf-c5cef5c91f21/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/LEW/LEW202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "CER",
+   "nama": "Ciremai",
+   "deskripsi": "Terletak di Kab/Kota Kuningan, Jawa Barat dengan posisi geografis di Latitude -6.892°LU, Longitude 108.4°BT dan memiliki ketinggian 3078.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -6.892,
+    "longitude": 108.4
+   },
+   "elevation": 3078.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Jajat Sudrajat, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/CER/CER202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah utara dan timur laut. Suhu udara sekitar 22.0-35.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Tektonik Lokal dengan amplitudo 2.5 mm, S-P 3.36 detik dan lama gempa 18.0 detik. ",
+     "2 kali gempa Tektonik Jauh dengan amplitudo 1.5-12.0 mm, S-P 21.06 detik dan lama gempa 41.0-70.0 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 42.0 mm, S-P 1.68 detik dan lama gempa 11.0 detik. ",
+     "2 kali gempa Tornillo dengan amplitudo 3.0 mm dan lama gempa 35.0-43.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat dan pengunjung/wisatawan agar tidak turun ke dasar kawah, dan hanya dapat beraktivitas di sepanjang bibir kawah dengan waktu yang tidak terlalu lama, terkait dengan potensi bahaya gas vulkanik konsentrasi tinggi"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/CER/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/e73c8022-7047-45d9-92fd-19e55d8f6a40/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Ciremai. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/e73c8022-7047-45d9-92fd-19e55d8f6a40/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/CER/CER202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "LOK",
+   "nama": "Lokon",
+   "deskripsi": "Terletak di Kab/Kota Tomohon, Tondano, Manado, Sulawesi Utara dengan posisi geografis di Latitude 1.358°LU, Longitude 124.792°BT dan memiliki ketinggian 1580.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": 1.358,
+    "longitude": 124.792
+   },
+   "elevation": 1580.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Farid Ruskanda Bina, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dengan intensitas sedang hingga tebal tinggi sekitar 50-150 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/LOK/LOK202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah utara. Suhu udara sekitar 19.0-29.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "3 kali gempa Hembusan dengan amplitudo 17.0-34.0 mm dan lama gempa 12.5-25.0 detik. ",
+     "4 kali gempa Vulkanik Dangkal dengan amplitudo 6.0-8.0 mm dan lama gempa 4.0-5.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "(1)Masyarakat dan wisatawan untuk tidak mendekati dan melakukan aktivitas di dalam radius 1.5 km dari Kawah Tompaluan (Pusat Aktivitas)\n(2)Jika terjadi letusan & hujan abu, masyarakat di himbau untuk tetap berada di dalam rumah, dan apabila berada di luar rumah disarankan untuk menggunakan pelindung hidung, mulut (masker) dan mata (kacamata).\n(3)Mewaspadai potensi lahar pada sungai-sungai yang berhulu dari puncak G. Lokon terutama pada musim hujan."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/LOK/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/da598117-d277-4edb-b97e-1cf8ede1fc68/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Lokon. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/da598117-d277-4edb-b97e-1cf8ede1fc68/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/LOK/LOK202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SMR",
+   "nama": "Semeru",
+   "deskripsi": "Terletak di Kab/Kota Malang, Lumajang, Probolinggo, Pasuruan, Jawa Timur dengan posisi geografis di Latitude -8.108°LU, Longitude 112.92°BT dan memiliki ketinggian 3676.0 mdpl",
+   "status": 3,
+   "koordinat": {
+    "latitude": -8.108,
+    "longitude": 112.92
+   },
+   "elevation": 3676.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612050600",
+   "tanggal": "2026-12-05",
+   "dibuat_oleh": "Liswanto, A.P.#I Nengah Wardana",
+   "visual": {
+    "deskripsi": "Gunung api tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+    "lainnya": "NIHIL",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612050600.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah selatan dan barat daya. Suhu udara sekitar 22.0-28.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "2 kali gempa Hembusan dengan amplitudo 3.0-9.0 mm dan lama gempa 42.0-46.0 detik. ",
+     "22 kali gempa Letusan/Erupsi dengan amplitudo 11.0-25.0 mm, dan lama gempa 94.0-147.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SMR/202612050600",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/37c2c340-51f8-4006-afad-7ac0e433cd33/detail",
+   "description": "Laporan 6 Jam Aktivitas Gunung Api Semeru. Tanggal 2026-12-05 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/37c2c340-51f8-4006-afad-7ac0e433cd33/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SMR/SMR202612050600.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "IBU",
+   "nama": "Ibu",
+   "deskripsi": "Terletak di Kab/Kota Jailolo, Maluku Utara dengan posisi geografis di Latitude 1.488°LU, Longitude 127.63°BT dan memiliki ketinggian 1325.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": 1.488,
+    "longitude": 127.63
+   },
+   "elevation": 1325.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "IBU202607032400",
+   "tanggal": "2026-07-03",
+   "dibuat_oleh": "Richard Chaniago",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 100-200 meter dari puncak. ",
+    "lainnya": "NIHIL",
+    "foto": "https://vsi.esdm.go.id/data/api/files/d2328e0c-f3a4-4317-9839-2dce68faa522"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin sedang ke arah timur laut dan utara. Suhu udara sekitar 24.3-29.0&deg;C. Kelembaban 64.0-97.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "144 kali gempa Vulkanik Dangkal dengan amplitudo 2.0-28.0 mm dan lama gempa 7.0-21.0 detik. ",
+     "104 kali gempa Letusan/Erupsi dengan amplitudo 17.0-28.0 mm, dan lama gempa 33.0-84.0 detik. ",
+     "2 kali gempa Hembusan dengan amplitudo 4.0-10.0 mm dan lama gempa 33.0-41.0 detik. ",
+     "14 kali Harmonik dengan amplitudo 4.0-18.0 mm dan lama gempa 51.0-208.0 detik. ",
+     "4 kali gempa Tektonik Lokal dengan amplitudo 2.0-14.0 mm, S-P 4.7-9.5 detik dan lama gempa 35.0-52.0 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 4.0 mm, S-P 4.3-4.34 detik dan lama gempa 45.0 detik. ",
+     "12 kali gempa Tektonik Jauh dengan amplitudo 2.0-28.0 mm, S-P tidak teramati dan lama gempa 31.0-108.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat di sekitar G. Ibu dan pengunjung/wisatawan agar tidak beraktivitas di dalam radius 2 km dan perluasan sektoral berjarak 3.5 km ke arah bukaan kawah di bagian utara dari kawah aktif G. Ibu.\n2. Jika terjadi hujan abu, masyarakat yang beraktivitas di luar rumah disarankan untuk menggunakan pelindung hidung, mulut (masker) dan mata (kacamata).\n3. Seluruh pihak agar menjaga kondusivitas suasana di masyarakat, tidak menyebarkan narasi bohong (hoax), dan tidak terpancing isu-isu yang tidak jelas sumbernya. Masyarakat agar selalu mengikuti arahan dari Pemerintah Daerah.\n4. Pemerintah Kabupaten Halmahera Barat agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi di Bandung atau dengan Pos Pengamatan G. Ibu di Gam Ici untuk mendapatkan informasi langsung tentang aktivitas G. Ibu.\n5. Masyarakat, instansi pemerintah, maupun instansi terkait lainnya dapat memantau perkembangan aktivitas maupun rekomendasi G. Ibu melalui aplikasi android Magma Indonesia, https://geologi.esdm.go.id www.vsi.esdm.go.id atau , dan media sosial PVMBG (facebook, twitter, dan instagram)."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/IBU/IBU202607032400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/91a6387c-af56-4032-be60-ba9d87d92893/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Ibu. Tanggal 2026-07-03 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/91a6387c-af56-4032-be60-ba9d87d92893/detail",
+   "photo": "https://vsi.esdm.go.id/data/api/files/d2328e0c-f3a4-4317-9839-2dce68faa522"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SIR",
+   "nama": "Sirung",
+   "deskripsi": "Terletak di Kab/Kota Kakamauta, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.508°LU, Longitude 124.13°BT dan memiliki ketinggian 862.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.508,
+    "longitude": 124.13
+   },
+   "elevation": 862.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Semtinusa Aku Pandu",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SIR/SIR202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah timur. Suhu udara sekitar 22.0-32.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "- Kegempaan nihil"
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar G. Sirung maupun pengunjung/wisatawan agar membatasi aktivitas dan tidak berlama-lama berada disekitar kawah, tidak mendekati danau kawah yang bersifat asam, tidak bermalam diarea kawah aktif dan tidak mendekati lubang tembusan gas untuk menghindari potensi bahaya gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SIR/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/8f102cfb-e489-451c-bee1-759c83ae3830/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Sirung. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/8f102cfb-e489-451c-bee1-759c83ae3830/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SIR/SIR202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SLA",
+   "nama": "Slamet",
+   "deskripsi": "Terletak di Kab/Kota Bumiayu, Purwokerto, Purbalingga, Jawa Tengah dengan posisi geografis di Latitude -7.242°LU, Longitude 109.208°BT dan memiliki ketinggian 3428.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -7.242,
+    "longitude": 109.208
+   },
+   "elevation": 3428.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Deri Al Hidayat, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tebal tinggi sekitar 50 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SLA/SLA202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah selatan dan barat. Suhu udara sekitar 21.7-33.6&deg;C. Kelembaban 47.0-81.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Tremor Menerus dengan amplitudo 0.5 mm, dominan 0.5 mm. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak berada/beraktivitas dalam radius 2 km dari kawah puncak G. Slamet."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SLA/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/c26c9fa9-f4de-4b3e-8fe5-c39291816c9a/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Slamet. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/c26c9fa9-f4de-4b3e-8fe5-c39291816c9a/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SLA/SLA202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SEU",
+   "nama": "Seulawah Agam",
+   "deskripsi": "Terletak di Kab/Kota Banda Aceh, Sigli, Daerah Istimewa Aceh dengan posisi geografis di Latitude 5.448°LU, Longitude 95.658°BT dan memiliki ketinggian 1810.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": 5.448,
+    "longitude": 95.658
+   },
+   "elevation": 1810.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Trian Ahmadi, A.Md.Kom.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SEU/SEU202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga kencang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 21.0-31.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "- Kegempaan nihil"
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak  mendekati dan bermalam di kawah G. Seulawah Agam (Kawah Heutz dan Kawah Cempago)"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SEU/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/784b3c1b-131c-4e0f-b8e5-6c377d48d633/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Seulawah Agam. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/784b3c1b-131c-4e0f-b8e5-6c377d48d633/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SEU/SEU202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SUN",
+   "nama": "Sundoro",
+   "deskripsi": "Terletak di Kab/Kota Temanggung, Jawa Tengah dengan posisi geografis di Latitude -7.3°LU, Longitude 109.992°BT dan memiliki ketinggian 3160.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.3,
+    "longitude": 109.992
+   },
+   "elevation": 3160.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Ardi",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SUN/SUN202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca berawan hingga hujan, angin lemah ke arah timur, tenggara dan barat. Suhu udara sekitar 19.7-27.2&deg;C. Kelembaban 64.7-100.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "3 kali gempa Vulkanik Dalam dengan amplitudo 2.02-4.6 mm, S-P 2.4-3.97 detik dan lama gempa 12.47-19.11 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1). Masyarakat dan pengunjung/wisatawan tidak turun, mendekati dan bermalam di Kawah G. Sundoro dalam radius 250 m."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SUN/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/c72c4c5c-6643-4400-8449-61ff1e8135a9/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Sundoro. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/c72c4c5c-6643-4400-8449-61ff1e8135a9/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SUN/SUN202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "DEM",
+   "nama": "Dempo",
+   "deskripsi": "Terletak di Kab/Kota KOTA PAGAR ALAM, Sumatera Selatan dengan posisi geografis di Latitude -4.03°LU, Longitude 103.13°BT dan memiliki ketinggian 3173.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -4.03,
+    "longitude": 103.13
+   },
+   "elevation": 3173.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Afan Afrian",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "PCKD carrier off",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/DEM/DEM202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah utara, timur dan barat. Suhu udara sekitar 18.0-28.0&deg;C. Kelembaban 58.0-63.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Terasa, skala MMI II dengan amplitudo 30.0 mm, S-P tidak teramati dan lama gempa 117.0 detik. ",
+     "1 kali gempa Tremor Menerus dengan amplitudo 0.5-1.0 mm, dominan 0.5 mm. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Agar masyarakat, pengunjung/wisatawan tidak mendekati dan bermalam (camping) di pusat aktivitas kawah Marapi - G. Dempo dalam radius 1 km, serta arah bukaan kawah sejauh 2 km ke sektor barat laut - utara, mengingat kawah sebagai pusat letusan dan gas-gas vulkanik yang dapat membahayakan bagi kehidupan."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/DEM/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/9dd3ee5b-5b78-4830-9b63-186dcb4a8a52/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Dempo. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/9dd3ee5b-5b78-4830-9b63-186dcb4a8a52/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/DEM/DEM202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "TAN",
+   "nama": "Tandikat",
+   "deskripsi": "Terletak di Kab/Kota Padang, Bukittinggi, Padang Panjang, Sumatera Barat dengan posisi geografis di Latitude -0.39°LU, Longitude 100.331°BT dan memiliki ketinggian 2438.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -0.39,
+    "longitude": 100.331
+   },
+   "elevation": 2438.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Indra Saputra, A.Md",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/TAN/TAN202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah timur laut dan barat laut. Suhu udara sekitar 22.0-24.0&deg;C. Kelembaban 50.0-58.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "3 kali gempa Tektonik Jauh dengan amplitudo 6.0-17.0 mm, S-P 30.2-49.0 detik dan lama gempa 52.0-174.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Pengunjung/wisatawan agar berhati-hati ketika berada di lokasi kawah karena struktur batunya labil dan mudah lepas serta tidak berkemah di dasar kawah karena dimungkinkan terdapat gas vulkanik beracun pada malam hari terutama pada saat cuaca buruk."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/TAN/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/04b0f90f-0e69-43ca-9c08-85668d22980e/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Tandikat. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/04b0f90f-0e69-43ca-9c08-85668d22980e/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/TAN/TAN202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SAN",
+   "nama": "Sangeangapi",
+   "deskripsi": "Terletak di Kab/Kota Bima, Nusa Tenggara Barat dengan posisi geografis di Latitude -8.2°LU, Longitude 119.07°BT dan memiliki ketinggian 1949.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -8.2,
+    "longitude": 119.07
+   },
+   "elevation": 1949.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Ari Yuda Recky Ferlando, A.Md.#Ari Yuda Recky Ferlando, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SAN/SAN202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah, angin lemah hingga kencang ke arah timur dan tenggara. Suhu udara sekitar 26.0-36.0&deg;C. Kelembaban 42.0-81.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "3 kali gempa Vulkanik Dalam dengan amplitudo 3.5-30.0 mm, S-P 1.0-2.0 detik dan lama gempa 7.0-11.0 detik. ",
+     "4 kali gempa Tektonik Jauh dengan amplitudo 3.0-6.0 mm, S-P 20.0 detik dan lama gempa 50.0-310.0 detik. ",
+     "1 kali gempa Hembusan dengan amplitudo 4.0 mm dan lama gempa 7.0 detik. ",
+     "1 kali gempa Vulkanik Dangkal dengan amplitudo 3.5 mm dan lama gempa 22.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat/pengunjung/wisatawan untuk tidak melakukan aktivitas dalam radius 3 KM\ndari pusat aktivitas (kawah utama) dan sektoral Timur - Tenggara sampai garis\npantai 6.5 KM"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SAN/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/59c94182-e542-45d4-9b86-28b19c123ec0/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Sangeangapi. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/59c94182-e542-45d4-9b86-28b19c123ec0/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SAN/SAN202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "AWU",
+   "nama": "Awu",
+   "deskripsi": "Terletak di Kab/Kota KABUPATEN KEPULAUAN SANGIHE, Sulawesi Utara dengan posisi geografis di Latitude 3.682846°LU, Longitude 125.45598°BT dan memiliki ketinggian 1320.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": 3.682846,
+    "longitude": 125.45598
+   },
+   "elevation": 1320.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Subandrio K. Puyo",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 20 meter dari puncak. ",
+    "lainnya": " Telah terjadi peningkatan Gempa vulkanik dalam dan vulkanik dangkal",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/AWU/AWU202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah selatan. Suhu udara sekitar 19.0-31.0&deg;C. Kelembaban 68.0-78.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "140 kali gempa Vulkanik Dangkal dengan amplitudo 3.0-48.0 mm dan lama gempa 9.0-22.0 detik. ",
+     "17 kali gempa Tektonik Jauh dengan amplitudo 3.0-14.0 mm, S-P 14.0-29.0 detik dan lama gempa 37.0-123.0 detik. ",
+     "41 kali gempa Vulkanik Dalam dengan amplitudo 3.0-48.0 mm, S-P 1.0-1.41 detik dan lama gempa 12.0-21.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat dan pengunjung/wisatawan agar tidak mendekati dan beraktivitas di dalam radius 3 kilometer dari kawah puncak G. Awu.\n2. Masyarakat di sekitar G. Awu diharap tetap tenang, tidak terpancing isu-isu mengenai aktivitas G. Awu yang tidak dapat dipertanggungjawabkan kebenarannya. Masyarakat harap mengikuti arahan dari Badan Penanggulangan Bencana Daerah Kabupaten Kepulauan Sangihe.\n3. Masyarakat maupun Pemerintah Daerah dan instansi terkait lainnya dapat memantau perkembangan tingkat aktivitas maupun rekomendasi G. Awu setiap saat melalui aplikasi MAGMA Indonesia yang dapat diakses melalui website https://magma.esdm.go.id atau melalui aplikasi android MAGMA Indonesia yang dapat diunduh di Google Play."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/AWU/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/01b97163-f59f-49ea-a2bf-c562c5daf21c/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Awu. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/01b97163-f59f-49ea-a2bf-c562c5daf21c/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/AWU/AWU202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "BRO",
+   "nama": "Bromo",
+   "deskripsi": "Terletak di Kab/Kota KOTA PROBOLINGGO, Jawa Timur dengan posisi geografis di Latitude -7.942°LU, Longitude 112.95°BT dan memiliki ketinggian 2329.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -7.942,
+    "longitude": 112.95
+   },
+   "elevation": 2329.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Budi Marwanto",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 400 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/BRO/BRO202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah barat dan barat laut. Suhu udara sekitar 13.0-24.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Tremor Menerus dengan amplitudo 0.5-1.0 mm, dominan 0.5 mm. ",
+     "2 kali gempa Low Frequency dengan amplitudo 1.0 mm dan lama gempa 9.0-15.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat di sekitar G. Bromo dan pengunjung/wisatawan/ pendaki tidak memasuki kawasan dalam radius 1 km dari kawah aktif G. Bromo.\n2. Masyarakat di sekitar G. Bromo, pedagang, wisatawan, pendaki, dan pengelola wisata G. Bromo agar mewaspadai terjadinya letusan freatik yang bersifat tiba - tiba dan tanpa didahului oleh gejala-gejala vulkanik yang jelas."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/BRO/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/e408b604-8127-4099-9c30-862da057316f/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Bromo. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/e408b604-8127-4099-9c30-862da057316f/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/BRO/BRO202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "ROK",
+   "nama": "Rokatenda",
+   "deskripsi": "Terletak di Kab/Kota Desa Awa, Kampung Roka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.32°LU, Longitude 121.708°BT dan memiliki ketinggian 875.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.32,
+    "longitude": 121.708
+   },
+   "elevation": 875.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Victorius Antonio De Fretis, A.Md.#Victorius Antonio De Fretis, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas.  Asap kawah tidak teramati. ",
+    "lainnya": "3 stasiun Analog Off",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/ROK/ROK202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah utara, timur laut dan barat laut. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "6 kali gempa Tektonik Lokal dengan amplitudo 4.0-12.0 mm, S-P 5.0-7.0 detik dan lama gempa 19.0-25.0 detik. ",
+     "3 kali gempa Tektonik Jauh dengan amplitudo 4.0-47.0 mm, S-P 11.0-17.0 detik dan lama gempa 40.0-58.0 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 10.0 mm, S-P 4.0 detik dan lama gempa 17.0 detik. ",
+     "1 kali gempa Hembusan dengan amplitudo 5.0 mm dan lama gempa 18.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat disekitar G. Rokatenda dan wisatawan dihimbau agar tidak melakukan kegiatan di sekitar kawah G . Rokatenda untuk menghindari ancaman gas beracun  maupun disekitar lembah/sungai yang berhulu di G. Rokatenda untuk menghindari banjir lahar akibat hujan.\n2. Masyarakat agar senantiasa mengikuti arahan pemerintah daerah setempat serta tidak mempercayai isu-isu mengenai aktivitas G. Rokatenda yang tidak jelas sumbernya.\n3. Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi akan selalu berkoordinasi dengan BNPB, pemerintah setempat, BPBD provinsi Nusa Tenggara Timur dan BPBD Kab Sikka dalam memberikan informasi tentang aktivitas G. Rokatenda.\n4. Masyarakat maupun BNPB, BPBD,  provinsi Nusa Tenggara Timur, BPBD Kab Sikka dan instansi terkait lainnya dapat memantau perkembangan tingkat aktivitas maupun rekomendasi G. Rokatenda setiap saat melalui Magma Indonesia yang dapat diakses melalui website https://magma.esdm.go.id atau apps di Android Magma Indonesia yang dapat diunduh di Google Play Store."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/ROK/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/e7fd7d5b-c4a0-4884-aba5-d9357c7fdee4/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Rokatenda. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/e7fd7d5b-c4a0-4884-aba5-d9357c7fdee4/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/ROK/ROK202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "BAT",
+   "nama": "Batur",
+   "deskripsi": "Terletak di Kab/Kota Denpasar, Bali dengan posisi geografis di Latitude -8.242°LU, Longitude 115.375°BT dan memiliki ketinggian 1717.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.242,
+    "longitude": 115.375
+   },
+   "elevation": 1717.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "I Nyoman Gina Wijaya",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/BAT/BAT202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah utara. Suhu udara sekitar 24.0-27.0&deg;C. Kelembaban 91.0-92.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "4 kali gempa Tektonik Jauh dengan amplitudo 6.5-42.0 mm, S-P 12.0 detik dan lama gempa 41.0-68.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar G. Batur dan pengunjung/wisatawan agar membatasi aktivitas (tidak berlama-lama) dan tidak bermalam di area kawah aktif, serta tidak mendekati lubang tembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/BAT/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/db52494c-38f0-436a-ac9c-ed81027dd853/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Batur. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/db52494c-38f0-436a-ac9c-ed81027dd853/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/BAT/BAT202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "AGU",
+   "nama": "Agung",
+   "deskripsi": "Terletak di Kab/Kota Karangasem, Bali dengan posisi geografis di Latitude -8.342°LU, Longitude 115.508°BT dan memiliki ketinggian 3142.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.342,
+    "longitude": 115.508
+   },
+   "elevation": 3142.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "I Dewa Made Merthe Yasa",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/AGU/AGU202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah barat dan barat laut. Suhu udara sekitar 21.0-28.0&deg;C. Kelembaban 78.0-86.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "2 kali gempa Tektonik Lokal dengan amplitudo 2.0-6.0 mm, S-P 4.5-8.0 detik dan lama gempa 32.0-40.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat di sekitar G. Agung dan pendaki/pengunjung/wisatawan direkomendasikan agar membatasi aktivitas disekitar kawah, tidak berada di sekitar kawah saat mendung/hujan, dilarang bermalam disekitar kawah dan dilarang turun ke kawah.\n\n2. Masyarakat dan penambang agar mewaspadai potensi lahar di sepanjang aliran sungai yang berhulu di puncak G. Agung.\n\n3. Masyarakat di sekitar G. Agung diharap tenang tidak terpancing isu-isu tentang erupsi G. Agung, dan agar senantiasa mengikuti semua arahan dari Pemerintah Daerah (BPBD Provinsi Bali dan BPBD Kabupaten Karangasem).\n\n4. Untuk informasi lebih lanjut dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung, Provinsi Jawa Barat, atau Pos Pengamatan G. Agung, Desa Rendang, Kec. Rendang, Kab. Karangasem."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/AGU/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/04bf5637-8047-4d1a-baf5-0349e37ad2d2/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Agung. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/04bf5637-8047-4d1a-baf5-0349e37ad2d2/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/AGU/AGU202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "PAP",
+   "nama": "Papandayan",
+   "deskripsi": "Terletak di Kab/Kota Garut, Jawa Barat dengan posisi geografis di Latitude -7.32°LU, Longitude 107.73°BT dan memiliki ketinggian 2665.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.32,
+    "longitude": 107.73
+   },
+   "elevation": 2665.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Apit Wagianto, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 10-15 meter dari puncak. ",
+    "lainnya": "Nihil ",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/PAP/PAP202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah timur laut dan timur. Suhu udara sekitar 20.0-28.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "7 kali gempa Vulkanik Dangkal dengan amplitudo 2.43-7.77 mm dan lama gempa 5.22-6.38 detik. ",
+     "2 kali gempa Tektonik Jauh dengan amplitudo 1.47-4.35 mm, S-P 26.02-26.87 detik dan lama gempa 85.24-151.92 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 11.45 mm, S-P 0.69 detik dan lama gempa 11.5 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "A.\tMasyarakat di sekitar G. Papandayan dan pengunjung, wisatawan, pendaki tidak diperbolehkan beraktivitas dan menginap dalam kawasan bukaan kawah aktif yang ada di dalam kompleks G. Papandayan yaitu : Kawah Baru, Kawah Emas, Kawah Nangklak, Kawah Manuk/Balagadama dalam radius 500 meter, serta ketika cuaca mendung dan hujan.\n\nB.\tMasyarakat di sekitar G. Papandayan, pedagang, wisatawan, pendaki, dan pengelola wisata G. Papandayan agar mewaspadai terjadinya letusan freatik yang bersifat tiba-tiba dan  tanpa didahului oleh gejala-gejala vulkanik yang jelas."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/PAP/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/f5c3045c-1289-4b8c-8cdd-ae4a52128ce4/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Papandayan. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/f5c3045c-1289-4b8c-8cdd-ae4a52128ce4/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/PAP/PAP202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "RAN",
+   "nama": "Anak Ranakah",
+   "deskripsi": "Terletak di Kab/Kota Ruteng, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.62°LU, Longitude 120.52°BT dan memiliki ketinggian 2350.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -8.62,
+    "longitude": 120.52
+   },
+   "elevation": 2350.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612022400",
+   "tanggal": "2026-12-02",
+   "dibuat_oleh": "Dafa Putra Aditama",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+    "lainnya": "Data carrier off sejak tanggal 24 November 2026 pukul 16:16:06 WITA.\nPeralatan sedang dalam perbaikan",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/RAN/RAN202612022400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat dan barat laut. Suhu udara sekitar 14.0-25.0&deg;C. Kelembaban 75.0-85.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "- Kegempaan nihil"
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar Gunung Api Anak Ranakah maupun pengunjung/ pendaki/ wisatawan agar tidak memasuki dan tidak melakukan aktivitas di dalam wilayah radius 1 KM dari pusat Aktivitas Gunung Api Anak Ranakah."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/RAN/202612022400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/ac52f9ac-88ae-4d03-8579-350bd14425ae/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Ranakah. Tanggal 2026-12-02 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/ac52f9ac-88ae-4d03-8579-350bd14425ae/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/RAN/RAN202612022400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "IJE",
+   "nama": "Ijen",
+   "deskripsi": "Terletak di Kab/Kota KABUPATEN BANYUWANGI, Jawa Timur dengan posisi geografis di Latitude -8.058°LU, Longitude 114.242°BT dan memiliki ketinggian 2386.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.058,
+    "longitude": 114.242
+   },
+   "elevation": 2386.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Ahmad Subhan Nur Fajidi, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 50-100 meter dari puncak. ",
+    "lainnya": "-Waspadai Potensi Longsor pada dinding kawah",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/IJE/IJE202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah timur dan barat. Suhu udara sekitar 20.0-32.0&deg;C. Kelembaban 50.0-70.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Tektonik Jauh dengan amplitudo 4.0 mm, S-P 23.0 detik dan lama gempa 111.0 detik. ",
+     "1 kali Tremor Non-Harmonik dengan amplitudo 3.0 mm dan lama gempa 750.0 detik. ",
+     "2 kali gempa Vulkanik Dalam dengan amplitudo 4.0 mm, S-P 0.75-1.0 detik dan lama gempa 10.0 detik. ",
+     "1 kali gempa Tektonik Lokal dengan amplitudo 3.0 mm, S-P 10.0 detik dan lama gempa 42.0 detik. ",
+     "10 kali gempa Vulkanik Dangkal dengan amplitudo 3.0-36.0 mm dan lama gempa 8.0-16.0 detik. ",
+     "1 kali gempa Tremor Menerus dengan amplitudo 0.5-1.0 mm, dominan 0.5 mm. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak turun dan mendekati dasar Kawah G. Ijen.\n\n2) Masyarakat dan pengunjung/wisatawan tidak bermalam/berkemah di kawasan kawah G. Ijen dalam radius 500 m.\n\n3) Masyarakat dan pengunjung/wisatawan mewaspadai potensi aliran gas CO2 di sepanjang Sungai Banyupait-Banyuputih\n\n4) Masyarakat dan pengunjung/wisatawan mewaspadai potensi gas beracun di sekitar kawah G. Ijen."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/IJE/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/cc83e883-7c23-4525-a55d-d371970a1e8f/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Ijen. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/cc83e883-7c23-4525-a55d-d371970a1e8f/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/IJE/IJE202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "GMK",
+   "nama": "Gamkonora",
+   "deskripsi": "Terletak di Kab/Kota Ibu, Maluku Utara dengan posisi geografis di Latitude 1.38°LU, Longitude 127.53°BT dan memiliki ketinggian 1635.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": 1.38,
+    "longitude": 127.53
+   },
+   "elevation": 1635.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Ridwan Djalil",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil ",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/GMK/GMK202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah utara, timur laut, barat dan barat laut. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "5 kali gempa Tektonik Jauh dengan amplitudo 5.0-34.0 mm, S-P 11.0-14.0 detik dan lama gempa 35.0-53.0 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 5.4 mm, S-P 1.9 detik dan lama gempa 16.0 detik. ",
+     "1 kali gempa Vulkanik Dangkal dengan amplitudo 10.0 mm dan lama gempa 15.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar G.Gamkonora dan pengunjung/wisatawan agar tidak beraktivitas didalam radius 2 km dari kawah puncak."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/GMK/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/326eb30d-d10e-40bc-a3e8-69cb24326c75/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Gamkonora. Tanggal 2026-12-04 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/326eb30d-d10e-40bc-a3e8-69cb24326c75/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/GMK/GMK202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "KLM",
+   "nama": "Kelimutu",
+   "deskripsi": "Terletak di Kab/Kota Ende, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.77°LU, Longitude 121.82°BT dan memiliki ketinggian 1639.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.77,
+    "longitude": 121.82
+   },
+   "elevation": 1639.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Vinsensius Tuku",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+    "lainnya": "NIHIL",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/KLM/KLM202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah tenggara dan selatan. Suhu udara sekitar 21.0-28.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "5 kali gempa Tektonik Lokal dengan amplitudo 7.0-45.0 mm, S-P 7.09-7.62 detik dan lama gempa 19.99-29.73 detik. ",
+     "6 kali gempa Tektonik Jauh dengan amplitudo 4.0-45.0 mm, S-P 11.36-19.44 detik dan lama gempa 40.86-74.56 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar G. Kelimutu dan pengunjung/wisatawan agar membatasi aktivitas di sekitar area kawah dengan tidak melewati pagar pembatas, tidak mendekati kawah danau, tidak mendekati tembusan gas dan tidak bermalam di dalam kawah untuk menghindari potensi bahaya gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KLM/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/95fca481-490f-4a9b-897a-1b1d31d2d482/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Kelimutu. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/95fca481-490f-4a9b-897a-1b1d31d2d482/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/KLM/KLM202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "TGK",
+   "nama": "Tangkoko",
+   "deskripsi": "Terletak di Kab/Kota Bitung, Sulawesi Utara dengan posisi geografis di Latitude 1.518°LU, Longitude 125.185°BT dan memiliki ketinggian 1334.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": 1.518,
+    "longitude": 125.185
+   },
+   "elevation": 1334.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Julius Rampolii",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/TGK/TGK202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah selatan. Suhu udara sekitar 24.0-32.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 16.0 mm, S-P 2.9 detik dan lama gempa 18.0 detik. ",
+     "4 kali gempa Tektonik Jauh dengan amplitudo 8.0-22.0 mm, S-P 12.0-15.0 detik dan lama gempa 51.0-68.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar G. Tangkoko dan pengunjung/wisatawan agar membatasi aktivitas (tidak berlama-lama) dan tidak bermalam di area kawah aktif,\n serta tidak mendekati lubang tembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/TGK/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/7f5bc3cb-fc99-45e4-91f6-ebff0a8a1a4d/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Tangkoko. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/7f5bc3cb-fc99-45e4-91f6-ebff0a8a1a4d/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/TGK/TGK202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "GED",
+   "nama": "Gede",
+   "deskripsi": "Terletak di Kab/Kota Ciloto, Cipanas, Jawa Barat dengan posisi geografis di Latitude -6.77°LU, Longitude 106.965°BT dan memiliki ketinggian 2958.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -6.77,
+    "longitude": 106.965
+   },
+   "elevation": 2958.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Nur Rokhman Hidayat, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "NIHIL",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/GED/GED202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca berawan hingga mendung, angin lemah ke arah barat laut. Suhu udara sekitar 19.0-24.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Tektonik Jauh dengan amplitudo 10.0 mm, S-P 12.0 detik dan lama gempa 50.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak menuruni, mendekati dan bermalam di Kawah G. Gede dalam radius 600 m."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/GED/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/4a4bd4c2-28d3-4d7d-b17b-0a6cf958d572/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Gede. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/4a4bd4c2-28d3-4d7d-b17b-0a6cf958d572/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/GED/GED202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "LAM",
+   "nama": "Lamongan",
+   "deskripsi": "Terletak di Kab/Kota Lumajang, Jawa Timur dengan posisi geografis di Latitude -7.979°LU, Longitude 113.342°BT dan memiliki ketinggian 1651.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.979,
+    "longitude": 113.342
+   },
+   "elevation": 1651.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Lutfil Hakim",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/LAM/LAM202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah utara. Suhu udara sekitar 23.0-32.0&deg;C. Kelembaban 64.0-98.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "- Kegempaan nihil"
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak  mendekati dan bermalam di kawah G. Lamongan."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/LAM/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/c7f98e97-24b5-4278-b049-2a7b4c8c94d0/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Lamongan. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/c7f98e97-24b5-4278-b049-2a7b4c8c94d0/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/LAM/LAM202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "EBU",
+   "nama": "Ebulobo",
+   "deskripsi": "Terletak di Kab/Kota Boa Wae, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.82°LU, Longitude 121.18°BT dan memiliki ketinggian 2124.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.82,
+    "longitude": 121.18
+   },
+   "elevation": 2124.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Nanda Pramtriwans Joshua Game",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 10-15 meter dari puncak. ",
+    "lainnya": "NIHIL",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/EBU/EBU202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah tenggara. Suhu udara sekitar 24.0-28.0&deg;C. Kelembaban 74.0-94.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "21 kali gempa Tektonik Lokal dengan amplitudo 6.0-75.0 mm, S-P 6.7-9.3 detik dan lama gempa 22.5-50.0 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 8.0 mm, S-P 1.6 detik dan lama gempa 16.1 detik. ",
+     "1 kali gempa Terasa, skala MMI I dengan amplitudo 75.0 mm, S-P tidak teramati dan lama gempa 113.7 detik. ",
+     "18 kali gempa Tektonik Jauh dengan amplitudo 6.0-75.0 mm, S-P 11.7-23.1 detik dan lama gempa 35.0-61.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat di sekitar G. Ebulobo dan pengunjung/wisatawan agar membatasi aktivitas (tidak berlama-lama) dan tidak bermalam di area kawah aktif, serta tidak mendekati lubang tembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun.  \n2. Masyarakat yang ada di sekitar G. Ebulobo dan seluruh pihak agar menjaga kondusifitas suasana di masyarakat, tidak menyebarkan narasi bohong (hoax) dan tidak terpancing isu-isu yang tidak jelas sumbernya. Masyarakat harap selalu mengikuti arahan dari Pemerintah Daerah. \n3. Pemerintah Daerah Provinsi/Kabupaten agar selalu berkoordinasi dengan Pos Pengamatan  G. Ebulobo yang berada  di Desa Kelewae, Kecamatan Boawae, Kabupaten Nagekeo, Nusa Tenggara Timur atau dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung.\n4. Informasi dan perkembangan aktivitas vulkanik G. Ebulobo dapat diakses melalui aplikasi MAGMA Indonesia yang dapat diunduh di Google Playstore atau melalui website https://magma.esdm.go.id, https://vsi.esdm.go.id dan website Badan Geologi https://geologi.esdm.go.id serta media sosial Badan Geologi."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/EBU/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/2e8f9b6e-c72b-431f-8ba6-f19b2a95b52c/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Ebulobo. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/2e8f9b6e-c72b-431f-8ba6-f19b2a95b52c/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/EBU/EBU202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "TEL",
+   "nama": "Bur Ni Telong",
+   "deskripsi": "Terletak di Kab/Kota Takengon, Aceh dengan posisi geografis di Latitude 4.769°LU, Longitude 96.821°BT dan memiliki ketinggian 2623.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": 4.769,
+    "longitude": 96.821
+   },
+   "elevation": 2623.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Suwardi Putra, A.Md.Kom.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/TEL/TEL202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat laut. Suhu udara sekitar 17.0-20.0&deg;C. Kelembaban 81.0-94.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 3.0 mm, S-P 2.0 detik dan lama gempa 14.0 detik. ",
+     "2 kali gempa Tektonik Jauh dengan amplitudo 10.0-13.0 mm, S-P 13.0-19.0 detik dan lama gempa 47.0-54.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat dan pengunjung/pendaki gunungapi burni telong tidak memasuki area kawah Bur Ni Telong dalam radius 300 meter dan tidak berada di daerah fumarola dan solfatara karena konsentrasi gas yang dapat membahayahkan kehidupan."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/TEL/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/633be4e2-6e30-4ef4-92f0-f29268908c42/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Bur Ni Telong. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/633be4e2-6e30-4ef4-92f0-f29268908c42/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/TEL/TEL202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "RIE",
+   "nama": "Inierie",
+   "deskripsi": "Terletak di Kab/Kota Bajawa, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.875°LU, Longitude 120.95°BT dan memiliki ketinggian 2245.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.875,
+    "longitude": 120.95
+   },
+   "elevation": 2245.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Marsianus Meo Lako",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/RIE/RIE202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah selatan. Suhu udara sekitar 19.0-28.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "13 kali gempa Tektonik Jauh dengan amplitudo 8.36-44.72 mm, S-P 10.7-24.0 detik dan lama gempa 33.0-97.0 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 3.95 mm, S-P 1.5 detik dan lama gempa 11.2 detik. ",
+     "2 kali gempa Tektonik Lokal dengan amplitudo 4.33-11.09 mm, S-P 9.2-9.8 detik dan lama gempa 41.0-51.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak memasuki dan bermalam di kawah puncak G. Inierie."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/RIE/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/97c5296d-dc41-4cb9-9987-aaba7b643a37/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Inierie. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/97c5296d-dc41-4cb9-9987-aaba7b643a37/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/RIE/RIE202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "TAR",
+   "nama": "Batutara",
+   "deskripsi": "Terletak di Kab/Kota Patar - Lembata, Nusa Tenggara Timur dengan posisi geografis di Latitude -7.792°LU, Longitude 123.579°BT dan memiliki ketinggian 748.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.792,
+    "longitude": 123.579
+   },
+   "elevation": 748.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202512212400",
+   "tanggal": "2025-12-21",
+   "dibuat_oleh": "Stanislaus Ara Kian, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-I.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 200-250 meter dari puncak. ",
+    "lainnya": "Tidak ada pengamatan seismik ",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/TAR/TAR202512212400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah timur. Suhu udara sekitar 26.0-30.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "- Kegempaan nihil"
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat dan pengunjung/wisatawan agar tidak mengunjungi/memasuki Pulau Batutara."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/TAR/202512212400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/1d322aa0-1d51-4b5e-bde1-8eaf6fb39a15/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Batutara. Tanggal 2025-12-21 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/1d322aa0-1d51-4b5e-bde1-8eaf6fb39a15/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/TAR/TAR202512212400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "RAU",
+   "nama": "Raung",
+   "deskripsi": "Terletak di Kab/Kota Banyuwangi, Bondowoso, Jawa Timur dengan posisi geografis di Latitude -8.125°LU, Longitude 114.042°BT dan memiliki ketinggian 3332.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -8.125,
+    "longitude": 114.042
+   },
+   "elevation": 3332.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Burhan Alethea, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Terjadi peningkatan Gempa Vulkanik sejak Oktober, Harap patuhi rekomendasi",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/RAU/RAU202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah utara dan selatan. Suhu udara sekitar 20.0-42.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "6 kali gempa Tektonik Jauh dengan amplitudo 2.0-13.0 mm, S-P 15.0-26.0 detik dan lama gempa 55.0-114.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak diperbolehkan mendekati pusat erupsi di kawah puncak dengan radius 3km dan menuruni kaldera."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/RAU/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/c6d9603b-0907-422e-aa45-d24dbac6a920/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Raung. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/c6d9603b-0907-422e-aa45-d24dbac6a920/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/RAU/RAU202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "HOB",
+   "nama": "Hobal",
+   "deskripsi": "Terletak di Kab/Kota Lembata, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5444°LU, Longitude 123.585°BT dan memiliki ketinggian -50.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.5444,
+    "longitude": 123.585
+   },
+   "elevation": -50.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202508052400",
+   "tanggal": "2025-08-05",
+   "dibuat_oleh": "Wilson Wuri Wuthun#Wilson Wuri Wuthun",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/WER/WER202508052400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah timur laut. Suhu udara sekitar 21.0-26.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Terasa, skala MMI I dengan amplitudo 34.5 mm, S-P tidak teramati dan lama gempa 78.0 detik. ",
+     "5 kali gempa Tektonik Jauh dengan amplitudo 4.0-22.0 mm, S-P 11.0-13.0 detik dan lama gempa 21.0-145.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "REKOMENDASI\n\n1. Masyarakat di sekitar G. Ile Werung maupun pengunjung/wisatawan untuk mewaspadai di sekitar area lokasi bualan 29 November 2021. Masyarakat direkomendasikan untuk tidak mendekati dan mengunjungi kawah puncak G. Ile Werung. \n\n2. Pemerintah Daerah (BPBD) agar selalu berkoordinasi dengan Pos Pengamatan  G. Ile Werung yang berada  di Desa Tubuk Rajan, Kecamatan Atadei, Kabupaten Lembata, NTT atau dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi di Bandung. \n\n3. Masyarakat agar tidak terpancing dengan berita yang tidak jelas sumbernya (Hoaks).\nInformasi mengenai aktivitas gunung api, gempabumi, dan gerakan tanah di Indonesia terkini dapat diperoleh melalui aplikasi/Website Magma Indonesia (https://magma.esdm.go.id) dan media sosial PVMBG (Facebook, Twitter, dan Instagram pvmbg_)."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/HOB/202508052400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/7e6529b8-e9f7-42e6-8229-43942d03b819/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Hobal. Tanggal 2025-08-05 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/7e6529b8-e9f7-42e6-8229-43942d03b819/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/WER/WER202508052400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "PEU",
+   "nama": "Peut Sague",
+   "deskripsi": "Terletak di Kab/Kota Pidie, Daerah Istimewa Aceh dengan posisi geografis di Latitude 4.914°LU, Longitude 96.329°BT dan memiliki ketinggian 2801.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": 4.914,
+    "longitude": 96.329
+   },
+   "elevation": 2801.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Muhammad Nazir",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/PEU/PEU202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca berawan hingga mendung, angin lemah hingga sedang ke arah utara dan selatan. Suhu udara sekitar 18.0-28.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "- Kegempaan nihil"
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak memasuki dan bermalam di kawasan puncak G. Peut Sagoe."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/PEU/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/481f28a1-0319-4be0-9253-6623c668a2ff/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Peut Sague. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/481f28a1-0319-4be0-9253-6623c668a2ff/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/PEU/PEU202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "KER",
+   "nama": "Kerinci",
+   "deskripsi": "Terletak di Kab/Kota KABUPATEN SOLOK SELATAN, KABUPATEN KERINCI, SUMATERA BARAT, JAMBI dengan posisi geografis di Latitude -1.697°LU, Longitude 101.264°BT dan memiliki ketinggian 3805.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -1.697,
+    "longitude": 101.264
+   },
+   "elevation": 3805.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "S. Mamory",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 100-150 meter dari puncak. ",
+    "lainnya": "- Rekaman data seismik analog dan digital\n- Terekam noise ",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/KER/KER202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah timur laut. Suhu udara sekitar 18.0-23.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "8 kali gempa Hembusan dengan amplitudo 0.4-2.0 mm dan lama gempa 33.8-41.32 detik. ",
+     "1 kali gempa Tremor Menerus dengan amplitudo 0.1-0.3 mm, dominan 0.1 mm. ",
+     "89 kali gempa Hybrid/Fase Banyak dengan amplitudo 0.4-3.1 mm, S-P tidak teramati dan lama gempa 20.02-46.7 detik. ",
+     "1 kali gempa Vulkanik Dangkal dengan amplitudo 1.6 mm dan lama gempa 14.46 detik. ",
+     "1 kali gempa Tektonik Jauh dengan amplitudo 9.9 mm, S-P 36.56 detik dan lama gempa 83.17 detik. ",
+     "11 kali gempa Low Frequency dengan amplitudo 0.4-1.9 mm dan lama gempa 13.2-28.5 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat di sekitar Gunung Api Kerinci dan pengunjung/wisatawan tidak diperbolehkan mendaki kawah yang ada dipuncak Gunung Api Kerinci di dalam radius 3 km dari kawah aktif (masyarakat dilarang beraktivitas di dalam radius bahaya/KRB III). Terkait potensi bahaya Gas Vulkanik konsentrasi tinggi serta lontaran batuan jika terjadi erupsi tiba-tiba tanpa didahului oleh gejala kenaikan aktivitas yang jelas.\n2. Sebaiknya jalur penerbangan di sekitar Gunung Api Kerinci dihindari karena sewaktu-waktu masih memiliki potensi letusan abu dengan ketinggian yang dapat mengganggu jalur penerbangan."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KER/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/5af95765-6ca5-4a21-add5-a4a5a12a8aed/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Kerinci. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/5af95765-6ca5-4a21-add5-a4a5a12a8aed/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/KER/KER202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "GML",
+   "nama": "Gamalama",
+   "deskripsi": "Terletak di Kab/Kota Ternate, Maluku Utara dengan posisi geografis di Latitude 0.8°LU, Longitude 127.33°BT dan memiliki ketinggian 1715.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": 0.8,
+    "longitude": 127.33
+   },
+   "elevation": 1715.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Triyanto",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 50-100 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/GML/GML202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga kencang ke arah timur laut dan barat. Suhu udara sekitar 22.0-31.0&deg;C. Kelembaban 76.0-83.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "7 kali gempa Tektonik Jauh dengan amplitudo 3.0-15.0 mm, S-P 12.96-14.57 detik dan lama gempa 44.59-113.75 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 15.0 mm, S-P 2.91 detik dan lama gempa 22.91 detik. ",
+     "2 kali gempa Tektonik Lokal dengan amplitudo 7.0-16.0 mm, S-P 6.72-7.48 detik dan lama gempa 41.79-43.73 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "(1) Masyarakat di sekitar G.Gamalama dan pengunjung/wisatawan agar tidak beraktivitas di dalam radius 1.5 km dari kawah puncak G.Gamalama\n(2) Pada musim hujan, masyarakat yang tinggal di sekitar aliran sungai yang berhulu di G. Gamalama agar mewaspadai potensi ancaman bahaya sekunder berupa aliran lahar."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/GML/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/17f10f3e-a98b-44b6-8d1e-0af8ae06d58f/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Gamalama. Tanggal 2026-12-04 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/17f10f3e-a98b-44b6-8d1e-0af8ae06d58f/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/GML/GML202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SBG",
+   "nama": "Sumbing",
+   "deskripsi": "Terletak di Kab/Kota Temanggung, Jawa Tengah dengan posisi geografis di Latitude -7.384°LU, Longitude 110.07°BT dan memiliki ketinggian 3371.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.384,
+    "longitude": 110.07
+   },
+   "elevation": 3371.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Maryani, A.Md",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SBG/SBG202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca berawan hingga hujan, angin lemah ke arah timur, tenggara dan barat. Suhu udara sekitar 19.7-27.2&deg;C. Kelembaban 64.7-100.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "- Kegempaan nihil"
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak mendekati dan bermalam di Kawah G. Sumbing."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SBG/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/f360bcb0-6e3a-423c-be9e-97c2305e7796/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Sumbing. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/f360bcb0-6e3a-423c-be9e-97c2305e7796/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SBG/SBG202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "MAH",
+   "nama": "Mahawu",
+   "deskripsi": "Terletak di Kab/Kota Tomohon, Sulawesi Utara dengan posisi geografis di Latitude 1.352°LU, Longitude 124.865°BT dan memiliki ketinggian 1299.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": 1.352,
+    "longitude": 124.865
+   },
+   "elevation": 1299.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Jandri Arnold Wolla",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Nihil.",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/MAH/MAH202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah utara. Suhu udara sekitar 19.0-29.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "2 kali gempa Tektonik Jauh dengan amplitudo 2.0-3.0 mm, S-P 21.0 detik dan lama gempa 47.0-52.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar G. Mahawu dan pengunjung/wisatawan agar membatasi aktivitas (tidak berlama-lama) dan tidak bermalam di area kawah aktif, serta tidak mendekati lubang hembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MAH/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/616a70f5-c162-4d70-9559-996eaa6558f8/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Mahawu. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/616a70f5-c162-4d70-9559-996eaa6558f8/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/MAH/MAH202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "LER",
+   "nama": "Lereboleng",
+   "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.365°LU, Longitude 122.833°BT dan memiliki ketinggian 1095.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.365,
+    "longitude": 122.833
+   },
+   "elevation": 1095.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "M. Nurjansyah Dwi Laksona",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/LER/LER202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah utara, timur laut dan timur. Suhu udara sekitar 21.0-31.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "9 kali gempa Tektonik Jauh dengan amplitudo 1.2-60.0 mm, S-P 12.0-32.2 detik dan lama gempa 42.0-92.0 detik. ",
+     "2 kali gempa Tektonik Lokal dengan amplitudo 3.0-4.0 mm, S-P 4.9-5.3 detik dan lama gempa 20.0-21.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "\n1) Masyarakat dan pengunjung/wisatawan tidak memasuki dan bermalam di kawasan puncak G. Lereboleng."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/LER/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/855ae22b-0a49-4603-bf62-85f2948c01ee/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Lereboleng. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/855ae22b-0a49-4603-bf62-85f2948c01ee/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/LER/LER202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "KRA",
+   "nama": "Anak Krakatau",
+   "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -6.102,
+    "longitude": 105.423
+   },
+   "elevation": 157.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Amri Puji Hidayatul Muslikhin",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah utara dan timur laut. Suhu udara sekitar 26.7-32.5&deg;C. Kelembaban 70.0-86.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Low Frequency dengan amplitudo 8.0 mm dan lama gempa 11.0 detik. ",
+     "1 kali gempa Hybrid/Fase Banyak dengan amplitudo 25.0 mm, S-P tidak teramati dan lama gempa 8.0 detik. ",
+     "1 kali gempa Tremor Menerus dengan amplitudo 1.0-9.0 mm, dominan 3.0 mm. ",
+     "1 kali gempa Vulkanik Dangkal dengan amplitudo 32.0 mm dan lama gempa 10.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. \r\n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau.\r\n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar dan hujan abu lebat, serta potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 2 km dari pusat erupsi Anak Krakatau.\r\n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat.\r\n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/0b1f5d40-6740-4529-93a3-dcaa2a040ced/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/0b1f5d40-6740-4529-93a3-dcaa2a040ced/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "BOL",
+   "nama": "Ili Boleng",
+   "deskripsi": "Terletak di Kab/Kota Wai Werang, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.342°LU, Longitude 123.258°BT dan memiliki ketinggian 1659.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.342,
+    "longitude": 123.258
+   },
+   "elevation": 1659.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Nofiyan Aji Tama#Nofiyan Aji Tama#Nofiyan Aji Tama#Nofiyan Aji Tama",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Banyak merekam nois",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/BOL/BOL202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah barat. Suhu udara sekitar 22.0-28.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "2 kali gempa Tektonik Jauh dengan amplitudo 7.2-13.5 mm, S-P 16.0 detik dan lama gempa 77.0-79.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Berdasarkan hasil analisis dan evaluasi secara menyeluruh, maka tingkat aktivitas Gunungapi Ili Boleng berada pada Level I (Normal) dengan rekomendasi :\n\r\n1. Masyarakat di sekitar G. Ili Boleng dan pengunjung/wisatawan agar tidak beraktivitas dalam radius 500 meter dari pusat kawah utama di puncak G. Ili Boleng.\r\n2. Untuk informasi lebih lanjut dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi di Bandung, Jawa Barat di nomor telepon (022) 7272606 atau Pos Pengamatan G. Ili Boleng di Wotan, Kelurahan Waiwerang kota, Kecamatan Adonara Timur, Flores Timur.\n3. Masyarakat agar memantau perkembangan aktivitas dan rekomendasi G. Ili Boleng melalui Media Sosial Badan Geologi (IG: badan.geologi, X: badan geologi_, FB: Badan Geologi, Youtube: BadanGeologiBG, WA channel: Badan Geologi Kementerian ESDM dan Threads: Badan Geologi - KESDM) serta melalui website Badan Geologi: https://geologi.esdm.go.id/pvmbg, Magma Indonesia: https://magma.esdm.go.id, dan Portal Mitigasi Bencana: https://vsi.esdm.go.id/portalmbg/.\r\n\nTingkat aktivitas G. Ili Boleng akan dievaluasi kembali secara berkala atau jika terjadi perubahan aktivitas yang signifikan. Tingkat aktivitas dan rekomendasi G. Ili Boleng ini tetap berlaku selama surat/laporan evaluasi berikutnya belum diterbitkan."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/BOL/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/89094f01-97e6-489f-9bdf-1227ed56b542/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Ili Boleng. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/89094f01-97e6-489f-9bdf-1227ed56b542/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/BOL/BOL202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "WER",
+   "nama": "Ile Werung",
+   "deskripsi": "Terletak di Kab/Kota Lembata, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.53°LU, Longitude 123.57°BT dan memiliki ketinggian 1018.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.53,
+    "longitude": 123.57
+   },
+   "elevation": 1018.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Fransiskus Desales Molo, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/WER/WER202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat. Suhu udara sekitar 24.0-31.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "5 kali gempa Tektonik Jauh dengan amplitudo 28.3-33.8 mm, S-P 20.0-28.0 detik dan lama gempa 55.0-91.0 detik. ",
+     "2 kali gempa Tektonik Lokal dengan amplitudo 29.6-37.6 mm, S-P 5.2-5.7 detik dan lama gempa 22.0-38.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat disekitar G.Ile Werung dan pengunjung/wisatawan agar membatasi aktivitas dan tidak berlama - lama berada disekitar kawah, tidak bermalam di area kawah aktif dan tidak mendekati lubang tembusan gas untuk menghindari potensi bahaya gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/WER/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/b0991eb5-3977-4fa5-96c0-34baf84d1269/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Ile Werung. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/b0991eb5-3977-4fa5-96c0-34baf84d1269/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/WER/WER202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "KLD",
+   "nama": "Kelud",
+   "deskripsi": "Terletak di Kab/Kota Kediri, Jawa Timur dengan posisi geografis di Latitude -7.93°LU, Longitude 112.308°BT dan memiliki ketinggian 1731.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.93,
+    "longitude": 112.308
+   },
+   "elevation": 1731.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Budi Prianto",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas.  Asap kawah nihil. ",
+    "lainnya": "_",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/KLD/KLD202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah tenggara dan selatan. Suhu udara sekitar 20.0-31.0&deg;C. Kelembaban 60.0-88.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "5 kali gempa Tektonik Jauh dengan amplitudo 1.5-10.5 mm, S-P 14.89-40.11 detik dan lama gempa 70.0-310.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak mendekati kawah G. Kelud dalam radius 1 km.\n\n2) Masyarakat dan penambang mewaspadai potensi lahar di sepanjang aliran sungai yang berhulu di puncak G. Kelud."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KLD/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/aceb18a8-4d7b-4c92-8664-067e6e313c7c/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Kelud. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/aceb18a8-4d7b-4c92-8664-067e6e313c7c/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/KLD/KLD202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "AMB",
+   "nama": "Ambang",
+   "deskripsi": "Terletak di Kab/Kota Kotamobagu, Sulawesi Utara dengan posisi geografis di Latitude 0.75°LU, Longitude 124.42°BT dan memiliki ketinggian 1795.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": 0.75,
+    "longitude": 124.42
+   },
+   "elevation": 1795.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Etwin Randi Porawouw",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/AMB/AMB202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah timur. Suhu udara sekitar 23.0-30.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 10.0 mm, S-P 0.5 detik dan lama gempa 4.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak  mendekati dan bermalam di sekitar kawah G. Ambang serta tidak mendekati lubang tembusan gas untuk menghindari potensi bahaya gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/AMB/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/b73ae265-4863-4310-b113-cfb85d71c2c1/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Ambang. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/b73ae265-4863-4310-b113-cfb85d71c2c1/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/AMB/AMB202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "DUK",
+   "nama": "Dukono",
+   "deskripsi": "Terletak di Kab/Kota Galela, Maluku Utara dengan posisi geografis di Latitude 1.693°LU, Longitude 127.894°BT dan memiliki ketinggian 1087.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": 1.693,
+    "longitude": 127.894
+   },
+   "elevation": 1087.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Sarjan Roboke",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dan kelabu dengan intensitas tebal tinggi sekitar 500-1000 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah timur laut. Suhu udara sekitar 26.0-30.0&deg;C. Kelembaban 68.0-69.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "2 kali gempa Tektonik Jauh dengan amplitudo 5.0-14.0 mm, S-P 13.55-23.34 detik dan lama gempa 56.17-78.85 detik. ",
+     "1 kali gempa Letusan/Erupsi dengan amplitudo 6.0 mm, dan lama gempa 38.5 detik. ",
+     "3 kali gempa Low Frequency dengan amplitudo 3.0-5.0 mm dan lama gempa 26.72-31.07 detik. ",
+     "1 kali gempa Tremor Menerus dengan amplitudo 1.0-4.0 mm, dominan 2.0 mm. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "(1)Masyarakat di sekitar G. Dukono dan pengunjung/wisatawan agar tidak beraktivitas, mendaki, dan mendekati Kawah Malupang Warirang di dalam radius 4 km.\n(2)Mengingat letusan dengan abu vulkanik secara periodik terjadi dan sebaran abu mengikuti arah dan kecepatan angin, sehingga area landaan abunya tidak tetap, maka direkomendasikan agar masyarakat di sekitar G. Dukono untuk selalu menyediakan masker/penutup hidung dan mulut untuk digunakan pada saat dibutuhkan guna menghindari ancaman bahaya abu vulkanik pada sistem pernafasan."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/DUK/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/fe1ecbe5-703f-400a-aa1a-26ee02579836/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Dukono. Tanggal 2026-12-04 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/fe1ecbe5-703f-400a-aa1a-26ee02579836/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/DUK/DUK202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "IYA",
+   "nama": "Iya",
+   "deskripsi": "Terletak di Kab/Kota Ende, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.897°LU, Longitude 121.645°BT dan memiliki ketinggian 637.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -8.897,
+    "longitude": 121.645
+   },
+   "elevation": 637.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Arza Holana Mufftah",
+   "visual": {
+    "deskripsi": "Gunung api tertutup Kabut 0-I hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 50-100 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/IYA/IYA202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca berawan hingga hujan, angin lemah ke arah tenggara dan barat daya. Suhu udara sekitar 25.8-29.2&deg;C. Kelembaban 77.4-87.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "8 kali gempa Tektonik Jauh dengan amplitudo 2.5-30.0 mm, S-P 11.66-19.17 detik dan lama gempa 49.65-91.15 detik. ",
+     "4 kali gempa Vulkanik Dalam dengan amplitudo 2.5-6.0 mm, S-P 1.59-2.34 detik dan lama gempa 13.44-24.5 detik. ",
+     "11 kali gempa Tektonik Lokal dengan amplitudo 2.0-40.0 mm, S-P 4.27-8.73 detik dan lama gempa 31.57-60.62 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat di sekitar G.iya dan Pengunjung/wisatawan di rekomendasikan agar tidak mendekati kawasan dan tidak melakukan aktivitas baik darat dan laut dalam radius 2 km dari kawah Aktif Gunung Iya, serta tidak mendekati lubang tembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/IYA/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/eb317a28-b777-44dc-88f3-d8b561db8086/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Iya. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/eb317a28-b777-44dc-88f3-d8b561db8086/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/IYA/IYA202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "WUR",
+   "nama": "Wurlali",
+   "deskripsi": "Terletak di Kab/Kota -, Maluku dengan posisi geografis di Latitude -7.125°LU, Longitude 128.675°BT dan memiliki ketinggian 868.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.125,
+    "longitude": 128.675
+   },
+   "elevation": 868.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Bernadus Paknianiwewan",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga tebal tinggi sekitar 70-90 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/WUR/WUR202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin sedang ke arah timur. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "- Kegempaan nihil"
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar G. Wurlali dan pengunjung/wisatawan agar membatasi aktivitas (tidak berlama-lama) dan tidak bermalam di area kawah aktif, serta tidak mendekati lubang tembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/WUR/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/0ff267b1-a250-445b-b7cb-ecbd2c914a2b/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Wurlali. Tanggal 2026-12-04 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/0ff267b1-a250-445b-b7cb-ecbd2c914a2b/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/WUR/WUR202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "MAR",
+   "nama": "Marapi",
+   "deskripsi": "Terletak di Kab/Kota Bukittinggi, Padang Panjang, Sumatera Barat dengan posisi geografis di Latitude -0.381°LU, Longitude 100.473°BT dan memiliki ketinggian 2891.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -0.381,
+    "longitude": 100.473
+   },
+   "elevation": 2891.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Asep Antoni",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 50-700 meter dari puncak. ",
+    "lainnya": "\nAda peningkatan aktivitas kegempaan Gunungapi Marapi, agar tetap waspada dan mematuhi zona rekomendasi dari Badan Geologi.",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/MAR/MAR202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah utara, timur laut dan barat laut. Suhu udara sekitar 16.9-19.9&deg;C. Kelembaban 99.2-100.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "5 kali gempa Hembusan dengan amplitudo 1.1-2.9 mm dan lama gempa 12.0-22.0 detik. ",
+     "1 kali gempa Letusan/Erupsi dengan amplitudo 4.3 mm, dan lama gempa 24.0 detik. ",
+     "2 kali gempa Tektonik Jauh dengan amplitudo 1.5-5.3 mm, S-P 29.6-50.3 detik dan lama gempa 94.0-119.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat di sekitar G. Marapi dan pendaki/pengunjung/wisatawan agar tidak memasuki dan tidak melakukan kegiatan di dalam wilayah radius 3 km dari pusat erupsi (Kawah Verbeek) G. Marapi.\n2. Masyarakat yang bermukim di sekitar lembah/aliran/bantaran sungai-sungai yang berhulu di puncak G. Marapi agar selalu mewaspadai potensi ancaman bahaya lahar yang dapat terjadi terutama di saat musim hujan.\n3. Jika terjadi hujan abu maka masyarakat diimbau untuk menggunakan masker penutup hidung dan mulut untuk menghindari gangguan saluran pernapasan (ISPA), serta perlengkapan lain untuk melindungi mata dan kulit. Selain itu agar mengamankan sarana air bersih serta membersihkan atap rumah dari abu vulkanik yang tebal agar tidak roboh\n4. Seluruh pihak agar menjaga suasana yang kondusif di masyarakat, tidak menyebarkan narasi bohong (hoax), dan tidak terpancing isu-isu yang tidak jelas sumbernya. Masyarakat harap selalu mengikuti arahan dari Pemerintah Daerah.\n5. Pemerintah Daerah Kota Bukittinggi, Kota Padang Panjang, Kabupaten Tanah Datar, dan Kabupaten Agam agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi di Bandung atau dengan Pos Pengamatan G. Marapi di Jl. Prof. Hazairin No.168 Bukittinggi untuk mendapatkan informasi langsung tentang aktivitas G. Marapi.\n6. Masyarakat dapat memantau perkembangan aktivitas dan rekomendasi G. Marapi melalui aplikasi android MAGMA Indonesia yang dapat diunduh dari Google Playstore atau melalui website https://magma.esdm.go.id, https://vsi.esdm.go.id, dan https://geologi.esdm.go.id."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MAR/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/e6b5d66d-4e5f-4560-bdf0-b1d1b1fb9c8c/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Marapi. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/e6b5d66d-4e5f-4560-bdf0-b1d1b1fb9c8c/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/MAR/MAR202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "GAL",
+   "nama": "Galunggung",
+   "deskripsi": "Terletak di Kab/Kota Tasikmalaya, Jawa Barat dengan posisi geografis di Latitude -7.25°LU, Longitude 108.058°BT dan memiliki ketinggian 2168.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.25,
+    "longitude": 108.058
+   },
+   "elevation": 2168.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Edi Ruhaedi, A.Md.#Edi Ruhaedi, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/GAL/GAL202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah tenggara dan barat laut. Suhu udara sekitar 17.3-23.9&deg;C. Kelembaban 85.1-100.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "2 kali gempa Tektonik Jauh dengan amplitudo 2.0-4.0 mm, S-P 10.4 detik dan lama gempa 39.1-82.31 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak  menuruni, mendekati dan bermalam di sekitar kawah G. Galunggung serta mewaspadai potensi longsor di kawasan G. Galunggung.\n\n2) Masyarakat dan pengunjung/wisatawan tidak  berenang dan mengkonsumsi air danau"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/GAL/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/e2ee8185-8da2-4dcd-96ae-f7aeaa40d110/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Galunggung. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/e2ee8185-8da2-4dcd-96ae-f7aeaa40d110/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/GAL/GAL202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "KAR",
+   "nama": "Karangetang",
+   "deskripsi": "Terletak di Kab/Kota Manado, Sulawesi Utara dengan posisi geografis di Latitude 2.78°LU, Longitude 125.406°BT dan memiliki ketinggian 1784.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": 2.78,
+    "longitude": 125.406
+   },
+   "elevation": 1784.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Nadhif Dhaifullah",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tebal tinggi sekitar 5-800 meter dari puncak. ",
+    "lainnya": "Berdasarkan hasil pemantauan, terdengar suara gemuruh hingga dentuman bertekanan lemah sampai kuat dari arah kawah yang menandakan aktivitas gunungapi masih berlangsung.\n\nMemasuki musim penghujan, masyarakat diimbau mewaspadai potensi lahar di sepanjang sungai yang berhulu di puncak, karena material erupsi yang belum terkonsolidasi mudah runtuh terbawa air hujan.\n\nWarga juga diminta menutup rapat seluruh penampungan air agar tidak terkontaminasi sebaran abu vulkanik, serta menggunakan masker saat beraktivitas di luar rumah.",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/KAR/KAR202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah utara dan barat laut. Suhu udara sekitar 20.8-24.8&deg;C. Kelembaban 89.2-100.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Vulkanik Dangkal dengan amplitudo 8.0 mm dan lama gempa 15.0 detik. ",
+     "1 kali gempa Tektonik Jauh dengan amplitudo 4.0 mm, S-P 25.0 detik dan lama gempa 71.0 detik. ",
+     "37 kali gempa Guguran dengan amplitudo 3.0-18.0 mm dan lama gempa 23.0-109.0 detik. ",
+     "1 kali gempa Letusan/Erupsi dengan amplitudo 50.0 mm, dan lama gempa 55.0 detik. ",
+     "1 kali gempa Awan Panas Guguran dengan amplitudo 4.0 mm dan lama gempa 52.0 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 50.0 mm, S-P 0.6 detik dan lama gempa 14.0 detik. ",
+     "14 kali Tremor Non-Harmonik dengan amplitudo 3.0-33.0 mm dan lama gempa 51.0-697.0 detik. ",
+     "28 kali Harmonik dengan amplitudo 2.0-50.0 mm dan lama gempa 46.0-458.0 detik. ",
+     "182 kali gempa Hembusan dengan amplitudo 6.0-50.0 mm dan lama gempa 19.0-111.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KAR/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/ca55f022-a3fc-4307-9f81-bdd30d319bc2/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Karangetang. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/ca55f022-a3fc-4307-9f81-bdd30d319bc2/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/KAR/KAR202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "TAM",
+   "nama": "Tambora",
+   "deskripsi": "Terletak di Kab/Kota Dompu, Bima, Nusa Tenggara Barat dengan posisi geografis di Latitude -8.25°LU, Longitude 118.0°BT dan memiliki ketinggian 2850.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -8.25,
+    "longitude": 118.0
+   },
+   "elevation": 2850.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Imam Baihaqi Al Hakim",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Terekam Noise Hujan",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/TAM/TAM202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah timur laut, timur, barat daya dan barat. Suhu udara sekitar 23.0-33.0&deg;C. Kelembaban 64.0-99.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "8 kali gempa Tektonik Jauh dengan amplitudo 6.0-22.0 mm, S-P 10.0-28.0 detik dan lama gempa 48.0-95.0 detik. ",
+     "17 kali gempa Vulkanik Dalam dengan amplitudo 6.0-47.0 mm, S-P 1.0-3.7 detik dan lama gempa 12.0-28.0 detik. ",
+     "5 kali gempa Tektonik Lokal dengan amplitudo 8.0-17.0 mm, S-P 4.9-9.4 detik dan lama gempa 20.0-39.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Pada tingkat aktivitas Level II (Waspada), masyarakat di sekitar Gunung Tambora serta pengunjung atau wisatawan direkomendasikan untuk tidak memasuki atau melakukan aktivitas di dalam radius 3 km dari pusat aktivitas Gunung Tambora. Selain itu masyarakat juga tidak diperbolehkan turun ke dasar kaldera, tidak mendekati kerucut parasit Doro Afi Toi maupun Doro Afi Bou, serta tidak mendekati lubang-lubang tembusan gas yang terdapat di dasar kaldera. Masyarakat juga diimbau untuk mewaspadai potensi bahaya guguran atau longsoran batuan pada tebing dan dinding kaldera, yang sewaktu-waktu dapat terjadi akibat ketidakstabilan lereng."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/TAM/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/4052482f-ba1a-4e3a-9454-e5db7468be81/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Tambora. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/4052482f-ba1a-4e3a-9454-e5db7468be81/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/TAM/TAM202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SOP",
+   "nama": "Soputan",
+   "deskripsi": "Terletak di Kab/Kota Amurang, Sulawesi Utara dengan posisi geografis di Latitude 1.1145°LU, Longitude 124.737°BT dan memiliki ketinggian 1809.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": 1.1145,
+    "longitude": 124.737
+   },
+   "elevation": 1809.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "M. Faqih Jundullah",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 20-30 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SOP/SOP202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah selatan. Suhu udara sekitar 19.0-30.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "2 kali gempa Tektonik Jauh dengan amplitudo 4.0-6.0 mm, S-P tidak teramati dan lama gempa 79.0-85.0 detik. ",
+     "1 kali gempa Vulkanik Dangkal dengan amplitudo 12.0 mm dan lama gempa 27.0 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 40.0 mm, S-P 1.0 detik dan lama gempa 27.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "(1)Masyarakat di sekitar G. Soputan maupun pengunjung/wisatawan/pendaki agar tidak beraktivitas di dalam radius 1.5 km dari puncak G. Soputan dan dalam wilayah sektoral arah barat-baratlaut sejauh 2.5 km yang merupakan daerah bukaan kawah, guna menghindari ancaman leleran lava dan awan panas guguran.     \n(2)Masyarakat yang bermukim/beraktivitas disekitar bantaran sungai yang berhulu di sekitar lereng G. Soputan juga di rekomendasikan agar mewaspadai terjadinya ancaman aliran lahar terutama ketika musim hujan, beberapa sungai yang perlu diwaspadai  di antaranya adalah S. Ranowangko, S. Lawian,  S. Popang dan Londola Kelewahu.     \n(3)Jika terjadi hujan abu, masyarakat dianjurkan menggunakan masker penutup hidung dan mulut, guna mengantisipasi terhadap gangguan saluran pernapasan."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SOP/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/1b24505c-4cec-46ac-ad41-29ea841abd36/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Soputan. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/1b24505c-4cec-46ac-ad41-29ea841abd36/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SOP/SOP202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SIN",
+   "nama": "Sinabung",
+   "deskripsi": "Terletak di Kab/Kota KABUPATEN KARO, SUMATERA UTARA dengan posisi geografis di Latitude 3.17°LU, Longitude 98.392°BT dan memiliki ketinggian 2460.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": 3.17,
+    "longitude": 98.392
+   },
+   "elevation": 2460.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Rioboniek Situmorang",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 100-300 meter dari puncak. ",
+    "lainnya": "NIHIL",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SIN/SIN202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah timur, tenggara, selatan, barat daya dan barat. Suhu udara sekitar 16.0-25.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "2 kali gempa Vulkanik Dangkal dengan amplitudo 10.0-15.0 mm dan lama gempa 6.0-8.0 detik. ",
+     "1 kali gempa Tektonik Jauh dengan amplitudo 4.0 mm, S-P 16.0 detik dan lama gempa 40.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat dan pengunjung/wisatawan agar tidak melakukan aktivitas pada desa-desa yang sudah direlokasi, serta lokasi di dalam radius radial 3 km dari puncak G.Sinabung, serta radius 4 km untuk sektoral selatan-timur\n2. Masyarakat yang berada dan bermukim di dekat sungai-sungai yang berhulu di G. Sinabung agar tetap waspada terhadap bahaya lahar.\n3. Pemerintah Daerah Kabupaten Karo agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi atau Pos Pengamatan Gunung api Sinabung"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SIN/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/cb191b3e-6c90-4c13-a6dd-c6344bb5dfe5/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Sinabung. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/cb191b3e-6c90-4c13-a6dd-c6344bb5dfe5/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SIN/SIN202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "COL",
+   "nama": "Colo",
+   "deskripsi": "Terletak di Kab/Kota Kampung Awo, Sulawesi Tengah dengan posisi geografis di Latitude -0.162°LU, Longitude 121.601°BT dan memiliki ketinggian 404.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -0.162,
+    "longitude": 121.601
+   },
+   "elevation": 404.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Andi Ainul Qahfi",
+   "visual": {
+    "deskripsi": "Gunung api tertutup Kabut 0-I hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+    "lainnya": "Terekam noise",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/COL/COL202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah utara, tenggara dan barat. Suhu udara sekitar 28.5-31.0&deg;C. Kelembaban 75.0-82.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "3 kali gempa Vulkanik Dangkal dengan amplitudo 1.4-2.4 mm dan lama gempa 7.5-9.4 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar G. Colo dan pengunjung/wisatawan agar membatasi aktivitas (tidak berlama-lama) dan tidak bermalam di area kawah aktif, serta tidak mendekati lubang tembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/COL/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/f403a4dc-43f8-44eb-a03f-f51680a7384f/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Colo. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/f403a4dc-43f8-44eb-a03f-f51680a7384f/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/COL/COL202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "DIE",
+   "nama": "Dieng",
+   "deskripsi": "Terletak di Kab/Kota null, Jawa Tengah dengan posisi geografis di Latitude -7.2°LU, Longitude 109.92°BT dan memiliki ketinggian 2565.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.2,
+    "longitude": 109.92
+   },
+   "elevation": 2565.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Dhanu Dwi Ariadi R, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas tipis, sedang hingga tebal tinggi sekitar 10-40 meter dari puncak. ",
+    "lainnya": "*Stasiun gas CO2 kawah Sikendang off*\n\n*Konsentrasi gas CO2 Kawah Timbang*\nMin 0.033%Vol, Max 0.035%Vol, Rata-rata 0.034%Vol\n\n*_Batas aman gas CO2 bagi kesehatan manusia <0.5 %Volum_*\n\n*Suhu Kawah Timbang* Min 65.5°C, Max 78°C, Rata-rata 73.7°C\n\n*Suhu Kawah Sileri*\nMin 73.6°C, Max 74.8°C, Rata-rata 74.2°C\n\n*Suhu Tanah Kawah Sileri*\nMin 26.1°C, Max 26.8°C, Rata-rata 26.5°C",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/DIE/DIE202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah utara. Suhu udara sekitar 17.0-20.0&deg;C. Kelembaban 82.7-95.7%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Tektonik Lokal dengan amplitudo 10.7 mm, S-P 0.66 detik dan lama gempa 3.61 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1.\tMasyarakat dan pengunjung/wisatawan agar tidak memasuki wilayah radius 200 meter dari pusat Kawah Sileri dan tidak diperbolehkan bermalam di sekitar kawah.\n2.\tMasyarakat dan pengunjung/wisatawan agar tidak memasuki Kawah Timbang, mewaspadai gas beracun yang dapat mengalir ke bagian hilir kawah, dan juga agar waspada saat melakukan penggalian tanah di sekitarnya karena berpotensi terancam gas CO2 beracun.\n3.\tMasyarakat dan pengunjung/wisatawan agar tidak memasuki kawah-kawah lainnya di kompleks G. Dieng yang berpotensi terjadi erupsi freatik dan/atau memiliki konsentrasi gas tinggi yang berbahaya bagi kehidupan.\n4.\tSeluruh pihak agar menjaga suasana yang kondusif di masyarakat, tidak menyebarkan narasi bohong (hoax), dan tidak terpancing isu-isu yang tidak jelas sumbernya. Masyarakat harap selalu mengikuti arahan dari Pemerintah Daerah.\n5.\tPemerintah Daerah Kabupaten Banjarnegara, Kabupaten Wonosobo, dan Kabupaten Batang agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG) di Bandung atau dengan Pos Pengamatan Gunungapi Dieng di Desa Karang Tengah, Kecamatan Batur, Kabupaten Banjarnegara, Telepon (HP) 082330123236, untuk mendapatkan informasi langsung tentang aktivitas G. Dieng.\n6.\tMasyarakat agar memantau perkembangan aktivitas dan rekomendasi G. Dieng melalui Media Sosial Badan Geologi (IG: badan.geologi, X: badan geologi_, FB: Badan Geologi, Youtube: BadanGeologiBG, WA channel: Badan Geologi Kementerian ESDM dan Threads: Badan Geologi ? KESDM) serta melalui website Badan Geologi: https://geologi.esdm.go.id/pvmbg, Magma Indonesia: https://magma.esdm.go.id, dan Portal Mitigasi Bencana: https://vsi.esdm.go.id/portalmbg/."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/DIE/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/f0d5ab23-dbd8-4c30-b12a-c710b25421e4/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Dieng. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/f0d5ab23-dbd8-4c30-b12a-c710b25421e4/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/DIE/DIE202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "LWP",
+   "nama": "Lewotobi Perempuan",
+   "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5539°LU, Longitude 122.7805°BT dan memiliki ketinggian 1703.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.5539,
+    "longitude": 122.7805
+   },
+   "elevation": 1703.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Muh. Ijlal Najihul Amal",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+    "lainnya": "NIHIL",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/LWP/LWP202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah utara dan barat laut. Suhu udara sekitar 24.3-33.3&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "18 kali gempa Tektonik Jauh dengan amplitudo 2.2-47.3 mm, S-P 13.4-33.1 detik dan lama gempa 40.0-150.0 detik. ",
+     "3 kali gempa Tektonik Lokal dengan amplitudo 2.2-14.8 mm, S-P 3.8-10.0 detik dan lama gempa 24.0-31.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar G. Lewotobi Perempuan dan pengunjung wisatawan agar tidak beraktivitas atau berada dalam radius 2 km dari pusat kawah G. lewotobi Perempuan serta tidak mendekati lubang tembusan gas yang berada di sekitar kawah untuk menghindari potensi bahaya gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/LWP/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/51e8f5ff-6b12-4fa6-b3e3-fa8939715cbc/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Perempuan. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/51e8f5ff-6b12-4fa6-b3e3-fa8939715cbc/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/LWP/LWP202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "RIN",
+   "nama": "Rinjani",
+   "deskripsi": "Terletak di Kab/Kota Karangasem, Nusa Tenggara Barat dengan posisi geografis di Latitude -8.42°LU, Longitude 116.47°BT dan memiliki ketinggian 3726.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -8.42,
+    "longitude": 116.47
+   },
+   "elevation": 3726.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Lalu Zulkarnain",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/RIN/RIN202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah timur. Suhu udara sekitar 13.0-16.0&deg;C. Kelembaban 62.0-90.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "14 kali gempa Tektonik Jauh dengan amplitudo 1.0-22.0 mm, S-P 11.5-58.0 detik dan lama gempa 33.0-143.0 detik. ",
+     "5 kali gempa Tektonik Lokal dengan amplitudo 1.0-2.0 mm, S-P 3.5-9.0 detik dan lama gempa 21.0-49.0 detik. ",
+     "2 kali Tremor Non-Harmonik dengan amplitudo 1.0 mm dan lama gempa 76.0 detik. ",
+     "1 kali gempa Hybrid/Fase Banyak dengan amplitudo 4.0 mm, S-P 1.5 detik dan lama gempa 27.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "(1)Masyarakat di sekitar G. Rinjani dan pendaki/pengunjung/wisatawan agar tidak beraktivitas/berkemah di dalam area tubuh G. Barujari termasuk di area lava baru dan seluruh area di dalam radius 1,5 km dari kawah G. Barujari. \n(2) Pendakian diperbolehkan kecuali di seluruh bagian tubuh G. Barujari (lihat poin 1), karena material lava letusan masih bertemperatur tinggi dan tidak stabil sehingga rawan untuk terjadi rockfall/longsoran batu.     \n(3)Meskipun tidak dapat dipastikan, namun potensi letusan G. Rinjani masih ada. Oleh karena itu pendaki/pengunjung/wisatawan yang beraktivitas di luar radius 1,5 km dari G. Barujari maupun masyarakat di sekitar G. Rinjani diharapkan untuk selalu menyiapkan masker, penutup hidung dan mulut serta pelindung mata agar terhindar dari infeksi saluran pernapasan akut (ISPA) dan iritasi mata jika terjadi letusan abu.       \n(4)Masyarakat di sekitar G. Rinjani diharap untuk tetap tenang namun tetap menjaga  kewaspadaan, tidak terpancing isu-isu tentang erupsi G. Rinjani yang tidak jelas sumbernya."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/RIN/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/c80b39ff-19fa-44e6-b9bf-656c3d4c9837/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Rinjani. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/c80b39ff-19fa-44e6-b9bf-656c3d4c9837/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/RIN/RIN202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "BAN",
+   "nama": "Banda Api",
+   "deskripsi": "Terletak di Kab/Kota Ambon, Maluku dengan posisi geografis di Latitude -4.523°LU, Longitude 129.881°BT dan memiliki ketinggian 641.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -4.523,
+    "longitude": 129.881
+   },
+   "elevation": 641.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Rivaldi Hasan",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah tidak teramati. ",
+    "lainnya": "NIHIL",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/BAN/BAN202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah timur dan tenggara. Suhu udara sekitar 27.0-32.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "2 kali gempa Vulkanik Dalam dengan amplitudo 2.9-17.0 mm, S-P 1.5-1.6 detik dan lama gempa 12.0-14.0 detik. ",
+     "1 kali gempa Tektonik Jauh dengan amplitudo 4.9 mm, S-P 14.0 detik dan lama gempa 56.0 detik. ",
+     "2 kali gempa Tektonik Lokal dengan amplitudo 7.6-9.6 mm, S-P 5.3-7.0 detik dan lama gempa 33.0-40.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar G. Banda Api dan pengunjung/wisatawan agar tidak beraktivitas di dalam radius 1 km dari kawah G. Banda Api."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/BAN/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/150c2917-602b-4652-b53b-61c70afdfbe5/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Banda Api. Tanggal 2026-12-04 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/150c2917-602b-4652-b53b-61c70afdfbe5/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/BAN/BAN202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "KAB",
+   "nama": "Kaba",
+   "deskripsi": "Terletak di Kab/Kota Bengkulu, Bengkulu dengan posisi geografis di Latitude -3.52°LU, Longitude 102.62°BT dan memiliki ketinggian 1952.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -3.52,
+    "longitude": 102.62
+   },
+   "elevation": 1952.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Mohamad Sifa",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "NIHIL",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/KAB/KAB202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca mendung hingga hujan, angin lemah ke arah utara, barat daya dan barat. Suhu udara sekitar 19.0-24.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 3.8 mm, S-P 1.7 detik dan lama gempa 8.3 detik. ",
+     "1 kali gempa Tektonik Jauh dengan amplitudo 25.4 mm, S-P 12.2 detik dan lama gempa 83.15 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak mendekati dan bermalam di danau kawah G. Kaba\n\n2) Masyarakat dan pengunjung/wisatawan tidak  berlama-lama di kawah-kawah G. Kaba serta di lokasi tembusan gas untuk mewaspadai potensi gas beracun.\n\n3). Masyarakat/wisatawan/pendaki di sekitar G. Kaba agar mewaspadai terjadinya semburan lumpur di kawah G. Kaba."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KAB/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/772952e2-af9e-4a84-9519-f45c3be43e49/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Kaba. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/772952e2-af9e-4a84-9519-f45c3be43e49/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/KAB/KAB202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SAL",
+   "nama": "Salak",
+   "deskripsi": "Terletak di Kab/Kota Bogor, Jawa Barat dengan posisi geografis di Latitude -6.72°LU, Longitude 106.73°BT dan memiliki ketinggian 2211.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -6.72,
+    "longitude": 106.73
+   },
+   "elevation": 2211.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Kawa Sungkawa",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SAL/SAL202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca berawan hingga hujan, angin lemah ke arah selatan. Suhu udara sekitar 24.0-31.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Tektonik Jauh dengan amplitudo 35.0 mm, S-P 15.0 detik dan lama gempa 56.1 detik. ",
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 10.0 mm, S-P 1.4 detik dan lama gempa 10.6 detik. ",
+     "1 kali gempa Tektonik Lokal dengan amplitudo 20.0 mm, S-P 4.3 detik dan lama gempa 23.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak memasuki kawah dalam radius 500 meter dari kawah-kawah yang aktif di Gunung Api Salak (Kawah Ratu, Kawah Hirup dan Kawah Paeh).\n\n2) Masyarakat dan pengunjung/wisatawan tidak  berlama-lama di kawah-kawah G. Salak serta di lokasi tembusan gas untuk mewaspadai potensi gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SAL/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/e3cdf1f0-5484-40ca-aa57-ed037f77ae8f/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Salak. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/e3cdf1f0-5484-40ca-aa57-ed037f77ae8f/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SAL/SAL202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "LWK",
+   "nama": "Lewotobi Laki-laki",
+   "deskripsi": "Terletak di Kab/Kota Larantuka, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.5389°LU, Longitude 122.7682°BT dan memiliki ketinggian 1584.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": -8.5389,
+    "longitude": 122.7682
+   },
+   "elevation": 1584.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Emanuel Rofinus Bere, A.Md.Kom.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Teramati asap kawah utama berwarna putih dengan intensitas tipis, sedang hingga tebal tinggi sekitar 50-200 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah utara dan barat laut. Suhu udara sekitar 24.3-33.3&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "23 kali Tremor Non-Harmonik dengan amplitudo 2.2-4.4 mm dan lama gempa 60.0-150.0 detik. ",
+     "18 kali gempa Tektonik Jauh dengan amplitudo 2.2-47.3 mm, S-P 13.4-33.1 detik dan lama gempa 40.0-150.0 detik. ",
+     "3 kali gempa Tektonik Lokal dengan amplitudo 2.2-14.8 mm, S-P 3.8-10.0 detik dan lama gempa 24.0-31.0 detik. ",
+     "3 kali gempa Low Frequency dengan amplitudo 7.4-22.2 mm dan lama gempa 26.0-30.0 detik. ",
+     "1 kali gempa Hembusan dengan amplitudo 7.4 mm dan lama gempa 37.0 detik. ",
+     "5 kali gempa Vulkanik Dalam dengan amplitudo 2.2-22.2 mm, S-P 1.5-2.3 detik dan lama gempa 11.0-25.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "\n1. Masyarakat di sekitar G. Lewotobi Laki-laki dan pengunjung/wisatawan tidak melakukan aktivitas apapun dalam radius 4 Km dari pusat erupsi G. Lewotobi Laki-laki .\n\n2. Masyarakat agar tenang dan mengikuti arahan Pemda serta tidak mempercayai isu-isu yang tidak jelas sumbernya.\n\n3. Masyarakat di sekitar G. Lewotobi Laki-laki mewaspadai potensi banjir lahar hujan pada sungai-sungai yang berhulu di puncak G. Lewotobi Laki-laki jika terjadi hujan dengan intensitas tinggi terutama daerah Dulipali, Padang Pasir, Nobo, Nurabelen, Klatanlo, Hokeng jaya, Boru, Nawakote.\n\n4. Masyarakat yang terdampak hujan abu G. Lewotobi Laki-laki, memakai masker/penutup hidung-mulut untuk menghindari bahaya abu vulkanik pada sistem pernafasan.\n\n5. Pemerintah Daerah senantiasa berkoordinasi dengan Pos Pengamatan G. Lewotobi Laki-laki di Desa Pululera, Kecamatan Wulanggitang, Kabupaten Folres Timur, Provinsi Nusa Tenggara Timur atau Pusat Vulkanologi dan Mitigasi Becana Geologi, Badan Geologi di Bandung. \n\n6. Pusat Vulkanologi dan Mitigasi Bencana Geologi akan selalu berkoordinasi dengan BPBD Provinsi Nusa Tenggara Timur dan Satlak PB setempat dalam memberikan informasi tentang kegiatan G. Lewotobi Laki-laki. Untuk informasi lebih jelas dapat mengubungi Pos Pengamatan G. Lewotobi Laki-laki atau mengubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi, Kementrian Energi dan Sumber Daya Mineral pada nomor telepon 022-7272606"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/LWK/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/84e9226d-8b23-4699-b68b-7e95efbb7891/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Lewotobi Laki-laki. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/84e9226d-8b23-4699-b68b-7e95efbb7891/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/LWK/LWK202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "MER",
+   "nama": "Merapi",
+   "deskripsi": "Terletak di Kab/Kota Boyolali, Daerah Istimewa Yogyakarta dan Jawa Tengah dengan posisi geografis di Latitude -7.542°LU, Longitude 110.442°BT dan memiliki ketinggian 2968.0 mdpl",
+   "status": 3,
+   "koordinat": {
+    "latitude": -7.542,
+    "longitude": 110.442
+   },
+   "elevation": 2968.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612050600",
+   "tanggal": "2026-12-05",
+   "dibuat_oleh": "Yulianto#Suratno",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-II.  Asap kawah nihil. ",
+    "lainnya": "Teramati 3 kali guguran lava ke arah Barat Daya ( Kali Sat/Putih dan Kali Bebeng) dengan jarak luncur maksimum 1500 meter.",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612050600.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin tenang ke arah timur. Suhu udara sekitar 23.9-27.4&deg;C. Kelembaban 72.3-97.0%. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "6 kali gempa Hybrid/Fase Banyak dengan amplitudo 2.0-29.0 mm, S-P 0.2-0.8 detik dan lama gempa 7.79-20.33 detik. ",
+     "2 kali gempa Vulkanik Dangkal dengan amplitudo 2.0-14.0 mm dan lama gempa 5.82-13.55 detik. ",
+     "10 kali gempa Guguran dengan amplitudo 2.0-22.0 mm dan lama gempa 28.07-125.69 detik. ",
+     "3 kali gempa Hembusan dengan amplitudo 19.0-31.0 mm dan lama gempa 51.92-72.5 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Potensi bahaya saat ini berupa guguran lava dan awanpanas pada sektor selatan-barat daya meliputi Sungai Boyong sejauh maksimal 5 km, Sungai Bedog, Krasak, Bebeng sejauh maksimal 7 km. Pada sektor tenggara meliputi Sungai Woro sejauh maksimal 3 km dan Sungai Gendol 5 km. Sedangkan lontaran material vulkanik bila terjadi letusan eksplosif dapat menjangkau radius 3 km dari puncak.\n2. Data pemantauan menunjukkan suplai magma masih berlangsung yang dapat memicu terjadinya awanpanas guguran di dalam daerah potensi bahaya.\n3. Masyarakat agar tidak melakukan kegiatan apapun di daerah potensi bahaya.\n4. Masyarakat agar mewaspadai bahaya lahar dan awanpanas guguran [ APG ] terutama saat terjadi hujan di seputar Gunung Merapi.\n5. Masyarakat agar mengantisipasi gangguan akibat abu vulkanik dari erupsi Gunung Merapi.\n6. Jika terjadi perubahan aktivitas yang signifikan, maka tingkat aktivitas Gunung Merapi akan segera ditinjau kembali."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/MER/202612050600",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/6ee1c376-d443-45eb-b67b-7ecc3c18b06b/detail",
+   "description": "Laporan 6 Jam Aktivitas Gunung Api Merapi. Tanggal 2026-12-05 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/6ee1c376-d443-45eb-b67b-7ecc3c18b06b/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/MER/MER202612050600.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "EGO",
+   "nama": "Egon",
+   "deskripsi": "Terletak di Kab/Kota Maumere, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.676°LU, Longitude 122.455°BT dan memiliki ketinggian 1661.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.676,
+    "longitude": 122.455
+   },
+   "elevation": 1661.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Heru Prambudi",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/EGO/EGO202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah tenggara, selatan dan barat daya. Suhu udara sekitar 27.0-28.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "3 kali gempa Vulkanik Dalam dengan amplitudo 8.0-32.0 mm, S-P 2.37-2.52 detik dan lama gempa 16.72-17.74 detik. ",
+     "1 kali gempa Vulkanik Dangkal dengan amplitudo 32.0 mm dan lama gempa 8.21 detik. ",
+     "12 kali gempa Tektonik Jauh dengan amplitudo 4.0-32.0 mm, S-P 12.82-27.44 detik dan lama gempa 43.41-97.84 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak  mendekati, menuruni dasar kawah serta bermalam di sekitar kawah Gunung api Egon."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/EGO/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/f7fdeea1-9d89-41d6-8ec6-b47b1732cf79/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Egon. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/f7fdeea1-9d89-41d6-8ec6-b47b1732cf79/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/EGO/EGO202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "TAL",
+   "nama": "Talang",
+   "deskripsi": "Terletak di Kab/Kota Solok, Sumatera Barat dengan posisi geografis di Latitude -0.978°LU, Longitude 100.679°BT dan memiliki ketinggian 2597.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -0.978,
+    "longitude": 100.679
+   },
+   "elevation": 2597.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Muhammad Rafi Akbar",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 10 meter dari puncak. ",
+    "lainnya": "Nihil ",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/TAL/TAL202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah selatan. Suhu udara sekitar 20.0-23.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "3 kali gempa Vulkanik Dalam dengan amplitudo 68.0-70.0 mm, S-P 0.5 detik dan lama gempa 5.0-20.0 detik. ",
+     "1 kali gempa Tektonik Jauh dengan amplitudo 5.0 mm, S-P 5.0 detik dan lama gempa 110.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1.\tMasyarakat di sekitar G. Talang dan pengunjung/wisatawan tidak mendekati dan bermalam di sekitar kawah G. Talang (Kawah Selatan dan Kawah Utama) dalam radius 500 m.\n2.\tMasyarakat di sekitar G. Talang dan pengunjung/wisatawan mewaspadai potensi longsor di kawasan Kawah Selatan G. Talang.\n3.\tMasyarakat di sekitar G. Talang diharap tenang, beraktivitas seperti biasa, tidak terpancing isu-isu tentang erupsi G. Talang dan tetap mengikuti perkembangan aktivitas G. Talang melalui aplikasi MAGMA Indonesia yang dapat diunduh di Google Playstore atau melalui website https://magma.esdm.go.id.\n4.\tPemerintah Daerah, BPBD Provinsi dan Kabupaten agar senantiasa berkoordinasi dengan Pos Pengamatan Gunung Api Talang di Batu Bajanjang, Kecamatan Lembang"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/TAL/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/91d0f837-554f-4dfa-8aed-fead3dd01378/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Talang. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/91d0f837-554f-4dfa-8aed-fead3dd01378/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/TAL/TAL202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "WEL",
+   "nama": "Arjuno Welirang",
+   "deskripsi": "Terletak di Kab/Kota Tretes, Jawa Timur dengan posisi geografis di Latitude -7.725°LU, Longitude 112.58°BT dan memiliki ketinggian 3339.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.725,
+    "longitude": 112.58
+   },
+   "elevation": 3339.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Soepartana",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/WEL/WEL202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah ke arah barat. Suhu udara sekitar 24.0-34.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "2 kali gempa Vulkanik Dalam dengan amplitudo 1.3-1.7 mm, S-P 1.3-2.2 detik dan lama gempa 10.0-11.8 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak  mendekati dan bermalam di kawah G. Welirang.\n\n2) Masyarakat dan pengunjung/wisatawan tidak  berlama-lama di Kawah G. Welirang serta di lokasi tembusan gas untuk mewaspadai potensi gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/WEL/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/46d0a421-205b-4207-b0af-52df873a948a/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Arjuno Welirang. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/46d0a421-205b-4207-b0af-52df873a948a/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/WEL/WEL202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "TPR",
+   "nama": "Tangkuban Parahu",
+   "deskripsi": "Terletak di Kab/Kota KABUPATEN SUBANG, KABUPATEN BANDUNG BARAT, Jawa Barat dengan posisi geografis di Latitude -6.77°LU, Longitude 107.6°BT dan memiliki ketinggian 2084.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -6.77,
+    "longitude": 107.6
+   },
+   "elevation": 2084.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Ade Yasser Akhmad Purwata#Ade Yasser Akhmad Purwata",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 5-30 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/TPR/TPR202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah timur dan selatan. Suhu udara sekitar 16.0-23.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Vulkanik Dalam dengan amplitudo 4.0 mm, S-P 2.0 detik dan lama gempa 14.0 detik. ",
+     "1 kali gempa Low Frequency dengan amplitudo 2.0 mm dan lama gempa 17.0 detik. ",
+     "1 kali gempa Hembusan dengan amplitudo 4.0 mm dan lama gempa 15.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1) Masyarakat dan pengunjung/wisatawan tidak menuruni dan bermalam di kawah G. Tangkuban Parahu (Kawah Ratu dan Kawah Upas)\n\n2) Masyarakat dan pengunjung/wisatawan tidak berlama-lama di Kawah Domas untuk mewaspadai potensi gas beracun."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/TPR/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/4d8c39d9-b670-4f95-86d5-83267961e407/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Tangkuban Parahu. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/4d8c39d9-b670-4f95-86d5-83267961e407/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/TPR/TPR202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "LIK",
+   "nama": "Inielika",
+   "deskripsi": "Terletak di Kab/Kota Bajawa, Nusa Tenggara Timur dengan posisi geografis di Latitude -8.73°LU, Longitude 120.98°BT dan memiliki ketinggian 1559.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -8.73,
+    "longitude": 120.98
+   },
+   "elevation": 1559.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Adrianus Dwika Mado Payong",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/LIK/LIK202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah utara, timur dan tenggara. Suhu udara sekitar 19.0-28.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "20 kali gempa Tektonik Lokal dengan amplitudo 4.0-50.0 mm, S-P 5.9-9.5 detik dan lama gempa 20.0-37.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Dalam tingkat aktivitas level 1 (Normal) Masyarakat dan pengunjung/wisatawan tidak berada/beraktivitas dalam radius 1 km dari kawah puncak G. Inelika. \n2. Masyarakat dan pengunjung/wisatawan tidak berada/beraktivitas dilokasi lokasi tembusan gas solfatara serta daerah lembah jalur gas solfatara."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/LIK/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/574e2971-9bd6-412d-bb75-6f7c8f457e2a/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Inielika. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/574e2971-9bd6-412d-bb75-6f7c8f457e2a/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/LIK/LIK202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "SOR",
+   "nama": "Sorikmarapi",
+   "deskripsi": "Terletak di Kab/Kota null, Sumatera Utara dengan posisi geografis di Latitude 0.686°LU, Longitude 99.537°BT dan memiliki ketinggian 2145.0 mdpl",
+   "status": 2,
+   "koordinat": {
+    "latitude": 0.686,
+    "longitude": 99.537
+   },
+   "elevation": 2145.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Firman Syukri",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Carrier Off",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/SOR/SOR202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca berawan hingga mendung, angin lemah ke arah timur dan barat laut. Suhu udara sekitar 19.0-26.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "- Kegempaan nihil"
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat dan pengunjung/wisatawan agar tidak memasuki wilayah radius 1500 meter dari pusat kawah utama/puncak G. Sorikmarapi.\n2. Masyarakat dan pengunjung/wisatawan tidak memasuki Kawah Sibangor Tonga, Kawah Sibangor Julu, dan kawah-kawah lainnya yang terdapat disekitar G. Sorikmarapi untuk menghindari potensi bahaya dari semburan lumpur dan/atau gas beracun yang dapat terjadi secara tiba-tiba.\n3. Seluruh pihak agar menjaga suasana yang kondusif di masyarakat, tidak menyebarkan narasi bohong (hoax), dan tidak terpancing isu-isu yang tidak jelas sumbernya. Masyarakat harap selalu mengikuti arahan dari Pemerintah Daerah.\n4. Pemerintah Daerah agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Geologi di Bandung atau dengan Pos Pengamatan G. Sorikmarapi di Desa Sibangor Tonga, Kecamatan Puncak Sorikmarapi, Kabupaten Mandailing Natal, Provinsi Sumatera Utara.\n5. Masyarakat agar memantau perkembangan aktivitas dan rekomendasi G. Sorik Marapi melalui Media Sosial Badan Geologi (IG: badan.geologi, X: badan geologi_, FB: Badan Geologi, Youtube: BadanGeologiBG, WA channel: Badan Geologi Kementerian ESDM, dan Threads: Badan Geologi - KESDM) serta melalui website Badan Geologi: https://geologi.esdm.go.id/pvmbg, Magma Indonesia: https://magma.esdm.go.id, dan Portal Mitigasi Bencana: https://vsi.esdm.go.id/portalmbg/."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/SOR/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/8e278f45-dc8a-47b9-b182-613e71e4aaf1/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Sorikmarapi. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/8e278f45-dc8a-47b9-b182-613e71e4aaf1/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/SOR/SOR202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "GUN",
+   "nama": "Guntur",
+   "deskripsi": "Terletak di Kab/Kota Tarogong, Cipanas, Jawa Barat dengan posisi geografis di Latitude -7.143°LU, Longitude 107.84°BT dan memiliki ketinggian 2249.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": -7.143,
+    "longitude": 107.84
+   },
+   "elevation": 2249.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Mazrifani Fajar Rozali, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas.  Asap kawah nihil. ",
+    "lainnya": "NIHIL",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/GUN/GUN202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah, angin lemah ke arah timur, selatan dan barat. Suhu udara sekitar 20.0-30.1&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "1 kali gempa Tektonik Jauh dengan amplitudo 1.0 mm, S-P tidak teramati dan lama gempa 52.51 detik. ",
+     "3 kali gempa Tektonik Lokal dengan amplitudo 1.0-6.0 mm, S-P 3.72-8.96 detik dan lama gempa 28.13-36.93 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat dan pengunjung/ wisatawan/ pendaki dihimbau untuk tidak mendekati kawah aktif Gunungapi Guntur"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/GUN/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/ae6878d4-0056-4ce9-8eb5-d8d61d37778e/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Guntur. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/ae6878d4-0056-4ce9-8eb5-d8d61d37778e/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/GUN/GUN202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "RUA",
+   "nama": "Ruang",
+   "deskripsi": "Terletak di Kab/Kota Tagulandang, Sulawesi Utara dengan posisi geografis di Latitude 2.3031°LU, Longitude 125.3667°BT dan memiliki ketinggian 725.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": 2.3031,
+    "longitude": 125.3667
+   },
+   "elevation": 725.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Tommy Luhut Marbun, A.Md.",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 10-20 meter dari puncak. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/RUA/RUA202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga berawan, angin lemah ke arah barat. Suhu udara sekitar 24.0-32.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "- Kegempaan nihil"
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "1. Masyarakat di sekitar G. Ruang dan pengunjung/wisatawan agar tetap waspada dan tidak memasuki wilayah radius 500 m dari pusat kawah aktif G. Ruang. \r\n2. Masyarakat yang berada di luar radius 500 m dari G. Ruang diharap tenang, beraktivitas seperti biasa, tidak terpancing isu-isu tentang erupsi G. Ruang dan tetap mengikuti perkembangan aktivitas G. Ruang melalui aplikasi MAGMA Indonesia yang dapat diunduh di Google Playstore atau melalui website https://magma.esdm.go.id, Website PVMBG https://vsi.esdm.go.id, dan Website Badan Geologi https://geologi.esdm.go.id serta media sosial PVMBG (Facebook, X, dan Instagram @pvmbg_).\r\n3. Pemerintah Daerah, BPBD Provinsi dan Kabupaten agar senantiasa berkoordinasi dengan Pos Pengamatan Gunung Api Ruang, Desa Tulusan, Kecamatan Tagulandang, Kabupaten Sitaro, Sulawesi Utara atau Badan Geologi di Bandung."
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/RUA/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/9cadc2c6-be22-4f62-ba4d-13b0d4ca11ed/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Ruang. Tanggal 2026-12-04 pukul 00:00-24:00 WITA. https://magma.esdm.go.id/volcano/activity-report/9cadc2c6-be22-4f62-ba4d-13b0d4ca11ed/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/RUA/RUA202612042400.png"
+  }
+ },
+ {
+  "gunung_api": {
+   "code": "KIE",
+   "nama": "Kie Besi",
+   "deskripsi": "Terletak di Kab/Kota Ternate, Maluku Utara dengan posisi geografis di Latitude 0.32°LU, Longitude 127.4°BT dan memiliki ketinggian 1357.0 mdpl",
+   "status": 1,
+   "koordinat": {
+    "latitude": 0.32,
+    "longitude": 127.4
+   },
+   "elevation": 1357.0
+  },
+  "laporan_terakhir": {
+   "noticenumber": "202612042400",
+   "tanggal": "2026-12-04",
+   "dibuat_oleh": "Iskandar Hi Abdulbar",
+   "visual": {
+    "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+    "lainnya": "Nihil",
+    "foto": "https://magma.vsi.esdm.go.id/img/ga/KIE/KIE202612042400.png"
+   },
+   "klimatologi": {
+    "deskripsi": "Cuaca cerah hingga mendung, angin lemah hingga sedang ke arah utara dan selatan. Suhu udara sekitar 25.0-31.0&deg;C. "
+   },
+   "gempa": {
+    "deskripsi": [
+     "4 kali gempa Tektonik Jauh dengan amplitudo 18.0-35.0 mm, S-P tidak teramati dan lama gempa 52.0-117.0 detik. "
+    ],
+    "grafik": ""
+   },
+   "rekomendasi": "Masyarakat di sekitar Gn Kie Besi dan pengunjung/pendaki agar tidak beraktifitas dalam area kawah aktif. Tidak mendekati lubang tembusan gas, serta membatasi aktifitas/tidak berlama-lama berada disekitar kawah Gn Kie Besi Makian"
+  },
+  "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KIE/202612042400",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/activity-report/cdbdb510-5773-4db6-a206-b8bf5368ea3e/detail",
+   "description": "Laporan 24 Jam Aktivitas Gunung Api Kie Besi. Tanggal 2026-12-04 pukul 00:00-24:00 WIT. https://magma.esdm.go.id/volcano/activity-report/cdbdb510-5773-4db6-a206-b8bf5368ea3e/detail",
+   "photo": "https://magma.vsi.esdm.go.id/img/ga/KIE/KIE202612042400.png"
+  }
+ }
+]

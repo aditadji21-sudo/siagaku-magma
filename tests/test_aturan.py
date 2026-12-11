@@ -1,0 +1,89 @@
+"""Test kepatuhan aturan (PRD v0.3 bagian 12). Jalankan: python -m pytest -q tests"""
+from fastapi.testclient import TestClient
+
+from backend import domain, magma
+from backend.app import app
+
+client = TestClient(app)
+
+
+def _semua_gunung():
+    with client:  # memicu lifespan -> cache terisi
+        return client.get("/api/gunung").json()["data"]
+
+
+def test_status_sama_dengan_sumber():
+    """Status consistency check: level di aplikasi = level di data MAGMA (cache/fixture)."""
+    sumber = {g["ga_code"]: g["ga_status"] for g in magma.fixture("volcano_list.json")} if not magma.is_live() else None
+    for g in _semua_gunung():
+        if sumber is not None:
+            assert g["level"] == sumber[g["kode"]], g["kode"]
+        assert g["status"] == domain.LEVEL_LABEL[g["level"]]
+
+
+def test_rekomendasi_utuh_di_naskah_dan_kartu():
+    """Verbatim test: rekomendasi di kartu dan naskah toa identik dengan cache, karakter per karakter."""
+    var, _ = domain._var_map()
+    with client:
+        for kode, v in var.items():
+            if not v.get("rekomendasi"):
+                continue
+            d = client.get(f"/api/gunung/{kode}").json()
+            assert d["rekomendasi"] == v["rekomendasi"]
+            n = client.get(f"/api/naskah/{kode}").json()["teks"]
+            assert n.count(v["rekomendasi"].strip()) == 2, kode  # DATA dibacakan dua kali
+            assert "bukan peringatan resmi" in n
+
+
+def test_atribusi_dan_badge():
+    with client:
+        d = client.get("/api/gunung/SMR").json()
+        assert "MAGMA Indonesia, PVMBG" in d["atribusi"]
+        assert d["badge"]["kode"] in {"hijau", "kuning", "merah", "demo"}
+
+
+def test_cek_titik_tidak_menyatakan_aman():
+    with client:
+        r = client.get("/api/cek-titik", params={"lat": -8.205, "lon": 113.035}).json()
+        assert "tidak menyatakan lokasi aman" in r["pesan_wajib"]
+        assert "dihitung aplikasi" in r["jarak_label"]
+        assert r["peta_krb_titik"], "titik Candipuro harus tercakup peta KRB Semeru"
+
+
+def test_validasi_input():
+    with client:
+        assert client.get("/api/cek-titik", params={"lat": 40, "lon": 113}).status_code == 422
+        assert client.get("/api/gunung/<script>").status_code in (400, 404)
+
+
+def test_provenance_lengkap():
+    for daftar in domain.PETA_KRB.values():
+        for p in daftar:
+            for k in ("judul", "penerbit", "tahun", "url_gambar", "diakses"):
+                assert p.get(k), k
+    for g in domain.GLOSARIUM:
+        assert g["provenance"]["url"] and g["provenance"]["sumber"]
+
+
+def test_simbol_pengungsian_hanya_dari_peta_resmi():
+    """Setiap simbol punya provenance ke peta KRB resmi dan jenisnya ada di legenda peta itu."""
+    legenda = {"lokasi", "arah", "arah_bersyarat", "puskesmas", "pos"}
+    url_resmi = {p["url_gambar"] for d in domain.PETA_KRB.values() for p in d}
+    for f in domain.ARAH_UNGSI["features"]:
+        pr = f["properties"]
+        assert pr["jenis"] in legenda
+        assert pr["provenance"]["url"] in url_resmi
+        assert pr["provenance"]["penerbit"] == "Badan Geologi"
+        if pr["jenis"].startswith("arah"):
+            assert 0 <= pr["arah_derajat"] < 360
+        # titik harus di dalam cakupan peta asal
+        lon, lat = f["geometry"]["coordinates"]
+        (s, w), (n, e) = domain.PETA_KRB["SMR"][0]["overlay"]["bounds"]
+        assert s <= lat <= n and w <= lon <= e, pr["id"]
+
+
+def test_lokasi_terdekat_urut_jarak():
+    a = domain.arah_ungsi(-8.205, 113.035)
+    j = [f["properties"]["jarak_km"] for f in a["lokasi_terdekat"]]
+    assert j == sorted(j) and j
+    assert "bukan jarak tempuh" in a["jarak_label"]

@@ -1,0 +1,170 @@
+[
+ {
+  "kunci": "Level I (Normal)",
+  "istilah": "Tingkat Aktivitas Normal",
+  "definisi": "Berdasarkan hasil pengamatan secara visual dan/atau instrumental dapat teramati fluktuasi, tetapi tidak memperlihatkan peningkatan kegiatan berdasarkan karaktersitik masing-masing gunung api. Ancaman bahaya berupa gas beracun dapat terjadi di pusat erupsi berdasarkan karaktersitik masing-masing gunung api.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "Level II (Waspada)",
+  "istilah": "Tingkat Aktivitas Waspada",
+  "definisi": "Berdasarkan hasil pengamatan secara visual dan/atau instrumental mulai teramati atau terekam gejala peningkatan aktivitas gunung api. Pada beberapa gunung api dapat terjadi erupsi, tetapi hanya menimbulkan ancaman bahaya di sekitar pusat erupsi berdasarkan karaktersitik masing-masing gunung api.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "Level III (Siaga)",
+  "istilah": "Tingkat Aktivitas Siaga",
+  "definisi": "Berdasarkan hasil pengamatan secara visual dan/atau instrumental teramati peningkatan kegiatan yang semakin nyata atau dapat berupa erupsi yang dapat mengancam daerah sekitar pusat erupsi, tetapi tidak mengancam pemukiman di sekitar gunung api berdasarkan karaktersitik masing-masing gunung api.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "Level IV (Awas)",
+  "istilah": "Tingkat Aktivitas Awas",
+  "definisi": "Berdasarkan hasil pengamatan secara visual dan/atau instrumental teramati peningkatan kegiatan yang semakin nyata atau dapat berupa erupsi yang dapat mengancam pemukiman di sekitar gunung api berdasarkan karaktersitik masing-masing gunung api.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "KRB III",
+  "istilah": "Kawasan Rawan Bencana Gunung Api III",
+  "definisi": "Kawasan yang sangat berpotensi terlanda awan panas, aliran lava, lontaran batu pijar, guguran lava, dan /atau gas beracun.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "KRB II",
+  "istilah": "Kawasan Rawan Bencana Gunung Api II",
+  "definisi": "Kawasan yang berpotensi terlanda awan panas, aliran lava, lontaran batu pijar, guguran lava, hujan abu lebat, hujan lumpur panas, aliran lahar, dan /atau gas beracun",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "KRB I",
+  "istilah": "Kawasan Rawan Bencana Gunung Api I",
+  "definisi": "Kawasan yang berpotensi terlanda lahar, tertimpa material jatuhan berupa hujan abu, dan/atau air dengan keasaman tinggi. Apabila letusan membesar, kawasan ini berpotensi terlanda perluasan awan panas dan tertimpa material jatuhan hujan abu lebat, serta lontaran batu pijar.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "Awan panas guguran",
+  "istilah": "Awan panas guguran",
+  "definisi": "Aliran material vulkanik yang bergerak dengan cepat dan cenderung mengikuti posisi terendah topografi (yaitu lembah), disebabkan karena ketidakstabilan material vulkanik di lereng gunung api.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "Lahar hujan",
+  "istilah": "Lahar hujan (sekunder)",
+  "definisi": "Aliran material berupa campuran air hujan dan material lepas berbagai ukuran yang berasal dari kegiatan gunung api.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "Hujan abu",
+  "istilah": "Hujan abu",
+  "definisi": "Hujan material jatuhan yang terdiri dari material lepas berukuran butir lempung sampai pasir halus.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "Lontaran batu",
+  "istilah": "Lontaran batu",
+  "definisi": "Pecahan batuan gunung api, berupa bom gunung api atau bongkah batu gunung api yang dilontarkan pada saat gunung api meletus.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "Gempa Tremor",
+  "istilah": "Gempa Tremor",
+  "definisi": "Gempa menerus terjadi di sekitar gunung api dan berasosoasi dengan pergerakan magma.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "Gempa Letusan",
+  "istilah": "Gempa Letusan",
+  "definisi": "Gempa letusan adalah gempa yang diakibatkan oleh terjadinya letusan. Amplituda maksimum dari gempa tersebut merupakan magnituda letusan. Gerakan awal dari gempa letusan adalah “push atau up” atau ke atas.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ },
+ {
+  "kunci": "Vent",
+  "istilah": "Vent",
+  "definisi": "Lubang atau kepundan di permukaan gunung api dimana material vulkanik tererupsikan.",
+  "provenance": {
+   "sumber": "Glosarium MAGMA Indonesia",
+   "penerbit": "PVMBG, Badan Geologi",
+   "url": "https://magma.esdm.go.id/education/glossary",
+   "diakses": "2026-12-11",
+   "metode": "kutip utuh (hanya spasi dirapikan)"
+  }
+ }
+]

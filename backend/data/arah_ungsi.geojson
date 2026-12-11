@@ -1,0 +1,1469 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "status": "HASIL DIGITASI OTOMATIS, BELUM DIPERIKSA TIM",
+  "gunung": "SMR",
+  "catatan": "Hanya simbol yang tercantum di peta resmi. Tidak ada titik tambahan. Wajib dicek 2 orang terhadap gambar asli sebelum submit."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.045656,
+     -8.146559
+    ]
+   },
+   "properties": {
+    "id": "SMR-01",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     928,
+     140
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "catatan": "simbol terpotong bingkai peta, dikoreksi manual"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.064626,
+     -8.146714
+    ]
+   },
+   "properties": {
+    "id": "SMR-02",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1124,
+     142
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 283
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.063515,
+     -8.149524
+    ]
+   },
+   "properties": {
+    "id": "SMR-03",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1112,
+     171
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.041739,
+     -8.150997
+    ]
+   },
+   "properties": {
+    "id": "SMR-04",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     888,
+     185
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 18
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.116775,
+     -8.153774
+    ]
+   },
+   "properties": {
+    "id": "SMR-05",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1661,
+     218
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.01741,
+     -8.156011
+    ]
+   },
+   "properties": {
+    "id": "SMR-06",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     637,
+     236
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 116
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.1137,
+     -8.155743
+    ]
+   },
+   "properties": {
+    "id": "SMR-07",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1629,
+     238
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 41
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.021454,
+     -8.157538
+    ]
+   },
+   "properties": {
+    "id": "SMR-08",
+    "jenis": "pos",
+    "nama": "Pos Pengamatan",
+    "px": [
+     678,
+     252
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.085652,
+     -8.158044
+    ]
+   },
+   "properties": {
+    "id": "SMR-09",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1340,
+     260
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 295
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.012189,
+     -8.16558
+    ]
+   },
+   "properties": {
+    "id": "SMR-10",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     582,
+     335
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 32
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.037073,
+     -8.16853
+    ]
+   },
+   "properties": {
+    "id": "SMR-11",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     839,
+     366
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 132
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.034686,
+     -8.178036
+    ]
+   },
+   "properties": {
+    "id": "SMR-12",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     814,
+     465
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 119
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.118922,
+     -8.183598
+    ]
+   },
+   "properties": {
+    "id": "SMR-13",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1682,
+     527
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 202
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.992849,
+     -8.185003
+    ]
+   },
+   "properties": {
+    "id": "SMR-14",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     382,
+     534
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 127
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.078476,
+     -8.187076
+    ]
+   },
+   "properties": {
+    "id": "SMR-15",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1264,
+     560
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.048823,
+     -8.187305
+    ]
+   },
+   "properties": {
+    "id": "SMR-16",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     959,
+     561
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 140
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.037262,
+     -8.188427
+    ]
+   },
+   "properties": {
+    "id": "SMR-17",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     840,
+     572
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 31
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.058936,
+     -8.187534
+    ]
+   },
+   "properties": {
+    "id": "SMR-18",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1063,
+     564
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 73
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.116199,
+     -8.189809
+    ]
+   },
+   "properties": {
+    "id": "SMR-19",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1653,
+     591
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.080221,
+     -8.190412
+    ]
+   },
+   "properties": {
+    "id": "SMR-20",
+    "jenis": "puskesmas",
+    "nama": "Puskesmas",
+    "px": [
+     1282,
+     595
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.121386,
+     -8.190884
+    ]
+   },
+   "properties": {
+    "id": "SMR-21",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1706,
+     602
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.000952,
+     -8.192756
+    ]
+   },
+   "properties": {
+    "id": "SMR-22",
+    "jenis": "arah_bersyarat",
+    "nama": "Arah pengungsian ketika Jembatan Gladak Perak di Curah Kobokan belum berfungsi",
+    "px": [
+     465,
+     615
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 210
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.993237,
+     -8.194815
+    ]
+   },
+   "properties": {
+    "id": "SMR-23",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     386,
+     636
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 135
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.044591,
+     -8.19654
+    ]
+   },
+   "properties": {
+    "id": "SMR-24",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     915,
+     656
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 27
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.972067,
+     -8.199725
+    ]
+   },
+   "properties": {
+    "id": "SMR-25",
+    "jenis": "arah_bersyarat",
+    "nama": "Arah pengungsian ketika Jembatan Gladak Perak di Curah Kobokan belum berfungsi",
+    "px": [
+     167,
+     686
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 215
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.999079,
+     -8.200539
+    ]
+   },
+   "properties": {
+    "id": "SMR-26",
+    "jenis": "arah_bersyarat",
+    "nama": "Arah pengungsian ketika Jembatan Gladak Perak di Curah Kobokan belum berfungsi",
+    "px": [
+     446,
+     696
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 227
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.101943,
+     -8.202442
+    ]
+   },
+   "properties": {
+    "id": "SMR-27",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1506,
+     721
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "catatan": "dipisah manual dari panah yang menempel"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.104356,
+     -8.200013
+    ]
+   },
+   "properties": {
+    "id": "SMR-28",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1530,
+     696
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 225,
+    "catatan": "dipisah manual dari simbol lokasi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.063724,
+     -8.205337
+    ]
+   },
+   "properties": {
+    "id": "SMR-29",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1112,
+     748
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 41
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.115936,
+     -8.211612
+    ]
+   },
+   "properties": {
+    "id": "SMR-30",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1649,
+     816
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 207
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.061468,
+     -8.213934
+    ]
+   },
+   "properties": {
+    "id": "SMR-31",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1088,
+     837
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 319
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.981662,
+     -8.216714
+    ]
+   },
+   "properties": {
+    "id": "SMR-32",
+    "jenis": "arah_bersyarat",
+    "nama": "Arah pengungsian ketika Jembatan Gladak Perak di Curah Kobokan belum berfungsi",
+    "px": [
+     265,
+     862
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 259
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.082017,
+     -8.216719
+    ]
+   },
+   "properties": {
+    "id": "SMR-33",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1299,
+     867
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 73
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.072241,
+     -8.219748
+    ]
+   },
+   "properties": {
+    "id": "SMR-34",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1198,
+     898
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 73
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.065307,
+     -8.220586
+    ]
+   },
+   "properties": {
+    "id": "SMR-35",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1127,
+     906
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 132
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.094961,
+     -8.221882
+    ]
+   },
+   "properties": {
+    "id": "SMR-36",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1432,
+     921
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.116523,
+     -8.221789
+    ]
+   },
+   "properties": {
+    "id": "SMR-37",
+    "jenis": "puskesmas",
+    "nama": "Puskesmas",
+    "px": [
+     1655,
+     922
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.118468,
+     -8.224283
+    ]
+   },
+   "properties": {
+    "id": "SMR-38",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1675,
+     947
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.122551,
+     -8.225702
+    ]
+   },
+   "properties": {
+    "id": "SMR-39",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1717,
+     962
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.10249,
+     -8.227161
+    ]
+   },
+   "properties": {
+    "id": "SMR-40",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1510,
+     976
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.095766,
+     -8.232977
+    ]
+   },
+   "properties": {
+    "id": "SMR-41",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1440,
+     1036
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 33
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.114837,
+     -8.234975
+    ]
+   },
+   "properties": {
+    "id": "SMR-42",
+    "jenis": "lokasi",
+    "nama": "Lokasi Pengungsian",
+    "px": [
+     1637,
+     1058
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.088228,
+     -8.237029
+    ]
+   },
+   "properties": {
+    "id": "SMR-43",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1362,
+     1078
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 68
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.077978,
+     -8.244285
+    ]
+   },
+   "properties": {
+    "id": "SMR-44",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1256,
+     1152
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 107
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.122502,
+     -8.252946
+    ]
+   },
+   "properties": {
+    "id": "SMR-45",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1715,
+     1244
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.056379,
+     -8.252488
+    ]
+   },
+   "properties": {
+    "id": "SMR-46",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1033,
+     1236
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 244
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.063757,
+     -8.256685
+    ]
+   },
+   "properties": {
+    "id": "SMR-47",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1109,
+     1280
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 197
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.081997,
+     -8.259269
+    ]
+   },
+   "properties": {
+    "id": "SMR-48",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1297,
+     1307
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 180
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.116282,
+     -8.198249
+    ]
+   },
+   "properties": {
+    "id": "SMR-49",
+    "jenis": "arah",
+    "nama": "Arah Pengungsian",
+    "px": [
+     1654,
+     678
+    ],
+    "provenance": {
+     "sumber": "Peta Kawasan Rawan Bencana Gunungapi Semeru Sektor Tenggara, Provinsi Jawa Timur",
+     "penerbit": "Badan Geologi",
+     "tahun": 2021,
+     "url": "https://magma.esdm.go.id/storage/krb-gunungapi/large/jw2AA7ojDiuY8NddQuGaJgz3OoL9lYoff8qH5Vxb.jpg",
+     "diakses": "2026-12-11",
+     "metode": "deteksi warna simbol per piksel + georeferensi grid UTM WGS84 49S tercetak (467,5 px = 5 km); arah = sumbu utama simbol, sisi terlebar = kepala panah",
+     "akurasi": "perkiraan ±30 m; arah dalam derajat dari utara grid (beda dengan utara sejati ±0,3°)",
+     "diperiksa_oleh": []
+    },
+    "arah_derajat": 0,
+    "catatan": "panah terpotong garis jalan, digabung manual"
+   }
+  }
+ ]
+}

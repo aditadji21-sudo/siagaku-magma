@@ -1,0 +1,629 @@
+{
+ "data": [
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612042400",
+    "tanggal": "2026-12-04",
+    "dibuat_oleh": "Amri Puji Hidayatul Muslikhin",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202612042400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin lemah hingga sedang ke arah utara dan timur laut. Suhu udara sekitar 26.7-32.5&deg;C. Kelembaban 70.0-86.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Low Frequency dengan amplitudo 8.0 mm dan lama gempa 11.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 32.0 mm dan lama gempa 10.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-9.0 mm, dominan 3.0 mm. ",
+      "1 kali gempa Hybrid/Fase Banyak dengan amplitudo 25.0 mm, S-P tidak teramati dan lama gempa 8.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. \r\n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau.\r\n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar dan hujan abu lebat, serta potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 2 km dari pusat erupsi Anak Krakatau.\r\n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat.\r\n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)"
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202612042400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/0b1f5d40-6740-4529-93a3-dcaa2a040ced/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-12-04 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/0b1f5d40-6740-4529-93a3-dcaa2a040ced/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202612042400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612032400",
+    "tanggal": "2026-12-03",
+    "dibuat_oleh": "Gregorius Reza Alun Samudra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202612032400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah utara. Suhu udara sekitar 26.6-32.2&deg;C. Kelembaban 74.0-87.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-11.0 mm, dominan 3.0 mm. ",
+      "1 kali gempa Low Frequency dengan amplitudo 20.0 mm dan lama gempa 6.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 46.0 mm dan lama gempa 5.0 detik. ",
+      "1 kali gempa Hybrid/Fase Banyak dengan amplitudo 43.0 mm, S-P tidak teramati dan lama gempa 5.0 detik. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 44.0 mm, S-P 0.4 detik dan lama gempa 7.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. \r\n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau.\r\n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar dan hujan abu lebat, serta potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 2 km dari pusat erupsi Anak Krakatau.\r\n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat.\r\n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)"
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202612032400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/d72af5ac-6de6-464a-8ec2-709510d6ad99/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-12-03 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/d72af5ac-6de6-464a-8ec2-709510d6ad99/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202612032400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612022400",
+    "tanggal": "2026-12-02",
+    "dibuat_oleh": "Amri Puji Hidayatul Muslikhin#Bilal Allegra Munbaits",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 5-50 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202612022400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah ke arah barat laut. Suhu udara sekitar 27.0-30.6&deg;C. Kelembaban 73.0-85.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-10.0 mm, dominan 3.0 mm. ",
+      "1 kali gempa Hybrid/Fase Banyak dengan amplitudo 42.0 mm, S-P tidak teramati dan lama gempa 18.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. \r\n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau.\r\n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar dan hujan abu lebat, serta potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 2 km dari pusat erupsi Anak Krakatau.\r\n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat.\r\n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)"
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202612022400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/3ccdb592-a457-4a2e-a634-96700bb6a4f3/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-12-02 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/3ccdb592-a457-4a2e-a634-96700bb6a4f3/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202612022400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202612012400",
+    "tanggal": "2026-12-01",
+    "dibuat_oleh": "Suwarno#Deny Mardiono, A.Md.",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202612012400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga mendung, angin lemah ke arah barat daya, barat dan barat laut. Suhu udara sekitar 25.9-29.5&deg;C. Kelembaban 84.0-86.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-3.0 mm, dominan 1.0 mm. ",
+      "2 kali gempa Hembusan dengan amplitudo 24.0-42.0 mm dan lama gempa 26.0-33.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. \r\n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau.\r\n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar dan hujan abu lebat, serta potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 2 km dari pusat erupsi Anak Krakatau.\r\n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat.\r\n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)"
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202612012400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/ccb6a0ea-f91f-4454-90ef-d4adc1df1726/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-12-01 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/ccb6a0ea-f91f-4454-90ef-d4adc1df1726/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202612012400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611302400",
+    "tanggal": "2026-11-30",
+    "dibuat_oleh": "Muhammad Dika Nurzaman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis hingga sedang tinggi sekitar 20-100 meter dari puncak. ",
+     "lainnya": "Ombak laut tenang hingga sedang",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611302400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin lemah hingga sedang ke arah barat daya, barat dan barat laut. Suhu udara sekitar 25.7-29.6&deg;C. Kelembaban 74.0-84.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Hembusan dengan amplitudo 12.0 mm dan lama gempa 34.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 22.0 mm, S-P tidak teramati dan lama gempa 52.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 0.5-5.0 mm, dominan 2.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. \r\n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau.\r\n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar dan hujan abu lebat, serta potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 2 km dari pusat erupsi Anak Krakatau.\r\n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat.\r\n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)"
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611302400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/a229d149-4a27-4ee5-8e7d-7724a76de875/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-30 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/a229d149-4a27-4ee5-8e7d-7724a76de875/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611302400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611292400",
+    "tanggal": "2026-11-29",
+    "dibuat_oleh": "Gregorius Reza Alun Samudra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611292400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin sedang ke arah timur laut, timur dan barat laut. Suhu udara sekitar 26.4-31.5&deg;C. Kelembaban 72.0-84.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 0.5-6.0 mm, dominan 3.0 mm. ",
+      "1 kali gempa Tektonik Lokal dengan amplitudo 9.5 mm, S-P 6.0 detik dan lama gempa 16.0 detik. ",
+      "1 kali gempa Tektonik Jauh dengan amplitudo 9.0 mm, S-P 14.4 detik dan lama gempa 35.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 10.0 mm dan lama gempa 27.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. \r\n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau.\r\n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar dan hujan abu lebat, serta potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 2 km dari pusat erupsi Anak Krakatau.\r\n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat.\r\n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)"
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611292400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/de023685-99a8-483b-ae31-ae02c4cff89b/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-29 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/de023685-99a8-483b-ae31-ae02c4cff89b/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611292400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611282400",
+    "tanggal": "2026-11-28",
+    "dibuat_oleh": "Gregorius Reza Alun Samudra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611282400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan, angin sedang ke arah timur laut, timur dan barat laut. Suhu udara sekitar 27.5-31.5&deg;C. Kelembaban 72.0-84.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Low Frequency dengan amplitudo 43.0 mm dan lama gempa 6.0 detik. ",
+      "1 kali gempa Hembusan dengan amplitudo 45.0 mm dan lama gempa 30.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 0.5-4.0 mm, dominan 2.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. \r\n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau.\r\n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar dan hujan abu lebat, serta potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 2 km dari pusat erupsi Anak Krakatau.\r\n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat.\r\n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)"
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611282400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/4d002492-1b76-4d62-99e4-6ef1e83ecbcc/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-28 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/4d002492-1b76-4d62-99e4-6ef1e83ecbcc/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611282400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611272400",
+    "tanggal": "2026-11-27",
+    "dibuat_oleh": "Gregorius Reza Alun Samudra",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "NIHIL",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611272400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan, angin lemah hingga sedang ke arah utara dan barat laut. Suhu udara sekitar 27.6-32.0&deg;C. Kelembaban 67.0-81.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 0.5-6.0 mm, dominan 2.0 mm. ",
+      "1 kali gempa Hembusan dengan amplitudo 22.0 mm dan lama gempa 22.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. \r\n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau.\r\n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar dan hujan abu lebat, serta potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 2 km dari pusat erupsi Anak Krakatau.\r\n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat.\r\n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)"
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611272400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/9dc71f0a-f254-401d-9cdb-9d1f8f2db3bb/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-27 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/9dc71f0a-f254-401d-9cdb-9d1f8f2db3bb/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611272400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611261200",
+    "tanggal": "2026-11-26",
+    "dibuat_oleh": "Muhammad Dika Nurzaman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan coklat dengan intensitas tipis hingga sedang tinggi sekitar 10-50 meter dari puncak. ",
+     "lainnya": "Ombak laut tenang",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611261200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan hingga hujan, angin sedang ke arah utara dan timur laut. Suhu udara sekitar 27.4-31.8&deg;C. Kelembaban 72.0-81.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 0.5-5.0 mm, dominan 2.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 5 km dari pusat erupsi Anak Krakatau.   \n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau. \n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar, hujan abu lebat, aliran lava, dan potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 5 km dari pusat erupsi Anak Krakatau. \n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat. \n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611261200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/e68c3885-4796-4353-bd35-5ebc347394ff/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-26 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/e68c3885-4796-4353-bd35-5ebc347394ff/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611261200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611260600",
+    "tanggal": "2026-11-26",
+    "dibuat_oleh": "Muhammad Dika Nurzaman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 10-30 meter dari puncak. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611260600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga mendung, angin sedang hingga kencang ke arah utara dan timur laut. Suhu udara sekitar 28.0-31.8&deg;C. Kelembaban 72.0-81.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 1.0-8.0 mm, dominan 3.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 5 km dari pusat erupsi Anak Krakatau.   \n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau. \n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar, hujan abu lebat, aliran lava, dan potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 5 km dari pusat erupsi Anak Krakatau. \n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat. \n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611260600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/06d93e7d-257d-47f0-a6fb-249a2d4f6de3/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-26 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/06d93e7d-257d-47f0-a6fb-249a2d4f6de3/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611260600.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 2,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611262400",
+    "tanggal": "2026-11-26",
+    "dibuat_oleh": "Muhammad Dika Nurzaman#Muhammad Dika Nurzaman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dan coklat dengan intensitas tipis hingga sedang tinggi sekitar 5-50 meter dari puncak. ",
+     "lainnya": "Tingkat Aktivitas Gunung Api Anak Krakatau turun dari Level III (SIAGA) menjadi Level II (WASPADA) per 26 November 2026.",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611262400.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga hujan, angin sedang hingga kencang ke arah utara dan timur laut. Suhu udara sekitar 27.4-31.8&deg;C. Kelembaban 72.0-84.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 37.0 mm, S-P tidak teramati dan lama gempa 36.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 0.5-8.0 mm, dominan 2.0 mm. ",
+      "1 kali gempa Vulkanik Dalam dengan amplitudo 54.0 mm, S-P 1.6 detik dan lama gempa 11.0 detik. ",
+      "3 kali gempa Hybrid/Fase Banyak dengan amplitudo 10.0-40.0 mm, S-P tidak teramati dan lama gempa 10.0-11.0 detik. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 38.0 mm dan lama gempa 12.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 2 km dari pusat erupsi Anak Krakatau. \r\n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau.\r\n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar dan hujan abu lebat, serta potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 2 km dari pusat erupsi Anak Krakatau.\r\n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat.\r\n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)"
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611262400",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/27b9fa53-c602-4d66-91f1-2b35688d1cae/detail",
+    "description": "Laporan 24 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-26 pukul 00:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/27b9fa53-c602-4d66-91f1-2b35688d1cae/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611262400.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611260000",
+    "tanggal": "2026-11-26",
+    "dibuat_oleh": "Muhammad Dika Nurzaman#Muhammad Dika Nurzaman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 5-20 meter dari puncak. ",
+     "lainnya": "Ombak laut tenang",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611260000.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca berawan, angin sedang ke arah utara. Suhu udara sekitar 28.0-28.3&deg;C. Kelembaban 78.0-81.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tektonik Jauh dengan amplitudo 37.0 mm, S-P tidak teramati dan lama gempa 36.0 detik. ",
+      "2 kali gempa Hybrid/Fase Banyak dengan amplitudo 18.0-40.0 mm, S-P tidak teramati dan lama gempa 10.0-11.0 detik. ",
+      "1 kali gempa Tremor Menerus dengan amplitudo 0.5-6.0 mm, dominan 3.0 mm. ",
+      "1 kali gempa Vulkanik Dangkal dengan amplitudo 38.0 mm dan lama gempa 12.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 5 km dari pusat erupsi Anak Krakatau.   \n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau. \n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar, hujan abu lebat, aliran lava, dan potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 5 km dari pusat erupsi Anak Krakatau. \n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat. \n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611260000",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/c56b7df6-6d2e-4bde-8830-7d5cb93ea70c/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-26 pukul 00:00-06:00 WIB. https://magma.esdm.go.id/volcano/activity-report/c56b7df6-6d2e-4bde-8830-7d5cb93ea70c/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611260000.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611251800",
+    "tanggal": "2026-11-25",
+    "dibuat_oleh": "Muhammad Dika Nurzaman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah nihil. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611251800.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin sedang ke arah utara. Suhu udara sekitar 28.3-29.4&deg;C. Kelembaban 76.0-78.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 0.5-11.0 mm, dominan 3.0 mm. ",
+      "1 kali gempa Hybrid/Fase Banyak dengan amplitudo 17.0 mm, S-P tidak teramati dan lama gempa 16.0 detik. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 5 km dari pusat erupsi Anak Krakatau.   \n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau. \n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar, hujan abu lebat, aliran lava, dan potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 5 km dari pusat erupsi Anak Krakatau. \n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat. \n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611251800",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/d9ce4188-9f8b-4b3e-872e-db8edd79f8d0/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-25 pukul 18:00-24:00 WIB. https://magma.esdm.go.id/volcano/activity-report/d9ce4188-9f8b-4b3e-872e-db8edd79f8d0/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611251800.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611251200",
+    "tanggal": "2026-11-25",
+    "dibuat_oleh": "Muhammad Dika Nurzaman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas hingga tertutup Kabut 0-III.  Asap kawah tidak teramati. ",
+     "lainnya": "Nihil",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611251200.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah hingga berawan, angin sedang ke arah utara. Suhu udara sekitar 29.4-33.2&deg;C. Kelembaban 66.0-76.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 0.5-6.0 mm, dominan 2.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 5 km dari pusat erupsi Anak Krakatau.   \n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau. \n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar, hujan abu lebat, aliran lava, dan potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 5 km dari pusat erupsi Anak Krakatau. \n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat. \n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611251200",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/6afdc739-500f-4be5-8776-75ad1cf73c50/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-25 pukul 12:00-18:00 WIB. https://magma.esdm.go.id/volcano/activity-report/6afdc739-500f-4be5-8776-75ad1cf73c50/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611251200.png"
+   }
+  },
+  {
+   "gunung_api": {
+    "code": "KRA",
+    "nama": "Anak Krakatau",
+    "deskripsi": "Terletak di Kab/Kota KABUPATEN LAMPUNG SELATAN, Lampung dengan posisi geografis di Latitude -6.102°LU, Longitude 105.423°BT dan memiliki ketinggian 157.0 mdpl",
+    "status": 3,
+    "koordinat": {
+     "latitude": -6.102,
+     "longitude": 105.423
+    },
+    "elevation": 157.0
+   },
+   "laporan_terakhir": {
+    "noticenumber": "202611250600",
+    "tanggal": "2026-11-25",
+    "dibuat_oleh": "Muhammad Dika Nurzaman",
+    "visual": {
+     "deskripsi": "Gunung api terlihat jelas.  Teramati asap kawah utama berwarna putih dengan intensitas tipis tinggi sekitar 5-10 meter dari puncak. ",
+     "lainnya": "Ombak laut tenang",
+     "foto": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611250600.png"
+    },
+    "klimatologi": {
+     "deskripsi": "Cuaca cerah, angin sedang ke arah utara. Suhu udara sekitar 27.0-33.6&deg;C. Kelembaban 66.0-80.0%. "
+    },
+    "gempa": {
+     "deskripsi": [
+      "1 kali gempa Tremor Menerus dengan amplitudo 0.5-10.0 mm, dominan 3.0 mm. "
+     ],
+     "grafik": ""
+    },
+    "rekomendasi": "1. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan/pendaki tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 5 km dari pusat erupsi Anak Krakatau.   \n2. Masyarakat di sekitar Gunungapi Anak Krakatau dan pengunjung/wisatawan tidak diperbolehkan memasuki dan melakukan kegiatan di dalam wilayah radius 1 km dari pulau baru di sektor barat laut dan tenggara Gunungapi Anak Krakatau. \n3. Meningkatkan kewaspadaan terhadap ancaman bahaya lontaran batu pijar, hujan abu lebat, aliran lava, dan potensi erupsi sekunder yang ditimbulkan oleh kontak panas lava, baik dengan air laut maupun air hujan dalam radius 5 km dari pusat erupsi Anak Krakatau. \n4. Masyarakat di wilayah pantai Provinsi Banten dan Lampung harap tenang dan jangan mempercayai isu-isu tentang erupsi Gunungapi Anak Krakatau yang akan menyebabkan tsunami, serta dapat melakukan kegiatan seperti biasa dengan senantiasa mengikuti arahan BPBD setempat. \n5. Untuk mengetahui informasi dapat menghubungi Pusat Vulkanologi dan Mitigasi Bencana Geologi, Badan Geologi (022) 7272606 di Bandung (Provinsi Jawa Barat) atau Pos Pengamatan Gunungapi Krakatau (0254) 651449 atau 085846324506 di Pasauran (Provinsi Banten)."
+   },
+   "url": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA/KRA/202611250600",
+   "share": {
+    "url": "https://magma.esdm.go.id/volcano/activity-report/50f48eee-439a-4ce3-a30a-eb59ed86dca2/detail",
+    "description": "Laporan 6 Jam Aktivitas Gunung Api Anak Krakatau. Tanggal 2026-11-25 pukul 06:00-12:00 WIB. https://magma.esdm.go.id/volcano/activity-report/50f48eee-439a-4ce3-a30a-eb59ed86dca2/detail",
+    "photo": "https://magma.vsi.esdm.go.id/img/ga/KRA/KRA202611250600.png"
+   }
+  }
+ ],
+ "links": {
+  "first": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA?page=1",
+  "last": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA?page=411",
+  "prev": null,
+  "next": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA?page=2"
+ },
+ "meta": {
+  "from": 1,
+  "path": "https://vsi.esdm.go.id/data/api/v2/volcano/var/KRA",
+  "to": 15,
+  "total": 6156,
+  "current_page": 1,
+  "last_page": 411,
+  "per_page": 15
+ }
+}

@@ -1,0 +1,13 @@
+Pengumuman informasi gunung api. Dibacakan dari data MAGMA Indonesia, PVMBG.
+
+Gunung {nama} berstatus {status} sejak tanggal {sejak}.
+Rekomendasi PVMBG:
+"{rekomendasi}"
+
+Saya ulangi.
+Gunung {nama} berstatus {status} sejak tanggal {sejak}.
+Rekomendasi PVMBG:
+"{rekomendasi}"
+
+Sumber: MAGMA Indonesia, PVMBG, laporan tanggal {tanggal_laporan}. Ini bukan peringatan resmi dan bukan sirine.
+Ikuti arahan pemerintah desa dan BPBD setempat.

@@ -1,0 +1,34 @@
+{
+ "success": true,
+ "data": {
+  "uuid": "0f1ce343-6e7d-4901-a279-15d81659b6ea",
+  "noticenumber": "2026SMR2282",
+  "issued": "2026-12-05 12:39:00",
+  "issued_utc": "2026-12-05T05:39:00Z",
+  "code_id": "SMR",
+  "smithsonian_id": 263300,
+  "volcano": "Semeru",
+  "cu_code": "ORANGE",
+  "prev_code": "ORANGE",
+  "location": "S 08 deg 06 min 29 sec E 112 deg 55 min 12 sec",
+  "vas": "Eruption at 0539 UTC (1239 local).",
+  "vch_summit": 0.0,
+  "vch_asl": 0,
+  "vch_other": "",
+  "remarks": null,
+  "type": "REAL",
+  "sent": true,
+  "volcano_information": {
+   "code": "SMR",
+   "name": "Semeru",
+   "latitude": -8.108,
+   "longitude": 112.92,
+   "elevation": 3676.0
+  },
+  "description": "Eruption at 0539 UTC (1239 local). Ash-cloud is not observed. ",
+  "share": {
+   "url": "https://magma.esdm.go.id/volcano/vona/issued/0f1ce343-6e7d-4901-a279-15d81659b6ea/detail",
+   "description": "Eruption at 0539 UTC (1239 local). Ash-cloud is not observed. "
+  }
+ }
+}

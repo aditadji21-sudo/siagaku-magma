@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papan Siaga · SiagaKu</title>
+<link rel="stylesheet" href="/css/papan.css">
+</head>
+<body>
+<div id="demo" class="demo" hidden>MODE DEMO · data contoh dari dokumentasi MAGMA API, bukan status terkini</div>
+<div class="wrap">
+  <header>
+    <span class="kick">Papan Siaga · info gunung api</span>
+    <span id="badge" class="badge">memuat…</span>
+  </header>
+
+  <main class="stage">
+    <section class="panel on" id="p-status" aria-label="Status">
+      <div class="label">Status gunung api</div>
+      <div id="nama" class="nama">…</div>
+      <div id="level" class="lv">…</div>
+      <div id="sejak" class="sejak"></div>
+      <div class="hint">Ikuti arahan pemerintah desa dan BPBD setempat</div>
+    </section>
+    <section class="panel" id="p-rek" aria-label="Rekomendasi">
+      <div class="label" id="rek-label">Rekomendasi PVMBG (dikutip utuh)</div>
+      <div class="rek-box"><div id="rek" class="rek"></div></div>
+    </section>
+    <section class="panel" id="p-ungsi" aria-label="Arah pengungsian" hidden>
+      <div class="label">Kalau harus mengungsi · menurut peta KRB resmi</div>
+      <div class="ungsi">
+        <div id="ungsi-peta" class="ungsi-peta"></div>
+        <div class="ungsi-ket">
+          <div id="ungsi-judul" class="ungsi-judul"></div>
+          <ul id="ungsi-leg"></ul>
+          <div id="ungsi-dekat" class="ungsi-dekat"></div>
+          <div class="kecil">Lingkaran = titik balai desa. Gambar asli Badan Geologi, posisi perkiraan. Perintah dan tempat mengungsi ditetapkan pemerintah daerah/BPBD.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Sumber: MAGMA Indonesia, PVMBG · <span id="laporan"></span> · <b>bukan kanal peringatan resmi</b></span>
+    <span id="dots" class="dots" aria-hidden="true"></span>
+  </footer>
+</div>
+<div id="kontrol" class="kontrol">
+  <button id="btn-mulai" type="button">⛶ Mulai layar penuh</button>
+  <button id="btn-baca" type="button" hidden>🔊 Bacakan</button>
+</div>
+<script src="/js/papan.js"></script>
+</body>
+</html>
