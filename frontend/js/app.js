@@ -40,6 +40,36 @@
     return m ? `${+m[3]} ${BLN[+m[2] - 1]} ${m[1]}${m[4] ? " " + m[4] : ""}` : (x || "");
   }
 
+  // Epoch detik (waktu data diambil dari MAGMA) → "13 Des 16.05 WIB"
+  function jamWib(epoch) {
+    if (!epoch) return "";
+    const d = new Date(epoch * 1000), p = new Intl.DateTimeFormat("id-ID", { timeZone: "Asia/Jakarta", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(d);
+    const v = (t) => p.find((x) => x.type === t)?.value || "";
+    return `${v("day")} ${BLN[d.toLocaleString("en-US", { timeZone: "Asia/Jakarta", month: "numeric" }) - 1]} ${v("hour")}.${v("minute")} WIB`;
+  }
+  // "Cara membaca level": definisi Level I–IV dikutip utuh dari glosarium MAGMA (bukan tulisan aplikasi).
+  function bukaCaraLevel() {
+    const lv = [1, 2, 3, 4].map((l) => ({ l, g: state.glos.find((x) => x.kunci === `Level ${["", "I", "II", "III", "IV"][l]} (${["", "Normal", "Waspada", "Siaga", "Awas"][l]})`) }));
+    openSheet(h("h3", {}, "Cara membaca level gunung api"),
+      h("ol", { class: "lv-guide" }, lv.map(({ l, g }) => h("li", { class: `l${l}` },
+        h("b", {}, h("i", { class: `dot l${l}`, "aria-hidden": "true" }), `Level ${["", "I", "II", "III", "IV"][l]} · ${["", "Normal", "Waspada", "Siaga", "Awas"][l]}`),
+        h("p", {}, g ? g.definisi : "Definisi belum tersedia dari glosarium MAGMA.")))),
+      h("p", { class: "calc" }, "Definisi dikutip utuh dari glosarium MAGMA. Level ditetapkan PVMBG, bukan oleh aplikasi ini."));
+  }
+  // Swatch lapisan: warna dan bentuk sama dengan simbologi di peta.
+  // poly = poligon (isi), line = garis, point = penanda. Warna kelas WMS diambil dari gambar legenda resmi server PVMBG
+  // (urutan baris legenda); tile dipasang opacity 0.7, swatch ikut 0.7 supaya sama dengan yang terlihat di peta.
+  const SW_WMS = { krb: ["#FF8497", "#FFCDDE", "#FFFF66"], rekomendasi: ["#0000FF"], prakiraan: ["#0700C8", "#FFFF00", "#00FF00"],
+    "gerakan-tanah": ["#00FFFF", "#00FF00", "#FFFF00"], gempa: ["#FF00FF", "#FFFF00", "#00FF00"], tsunami: ["#FFFF00", "#00FF00", "#FF00FF"] };
+  function swatch(jenis, warna = [], alpha = 1) {
+    const s = h("span", { class: `sw sw-${jenis}`, "aria-hidden": "true" });
+    if (jenis === "poly") warna.forEach((c) => s.append(h("i", { style: `background:${c};opacity:${alpha}` })));
+    else if (jenis === "line") s.append(h("i", { style: `border-top-color:${warna[0]}` }));
+    else if (jenis === "point") warna.forEach((c) => s.append(h("i", { style: `background:${c}` })));
+    return s;
+  }
+  function pasangSwatch(baris, sw) { const lb = baris.querySelector("label"); lb.insertBefore(sw, lb.querySelector("span")); return baris; }
+
   // Ilustrasi jenis bahaya: gambar animasi buatan tim (skematis, bukan skala, bukan prakiraan).
   // Definisi resmi diambil dari glosarium MAGMA bila ada; kalimat singkat di bawah gambar dari SiagaKu.
   const BAHAYA = {
@@ -510,13 +540,24 @@
   function kotakCari() {
     const inp = h("input", { type: "search", id: "cari-gunung", maxlength: "60", placeholder: "mis. Semeru", autocomplete: "off" });
     const saran = h("ul", { class: "saran", hidden: true });
+    const jml = h("span", { class: "cari-n", "aria-live": "polite" }, "");
+    const hapus = h("button", { class: "cari-x", type: "button", hidden: true, "aria-label": "Hapus pencarian", onclick: () => { inp.value = ""; inp.dispatchEvent(new Event("input")); inp.focus(); } }, ikon("x"));
     inp.addEventListener("input", () => {
       const q = inp.value.trim().toLowerCase();
-      const hs = q ? state.gunung.filter((g) => g.nama.toLowerCase().includes(q)).slice(0, 8) : [];
-      saran.replaceChildren(...hs.map((g) => h("li", {}, h("a", { href: `#/gunung/${g.kode}` }, h("span", {}, g.nama), h("small", { class: "muted" }, g.status)))));
-      saran.hidden = !hs.length;
+      const semua = q ? state.gunung.filter((g) => g.nama.toLowerCase().includes(q)) : [];
+      const hs = semua.slice(0, 8);
+      saran.replaceChildren(...(hs.length ? hs.map((g) => h("li", {}, h("a", { href: `#/gunung/${g.kode}` }, h("span", {}, g.nama), h("small", { class: "muted" }, g.status))))
+        // Keadaan kosong: sebut apa yang dicari dan beri contoh nama yang ada di data.
+        : q ? [h("li", { class: "saran-kosong" }, h("b", {}, `Tidak ada gunung bernama "${inp.value.trim()}".`),
+          h("span", {}, `Coba nama lain, mis. ${state.gunung.filter((g) => g.level >= 3).map((g) => g.nama).slice(0, 2).join(" atau ") || "Semeru"}.`))] : []));
+      saran.hidden = !q;
+      hapus.hidden = !q;
+      jml.textContent = q ? `${semua.length} cocok` : "";
     });
-    return h("form", { class: "search", role: "search", onsubmit: (e) => { e.preventDefault(); const x = saran.querySelector("a"); if (x) location.hash = x.getAttribute("href"); } }, h("label", { class: "field-l", for: "cari-gunung" }, "Cari gunung"), inp, saran);
+    inp.addEventListener("keydown", (e) => { if (e.key === "Escape" && inp.value) { e.stopPropagation(); hapus.click(); } });
+    return h("form", { class: "search", role: "search", onsubmit: (e) => { e.preventDefault(); const x = saran.querySelector("a"); if (x) location.hash = x.getAttribute("href"); } },
+      h("label", { class: "field-l", for: "cari-gunung" }, "Cari gunung", jml),
+      h("div", { class: "cari-box" }, h("span", { class: "cari-ik", "aria-hidden": "true" }, ikon("magnifying-glass")), inp, hapus), saran);
   }
   function formKoordinat() {
     return h("form", { class: "coord", hidden: true, onsubmit: (e) => {
@@ -565,8 +606,9 @@
         : id === "rekomendasi" ? h("small", {}, "Area berwarna = zona rekomendasi resmi. Isi rekomendasinya dibaca di halaman gunung.") : img);
       const cb = h("input", { type: "checkbox", checked: on, onchange: () => { cb.checked ? lyr.addTo(m) : lyr.remove(); leg.hidden = !cb.checked; } });
       if (on) lyr.addTo(m);
-      return h("div", { class: "layer" }, h("label", {}, cb, h("span", {}, h("b", {}, judul), h("small", {}, ket), leg)),
+      const baris = h("div", { class: "layer" }, h("label", {}, cb, h("span", {}, h("b", {}, judul), h("small", {}, ket), leg)),
         infoBtn(judul, WMS_PROV, "Kode warna mengikuti legenda resmi dari server PVMBG. Arti tiap kode belum kami terjemahkan; lihat legenda dan dokumentasi PVMBG."));
+      return SW_WMS[id] ? pasangSwatch(baris, swatch("poly", SW_WMS[id], 0.7)) : baris;
     });
   }
 
@@ -591,12 +633,35 @@
     const adaStatus = state.gunung.some((g) => g.level != null);
     const fk = formKoordinat();
     const lapisanBox = h("div", {}, h("p", { class: "calc" }, "Memuat lapisan…"));
-    const sec = (judul, ...isi) => h("section", { class: "side-sec" }, h("h2", {}, judul), ...isi);
+    // Header seksi: nomor urut (dihitung saat render), judul, dan hitungan dari isi seksi itu sendiri.
+    let noSec = 0;
+    const sec = (judul, hitung, ...isi) => {
+      const n = String(++noSec).padStart(2, "0");
+      return h("section", { class: "side-sec", "aria-labelledby": `sec-${n}` },
+        h("header", { class: "sec-h" }, h("span", { class: "sec-no", "aria-hidden": "true" }, n), h("h2", { id: `sec-${n}` }, judul),
+          hitung ? h("span", { class: "sec-c" }, hitung) : null), ...isi);
+    };
+    const NAMA_LV = ["", "Normal", "Waspada", "Siaga", "Awas"], ROM = ["", "I", "II", "III", "IV"];
+    const tertinggi = Math.max(0, ...state.gunung.map((g) => g.level || 0));
+    const nTertinggi = state.gunung.filter((g) => g.level === tertinggi).length;
+    const hitungAktif = h("span", {}, "");
+    const menuSaya = h("nav", { class: "side-menu" },
+      h("button", { type: "button", onclick: () => lokasiSaya("ungsi") }, ikon("compass"), "Kalau harus mengungsi, ke mana?"),
+      h("a", { href: "#/status" }, ikon("mountains"), "Status gunung hari ini"),
+      h("a", { href: "#/kabar" }, ikon("chat-circle-text"), "Ada kabar beredar, benar nggak?"),
+      h("a", { href: "#/desa" }, ikon("megaphone"), "Saya perangkat desa / takmir"));
     const tglSide = h("button", { class: "side-grip", type: "button", "aria-expanded": "false", onclick: () => {
       const o = side.classList.toggle("open"); tglSide.setAttribute("aria-expanded", String(o)); tglSide.replaceChildren(ikon(o ? "caret-down" : "caret-up"), o ? "Tutup" : "Status, lapisan & menu");
     } }, ikon("caret-up"), "Status, lapisan & menu");
 
     side.replaceChildren(
+      // Pita instrumen: tiga angka dari data MAGMA yang sudah dimuat (tanpa angka karangan).
+      h("div", { class: "rail-pita", role: "group", "aria-label": "Ringkasan hari ini" },
+        h("div", { class: "rp" }, h("b", { class: "rp-v" }, String(state.gunung.length)), h("span", { class: "rp-k" }, "gunung dipantau")),
+        h("div", { class: "rp" }, h("b", { class: "rp-v" }, tertinggi ? [h("i", { class: `dot l${tertinggi}`, "aria-hidden": "true" }), ROM[tertinggi]] : "-"),
+          h("span", { class: "rp-k" }, tertinggi ? `tertinggi · ${nTertinggi} ${NAMA_LV[tertinggi]}` : "status belum ada")),
+        h("div", { class: "rp" }, h("b", { class: "rp-v rp-t" }, jamWib(state.badge?.waktu).split(" ").slice(2).join(" ") || "-"),
+          h("span", { class: "rp-k" }, state.badge?.waktu ? `data ${jamWib(state.badge.waktu).split(" ").slice(0, 2).join(" ")}` : "waktu data belum ada"))),
       h("div", { class: "side-top hero", "data-enter": "" },
         h("h1", {}, "Cek bahaya gunung api di tempat Anda"),
         h("p", {}, "Zona rawan, status gunung, dan arahan resmi PVMBG untuk satu titik."),
@@ -604,23 +669,31 @@
         h("p", { class: "side-or" }, "atau ketuk titik di peta · ", h("button", { class: "linkbtn", type: "button", onclick: () => { fk.hidden = !fk.hidden; } }, "masukkan koordinat")),
         fk, tglSide),
       h("div", { class: "side-more" },
-        sec("Saya mau…", h("nav", { class: "side-menu" },
-          h("button", { type: "button", onclick: () => lokasiSaya("ungsi") }, ikon("compass"), "Kalau harus mengungsi, ke mana?"),
-          h("a", { href: "#/status" }, ikon("mountains"), "Status gunung hari ini"),
-          h("a", { href: "#/kabar" }, ikon("chat-circle-text"), "Ada kabar beredar, benar nggak?"),
-          h("a", { href: "#/desa" }, ikon("megaphone"), "Saya perangkat desa / takmir"))),
-        sec("Status gunung api hari ini",
-          h("div", { style: "margin:-4px 0 8px" }, badgeEl(state.badge)),
-          !adaStatus ? null : atas.length ? h("div", { class: "chips" }, atas.map((g) => h("a", { class: "vchip", href: `#/gunung/${g.kode}` },
-            h("span", { class: `dot l${g.level}`, "aria-hidden": "true" }), g.nama, h("small", {}, g.status))))
-            : h("p", { class: "muted" }, "Tidak ada gunung api Level III atau IV."),
+        sec("Saya mau…", `${menuSaya.children.length} pilihan`, menuSaya),
+        sec("Status gunung api hari ini", !adaStatus ? "belum ada data" : atas.length ? [4, 3].map((l) => [l, atas.filter((g) => g.level === l).length]).filter(([, n]) => n).map(([l, n]) => `${n} ${NAMA_LV[l]}`).join(" · ") : "0 Siaga/Awas",
+          h("div", { class: "st-badge" }, badgeEl(state.badge)),
+          // Baris status: bar kiri + chip (titik + angka romawi + nama level), jadi level tidak dibaca dari warna saja.
+          !adaStatus ? null : atas.length ? h("ul", { class: "st-list" }, atas.map((g) => h("li", {}, h("a", { class: `st-row l${g.level}`, href: `#/gunung/${g.kode}` },
+            h("span", { class: "st-n" }, g.nama),
+            h("span", { class: "st-lv" }, h("i", { class: `dot l${g.level}`, "aria-hidden": "true" }), `${ROM[g.level]} · ${NAMA_LV[g.level]}`)))))
+            : h("p", { class: "muted" }, "Tidak ada gunung api Level III atau IV hari ini."),
           adaStatus ? h("p", { class: "side-small" }, `${lv2} gunung Level II (Waspada). `, h("a", { href: "#/status" }, "Lihat semua status")) : null,
           kotakCari()),
-        titikTersimpan().length ? sec("Tersimpan di HP ini", h("nav", { class: "side-menu" }, titikTersimpan().map((t) =>
+        titikTersimpan().length ? sec("Tersimpan di HP ini", `${titikTersimpan().length} titik`, h("nav", { class: "side-menu" }, titikTersimpan().map((t) =>
           h("a", { href: `#/titik/${t.lat},${t.lon}` }, ikon("download-simple"), `${t.judul}`, h("small", { class: "muted", style: "margin-left:auto;font-weight:400" }, fmtWaktu(t.waktu)))))) : null,
-        sec("Kenali bahaya gunung api", h("div", { class: "bahaya-grid kecil" }, Object.keys(BAHAYA).map(kartuBahaya))),
-        sec("Lapisan peta", h("p", { class: "calc", style: "margin:-4px 0 4px" }, "Hanya data resmi. Ketuk i untuk melihat sumbernya."), lapisanBox),
-        h("div", { class: "side-foot" }, "Sumber: MAGMA Indonesia, PVMBG. ", h("b", {}, "Bukan kanal peringatan resmi."), " Ikuti arahan BPBD setempat. ", infoBtn("Data status dan rekomendasi", MAGMA_PROV))));
+        sec("Kenali bahaya gunung api", `${Object.keys(BAHAYA).length} jenis`, h("div", { class: "bahaya-grid kecil" }, Object.keys(BAHAYA).map(kartuBahaya))),
+        sec("Lapisan peta", hitungAktif, h("p", { class: "calc", style: "margin:0 0 4px" }, "Hanya data resmi. Ketuk i untuk melihat sumbernya."), lapisanBox),
+        // Kaki rail: atribusi wajib (Ket. Teknis 8.1) + jam data + cara membaca level dari glosarium MAGMA.
+        h("div", { class: "side-foot" },
+          h("p", {}, "Sumber: MAGMA Indonesia, PVMBG · Badan Geologi", state.badge?.waktu ? ` · data ${jamWib(state.badge.waktu)}` : "", ". ", infoBtn("Data status dan rekomendasi", MAGMA_PROV)),
+          h("p", {}, h("b", {}, "Bukan kanal peringatan resmi."), " Ikuti arahan BPBD setempat."),
+          h("button", { class: "linkbtn", type: "button", onclick: bukaCaraLevel }, "Cara membaca level"))));
+    // Hitungan "N lapisan aktif" mengikuti checkbox yang benar-benar tercentang.
+    const segarkanAktif = () => { const n = lapisanBox.querySelectorAll(".layer input[type=checkbox]:checked").length; hitungAktif.textContent = `${n} lapisan aktif`; };
+    lapisanBox.addEventListener("change", segarkanAktif);
+    // Esc menutup sheet di layar < 1024px (tombol pembuka yang sama).
+    const escSheet = (e) => { if (!side.isConnected) return document.removeEventListener("keydown", escSheet); if (e.key === "Escape" && side.classList.contains("open") && document.getElementById("sheet")?.hidden !== false) { tglSide.click(); tglSide.focus(); } };
+    document.addEventListener("keydown", escSheet);
 
     m.on("click", (e) => {
       const { lat, lng } = e.latlng;
@@ -642,19 +715,37 @@
       return h("div", { class: "layer" }, h("label", {}, cb, h("span", {}, h("b", {}, judul), h("small", {}, ket))), prov);
     };
     const krbItem = item("Peta KRB resmi (gambar)", peta.length ? peta.map((p) => `${namaPeta(p)} (${p.tahun})`).join(" · ") : "belum ada", L_krb, fokus, pk ? infoBtn("Peta KRB resmi", provPeta(pk)) : null);
+    const swGunung = h("span", { class: "sw sw-point", "aria-hidden": "true" }, [1, 2, 3, 4].map((l) => h("i", { class: `dot l${l}` })));
+    const swSimbol = h("span", { class: "sw sw-img", "aria-hidden": "true" }); swSimbol.innerHTML = svgSimbol("lokasi", null);
+    const [wKrb, wRek, wPrak, wGt, wGempa, wTsu] = lapisanWms(m);
+    // Tiga klaster; jumlah aktif per grup ikut checkbox. Grup ketiga tertutup awal supaya seksi tidak memanjang 3 layar.
+    const grup = (judul, buka, ...baris) => {
+      const c = h("span", { class: "grp-c" }, "");
+      const d = h("details", { class: "lgrp", open: buka }, h("summary", {}, h("span", {}, judul), c), ...baris);
+      const hitung = () => { const cb = d.querySelectorAll(".layer input[type=checkbox]"); c.textContent = `${[...cb].filter((x) => x.checked).length}/${cb.length} aktif`; };
+      d.addEventListener("change", hitung); queueMicrotask(hitung);
+      return d;
+    };
     lapisanBox.replaceChildren(
-      h("div", { class: "layer" }, h("label", {}, h("input", { type: "checkbox", checked: true, onchange: (e) => { e.target.checked ? L_gunung.addTo(m) : L_gunung.remove(); } }),
+      grup("Gunung api", true,
+      pasangSwatch(h("div", { class: "layer" }, h("label", {}, h("input", { type: "checkbox", checked: true, onchange: (e) => { e.target.checked ? L_gunung.addTo(m) : L_gunung.remove(); } }),
         h("span", {}, h("b", {}, "Gunung api & status hari ini"), h("small", { class: "legend-mini" }, [1, 2, 3, 4].map((l) => h("span", {}, h("i", { class: `dot l${l}` }), ["", "Normal", "Waspada", "Siaga", "Awas"][l]))))),
-        infoBtn("Status gunung api", MAGMA_PROV)),
-      item("Radius dari rekomendasi", `${radius.length} gunung · digambar aplikasi dari teks rekomendasi`, L_radius, false,
-        infoBtn("Radius dari rekomendasi", { ...MAGMA_PROV, metode: "angka 'radius N km' diambil dari teks rekomendasi resmi; ketentuan sektor tidak digambar, baca kalimat aslinya" })),
-      krbItem,
-      item("Simbol pengungsian", `${simbol.features.length} simbol dari peta KRB ${peta.map((p) => namaPeta(p).split(" ")[0]).join(" dan ")} · belum diperiksa tim`, L_simbol, true,
-        simbol.features[0] ? infoBtn("Simbol pengungsian", simbol.features[0].properties.provenance, "Hasil digitasi otomatis dari peta resmi, lalu dicek visual. Belum diperiksa dua anggota tim.") : null),
-      ...lapisanWms(m),
+        infoBtn("Status gunung api", MAGMA_PROV)), swGunung),
+      pasangSwatch(item("Radius dari rekomendasi", `${radius.length} gunung · digambar aplikasi dari teks rekomendasi`, L_radius, false,
+        infoBtn("Radius dari rekomendasi", { ...MAGMA_PROV, metode: "angka 'radius N km' diambil dari teks rekomendasi resmi; ketentuan sektor tidak digambar, baca kalimat aslinya" })), swatch("line", ["#B5441B"])),
+      wRek),
+      grup("Zona KRB & pengungsian", true,
+      wKrb,
+      pasangSwatch(krbItem, h("span", { class: "sw sw-img", "aria-hidden": "true" }, ikon("map-trifold"))),
+      pasangSwatch(item("Simbol pengungsian", `${simbol.features.length} simbol dari peta KRB ${peta.map((p) => namaPeta(p).split(" ")[0]).join(" dan ")} · belum diperiksa tim`, L_simbol, true,
+        simbol.features[0] ? infoBtn("Simbol pengungsian", simbol.features[0].properties.provenance, "Hasil digitasi otomatis dari peta resmi, lalu dicek visual. Belum diperiksa dua anggota tim.") : null), swSimbol),
       h("div", { class: "simbol-leg" }, [["lokasi", "Lokasi Pengungsian"], ["arah", "Arah Pengungsian"], ["arah_bersyarat", "Arah bersyarat (Jembatan Gladak Perak)"], ["puskesmas", "Puskesmas"], ["pos", "Pos Pengamatan"]]
         .map(([j, t]) => { const i = h("i", {}); i.innerHTML = svgSimbol(j, j.startsWith("arah") ? 90 : null); return h("span", {}, i, t); })),
-      ...peta.map((p) => h("button", { class: "btn btn--secondary", type: "button", onclick: () => { side.classList.remove("open"); if (!m.hasLayer(L_krb)) { L_krb.addTo(m); krbItem.querySelector("input").checked = true; } m.fitBounds(p.overlay.bounds, { paddingTopLeft: [lebar(), 0] }); }, style: "margin-top:8px;width:100%" }, ikon("compass"), `Lihat peta KRB ${namaPeta(p)}`)));
+      ...peta.map((p) => h("button", { class: "btn btn--secondary", type: "button", onclick: () => { side.classList.remove("open"); if (!m.hasLayer(L_krb)) { L_krb.addTo(m); krbItem.querySelector("input").checked = true; } m.fitBounds(p.overlay.bounds, { paddingTopLeft: [lebar(), 0] }); }, style: "margin-top:8px;width:100%" }, ikon("compass"), `Lihat peta KRB ${namaPeta(p)}`))),
+      grup("Bahaya geologi lain", false, wPrak, wGt, wGempa, wTsu));
+    segarkanAktif();
+    // Tombol "Lihat peta KRB" mencentang checkbox lewat kode (tanpa event change): hitungan disegarkan setelah klik apa pun.
+    lapisanBox.addEventListener("click", () => setTimeout(() => { segarkanAktif(); lapisanBox.querySelectorAll("details.lgrp").forEach((d) => d.dispatchEvent(new Event("change"))); }, 0));
     if (fokus) fokusSmr();
   }
 

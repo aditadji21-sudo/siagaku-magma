@@ -32,11 +32,12 @@ def badge(fetched_at):
     if fetched_at is None:
         return {"kode": "merah", "teks": "Status belum bisa diambil dari MAGMA. Buka magma.esdm.go.id"}
     menit = (time.time() - fetched_at) / 60
+    waktu = int(fetched_at)  # epoch detik saat data diambil dari MAGMA; dipakai UI untuk "Diperbarui 13 Des 16.05 WIB"
     if menit <= 30:
-        return {"kode": "hijau", "teks": "Diperbarui baru saja" if menit < 1 else f"Diperbarui {int(menit)} menit lalu"}
+        return {"kode": "hijau", "teks": "Diperbarui baru saja" if menit < 1 else f"Diperbarui {int(menit)} menit lalu", "waktu": waktu}
     if menit <= 360:
-        return {"kode": "kuning", "teks": f"Data {int(menit // 60)} jam lalu. Cek juga magma.esdm.go.id"}
-    return {"kode": "merah", "teks": "Data mungkin sudah berubah. Buka magma.esdm.go.id"}
+        return {"kode": "kuning", "teks": f"Data {int(menit // 60)} jam lalu. Cek juga magma.esdm.go.id", "waktu": waktu}
+    return {"kode": "merah", "teks": "Data mungkin sudah berubah. Buka magma.esdm.go.id", "waktu": waktu}
 
 
 def haversine_km(lat1, lon1, lat2, lon2):

@@ -12,4 +12,17 @@
   --display-weight: 400;
   --display-tracking: -0.035em;
   --display-tracking-xl: -0.04em;
+  /* Rail peta. Warna UI rail dibatasi 6 peran: ink, muted, surface, bg, accent, hairline.
+     Pita & kaki rail memakai ink sebagai permukaan gelap (bukan --p-inv-surface) supaya tidak jadi warna ke-7. */
+  --rail-w: 340px;
+  --row-h: 40px;
+  --hairline: rgba(21, 20, 18, 0.08);
+  --surface-dark: var(--p-ink);
+  --row-hover: rgba(21, 20, 18, 0.04);
+  --eyebrow-size: 11px;
+  --eyebrow-track: 0.06em;
+  --eyebrow-font: var(--font-mono);
 }
+@media (min-width: 1024px) and (max-width: 1279px) { :root { --rail-w: 300px; } }
+/* Radius maks 8px di seluruh situs. Kit (dilarang diedit) memberi soft = 8/12/20; ditimpa di sini karena brand.css dimuat sesudah kit. */
+html[data-radius="soft"] { --r-sm: 4px; --r-md: 6px; --r-lg: 8px; --r-btn: 6px; }
