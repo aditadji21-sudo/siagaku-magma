@@ -25,5 +25,12 @@ class Default(WorkerEntrypoint):
 
     async def scheduled(self, controller, env, ctx):
         """Cron Trigger: ambil data MAGMA sesuai jadwal di `wrangler.jsonc`."""
-        runtime.set_env(env, ctx)
+        import logging
+
+        runtime.set_env(getattr(self, "env", None) or env, ctx)
+        if not runtime.cfg("MAGMA_APP_ID"):
+            # Jangan pernah catat nilainya; hanya nama binding untuk diagnosis.
+            logging.getLogger("sync").error(
+                "kredensial tidak terbaca dari binding; nama yang terlihat: %s", runtime.nama_binding()
+            )
         await sync.run_due(getattr(controller, "cron", "") or "")

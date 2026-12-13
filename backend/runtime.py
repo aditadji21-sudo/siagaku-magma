@@ -33,8 +33,10 @@ log = logging.getLogger("runtime")
 MODE = "worker" if os.getenv("SIAGAKU_RUNTIME") == "worker" else "local"
 DATA = Path(__file__).parent / "data"
 _DIR_CACHE = Path(__file__).resolve().parent.parent / "cache_tiles"
-_URL_CACHE = "https://siagaku.internal/cache/"
-_URL_ASET = "https://siagaku.internal/"
+_URL_CACHE = "https://siagaku.internal/cache/"
+
+_URL_ASET = "https://siagaku.internal/"
+
 _origin = "https://siagaku.internal"  # origin Worker sebenarnya, dipasang entrypoint/middleware
 
 _env = None  # binding Worker (env), diisi oleh entrypoint
@@ -48,15 +50,40 @@ def set_env(env, ctx=None):
 
 
 def cfg(nama: str, bawaan: str = "") -> str:
-    """Konfigurasi: binding Worker (vars/secret) lebih dulu, lalu environment lokal."""
+    """Konfigurasi: binding Worker (vars/secret) lebih dulu, lalu environment lokal.
+
+    Binding bisa datang sebagai objek Python (skill-nya sudah diconvert) atau sebagai
+    JsProxy mentah pada Cron Trigger, jadi akses atribut dicoba dulu lalu akses indeks.
+    """
     if _env is not None:
+        nilai = None
         try:
             nilai = getattr(_env, nama)
         except Exception:
             nilai = None
+        if nilai in (None, ""):
+            try:  # JsProxy mentah (env pada scheduled event)
+                nilai = _env[nama]
+            except Exception:
+                nilai = None
         if nilai not in (None, ""):
             return str(nilai)
     return os.getenv(nama, bawaan)
+
+
+def nama_binding() -> list:
+    """Nama binding yang terlihat dari Worker (untuk diagnosis; tanpa nilainya)."""
+    if _env is None:
+        return []
+    try:
+        from js import Object
+
+        return [str(k) for k in Object.keys(_env)]
+    except Exception:
+        try:
+            return [str(k) for k in vars(_env)]
+        except Exception:
+            return ["<tidak terbaca>"]
 
 
 def load_data(nama: str) -> str:
@@ -98,7 +125,8 @@ def _headers_js(headers: dict):
     return _to_js(headers, dict_converter=_Object.fromEntries)
 
 
-async def _worker_get(url: str, params: dict | None, headers: dict, timeout: float) -> Hasil:
+async def _worker_get(url: str, params: dict | None, headers: dict, timeout: float,
+                      method: str = "GET") -> Hasil:
     from js import AbortController, Uint8Array, clearTimeout, fetch
     from pyodide.ffi import create_once_callable
     from js import setTimeout as js_set_timeout
@@ -108,7 +136,7 @@ async def _worker_get(url: str, params: dict | None, headers: dict, timeout: flo
     ctl = AbortController.new()
     timer = js_set_timeout(create_once_callable(lambda: ctl.abort()), int(timeout * 1000))
     try:
-        r = await fetch(url, _headers_js({"headers": headers, "signal": ctl.signal}))
+        r = await fetch(url, _headers_js({"method": method, "headers": headers, "signal": ctl.signal}))
         buf = await r.arrayBuffer()
         body = bytes(Uint8Array.new(buf).to_py())
         return Hasil(int(r.status), r.headers.get("content-type") or "", body, r.headers.get("retry-after"))
@@ -136,6 +164,28 @@ async def http_get(url: str, params: dict | None = None, headers: dict | None = 
             raise HttpError(str(e)) from None
         return Hasil(r.status_code, r.headers.get("content-type", ""), r.content, r.headers.get("retry-after"))
     return await _worker_get(url, params, h, timeout)
+
+
+async def http_post(url: str, params: dict | None = None, headers: dict | None = None,
+                    timeout: float = 20, user_agent: str | None = None) -> Hasil:
+    """POST keluar tanpa badan (MAGMA login memakai query param).
+
+    Dokumentasi MAGMA: `POST /api/login/stakeholder?app_id=..&secret_key=..`.
+    Lokal memakai httpx, Worker memakai fetch.
+    """
+    h = dict(headers or {})
+    if user_agent:
+        h.setdefault("User-Agent", user_agent)
+    if MODE == "local":
+        httpx = importlib.import_module("httpx")
+
+        try:
+            async with httpx.AsyncClient(timeout=timeout) as c:
+                r = await c.post(url, params=params, headers=h)
+        except httpx.HTTPError as e:
+            raise HttpError(str(e)) from None
+        return Hasil(r.status_code, r.headers.get("content-type", ""), r.content, r.headers.get("retry-after"))
+    return await _worker_get(url, params, h, timeout, "POST")
 
 
 # ---------- cache tile (Cache API di Worker, berkas di lokal) ----------

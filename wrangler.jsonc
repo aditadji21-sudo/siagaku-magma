@@ -11,7 +11,7 @@
   //   npx wrangler secret put MAGMA_SECRET_KEY
   "vars": {
     "SIAGAKU_RUNTIME": "worker",
-    "MAGMA_BASE_URL": "https://magma.esdm.go.id",
+    "MAGMA_BASE_URL": "https://vsi.esdm.go.id/data",
     "RATE_PER_MIN": "30"
   },
   "assets": {

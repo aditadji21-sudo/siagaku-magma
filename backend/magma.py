@@ -80,7 +80,7 @@ async def _token() -> str:
         raise MagmaError("MAGMA_BASE_URL / MAGMA_APP_ID / MAGMA_SECRET_KEY belum diisi di server")
     store.put("auth:last_login_attempt", time.time())
     try:
-        r = await runtime.http_get(
+        r = await runtime.http_post(
             f"{b}/api/login/stakeholder", params={"app_id": app_id, "secret_key": secret}, timeout=20
         )
     except runtime.HttpError as e:
