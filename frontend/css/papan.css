@@ -60,3 +60,5 @@ header{border-bottom:1px solid transparent;padding-bottom:1.2vh;transition:borde
   .lv{animation:none!important}
   .dots i{transition:none;transform:none}
 }
+
+.ik{width:1.1em;height:1.1em;fill:currentColor;vertical-align:-.18em;margin-right:.4em}

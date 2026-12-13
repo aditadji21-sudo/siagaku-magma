@@ -35,6 +35,18 @@
 .link-back { font-weight: 500; font-size: 15px; display: inline-flex; min-height: 44px; align-items: center; }
 .link-back:hover { color: var(--action); }
 
+/* ---------- ikon (sprite Phosphor, /ikon/ikon.svg): ukurannya ikut teks, warnanya ikut currentColor ---------- */
+.ik { width: 1.15em; height: 1.15em; flex: none; fill: currentColor; vertical-align: -0.2em; }
+.btn .ik { width: 18px; height: 18px; }
+.btn:has(.ik) { gap: var(--s-2); }
+.loc .ik { width: 15px; height: 15px; margin-right: 4px; vertical-align: -2px; color: var(--action); }
+.side-menu .ik { width: 20px; height: 20px; color: var(--muted); transition: color var(--m-in, 150ms) var(--ease); }
+.side-menu a:hover .ik, .side-menu button:hover .ik { color: var(--action); }
+.info .ik { width: 16px; height: 16px; }
+.sheet-x { display: grid; place-items: center; }
+.sheet-x .ik { width: 20px; height: 20px; }
+.side-grip { display: none; align-items: center; justify-content: center; gap: var(--s-2); }
+
 /* ---------- unsur kecil ---------- */
 .muted { color: var(--muted); }
 .calc { font-size: 14px; color: var(--muted); margin: var(--s-2) 0 0; }
@@ -216,7 +228,7 @@ select.pick:focus { border-color: var(--action); box-shadow: 0 0 0 3px color-mix
   .side-top > p { font-size: 15px; margin: var(--s-2) 0 var(--s-3); }
   .side-more { display: none; }
   .side.open .side-more { display: block; }
-  .side-grip { display: block; width: 100%; min-height: 44px; margin-top: var(--s-3); border: 0; border-radius: var(--r-sm); background: var(--tint); font: 500 14px var(--font-text); color: var(--ink); cursor: pointer; }
+  .side-grip { display: flex; width: 100%; min-height: 44px; margin-top: var(--s-3); border: 0; border-radius: var(--r-sm); background: var(--tint); font: 500 14px var(--font-text); color: var(--ink); cursor: pointer; }
   .side-sec { padding: var(--s-4); }
   .view-map .leaflet-top.leaflet-left { left: 0; }
   .view-map .leaflet-bottom.leaflet-right { top: 0; bottom: auto; max-width: 70%; }
@@ -267,3 +279,7 @@ select.pick:focus { border-color: var(--action); box-shadow: 0 0 0 3px color-mix
   .minimap { height: 320px; }
   .print-only { display: block !important; margin-bottom: var(--s-4); }
 }
+
+/* tombol berlabel panjang di panel peta boleh turun baris, tidak terpotong */
+.side .btn { white-space: normal; height: auto; min-height: var(--btn-h); padding-block: 10px; line-height: 1.3; text-align: left; justify-content: flex-start; }
+.side .side-cta { justify-content: center; }
