@@ -61,6 +61,7 @@
     localStorage.setItem(KUNCI_SIMPAN, JSON.stringify(daftar.slice(0, 5)));
     tombol.disabled = false;
     tombol.textContent = gagal ? `Tersimpan sebagian (${gagal} gagal)` : "✓ Tersimpan di HP ini";
+    window.siagakuToast?.(gagal ? `${gagal} berkas gagal disimpan — coba lagi saat sinyal membaik.` : "Data titik ini tersimpan di HP, bisa dibuka tanpa sinyal.");
   }
 
   async function api(path) {
@@ -81,12 +82,26 @@
   const lv = (level, teks) => h("span", { class: `lv l${level || 0}` }, istilah(teks));
 
   // ---------- sheet: glosarium & provenance ----------
+  let fokusSebelum = null, tundaTutup = null;
+  const gerakHidup = () => document.documentElement.classList.contains("js-gerak");
   function openSheet(...nodes) {
+    clearTimeout(tundaTutup);
+    if ($("#sheet").hidden) fokusSebelum = document.activeElement;
     $("#sheet-body").replaceChildren(...nodes.filter(Boolean));
     $("#sheet").hidden = false;
     $(".sheet-x").focus();
   }
-  const closeSheet = () => { $("#sheet").hidden = true; };
+  function closeSheet() {
+    const s = $("#sheet");
+    if (!s || s.hidden) return;
+    s.classList.remove("buka");
+    clearTimeout(tundaTutup);
+    tundaTutup = setTimeout(() => {
+      s.hidden = true;
+      if (fokusSebelum && fokusSebelum.isConnected) fokusSebelum.focus();  // kembalikan fokus ke tombol asal
+      fokusSebelum = null;
+    }, gerakHidup() ? 180 : 0);
+  }
   $(".sheet-x").addEventListener("click", closeSheet);
   $("#sheet").addEventListener("click", (e) => { if (e.target.id === "sheet") closeSheet(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeSheet(); });
@@ -146,7 +161,8 @@
     return m;
   }
   function markerGunung(m, g, popup = true) {
-    const mk = L.circleMarker([g.lat, g.lon], { radius: g.level >= 2 ? 8 : 5, weight: 2, color: "#fff", fillColor: LEVEL_WARNA[g.level] || "#888", fillOpacity: 0.95 });
+    const mk = L.circleMarker([g.lat, g.lon], { radius: g.level >= 2 ? 8 : 5, weight: 2, color: "#fff", fillColor: LEVEL_WARNA[g.level] || "#888", fillOpacity: 0.95,
+      className: g.level >= 3 ? `mk-l${g.level}` : undefined });
     if (popup) {
       mk.bindPopup(() => h("div", {}, h("b", {}, g.nama), h("br"), g.status, h("br"),
         h("a", { class: "btn primary sm", href: `#/gunung/${g.kode}` }, "Lihat info lengkap")));
@@ -287,7 +303,12 @@
         d.url_laporan ? h("a", { class: "btn", href: d.url_laporan, target: "_blank", rel: "noopener" }, "Laporan lengkap di MAGMA") : null));
   }
   const pesan = (teks, cls = "warn") => APP.replaceChildren(h("div", { class: "wrap" }, h("div", { class: cls }, teks), h("p", {}, h("a", { href: "#/" }, "← Beranda"))));
-  const memuat = (teks = "Memuat…") => APP.replaceChildren(h("div", { class: "wrap" }, h("p", { class: "empty" }, teks)));
+  // Kerangka muat: siluetnya menyerupai isi sebenarnya supaya tata letak tidak melompat.
+  const memuat = (teks = "Memuat data…") => {
+    const k = (cls) => h("div", { class: `sk ${cls}`, "aria-hidden": "true" });
+    APP.replaceChildren(h("div", { class: "sk-wrap", "aria-busy": "true" },
+      h("p", { class: "sk-sr", role: "status" }, teks), k("sk-h"), k("sk-card"), k("sk-row"), k("sk-row"), k("sk-row")));
+  };
 
   // ---------- halaman: Kartu Saya (hasil cek titik) ----------
   async function pageTitik(lat, lon, fokus) {
@@ -323,7 +344,7 @@
       h("div", { class: "crumb" }, h("a", { href: "#/" }, "← Kembali ke peta")),
       g && g.level == null ? h("div", { class: "warn", style: "margin-bottom:12px" }, "Status dan rekomendasi gunung belum bisa diambil dari MAGMA saat ini. Cek magma.esdm.go.id. Zona dan bahaya geologi di bawah tetap diambil dari peta resmi PVMBG.") : null,
 
-      h("section", { class: "sum", "aria-labelledby": "sum-h" },
+      h("section", { class: `sum s${g?.level || 0}`, "aria-labelledby": "sum-h" },
         h("div", { class: `sum-top l${g?.level || 0}` },
           h("div", { class: "loc" }, `📍 ${lat.toFixed(4)}, ${lon.toFixed(4)}${tempat ? " · " + tempat : ""}`),
           h("h1", { id: "sum-h" }, judul),
@@ -375,7 +396,7 @@
 
     APP.replaceChildren(h("div", { class: "wrap" },
       h("div", { class: "crumb" }, h("a", { href: "#/status" }, "← Status semua gunung"), h("a", { href: "#/" }, "Peta →")),
-      h("section", { class: "sum" },
+      h("section", { class: `sum s${d.level || 0}` },
         h("div", { class: `sum-top l${d.level}` },
           h("div", { class: "loc" }, [d.kabupaten, d.provinsi].filter(Boolean).join(", ")),
           h("h1", {}, `Gunung ${d.nama}`),
@@ -585,7 +606,7 @@
       const label = { 4: "Level IV (Awas)", 3: "Level III (Siaga)", 2: "Level II (Waspada)" }[l];
       wrap.append(h("div", { class: "grp" }, lv(l, label), `${g.length} gunung`));
       if (!g.length) wrap.append(h("p", { class: "muted" }, "Tidak ada."));
-      g.forEach((x) => wrap.append(h("a", { class: "row-item", href: `#/gunung/${x.kode}` },
+      g.forEach((x) => wrap.append(h("a", { class: `row-item rl${x.level}`, href: `#/gunung/${x.kode}` },
         h("span", {}, h("b", {}, x.nama), h("small", {}, [x.kabupaten, x.provinsi].filter(Boolean).join(", "))),
         h("small", {}, x.sejak ? `sejak ${x.sejak}` : ""))));
     }
@@ -649,7 +670,7 @@
           h("p", { class: "muted", style: "margin-top:0" }, "Rekomendasi dibacakan utuh dan diulang. Hanya kalimat pembuka dan penutup yang tetap dari kami. Jangan dipotong atau diringkas."),
           h("div", { class: "naskah" }, n.teks),
           h("div", { class: "btn-row", style: "margin-top:12px" }, tombolBacakan(kode),
-            h("button", { class: "btn", type: "button", onclick: (e) => { const b = e.currentTarget; navigator.clipboard?.writeText(n.teks).then(() => { b.textContent = "✓ Tersalin"; }); } }, "📋 Salin"),
+            h("button", { class: "btn", type: "button", onclick: (e) => { const b = e.currentTarget; navigator.clipboard?.writeText(n.teks).then(() => { b.textContent = "✓ Tersalin"; window.siagakuToast?.("Naskah disalin ke papan klip"); setTimeout(() => { b.textContent = "📋 Salin"; }, 2400); }); } }, "📋 Salin"),
             h("button", { class: "btn", type: "button", onclick: () => window.print() }, "🖨 Cetak"))),
         h("p", { class: "calc" }, "Ini bukan sirine atau peringatan resmi. Gunakan bersama arahan pemerintah desa dan BPBD."),
         sumberFooter({ badge: n.badge }));

@@ -36,6 +36,26 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:2vw;fle
 .kontrol button{font:inherit;font-size:15px;background:#3A332C;color:#F3E9DA;border:1px solid #5A4E44;border-radius:10px;padding:10px 14px;cursor:pointer}
 body.kiosk .kontrol{opacity:0;transition:opacity .3s}
 body.kiosk .kontrol:hover{opacity:.9}
-@media (prefers-reduced-motion:reduce){.panel{transition:none}}
 .ungsi-dekat{color:#F0B27A;font-weight:600}
 @media (max-width:700px){footer{padding-bottom:64px}}
+
+/* ---------- poles papan: aksen level, denyut, dan gerak panel ---------- */
+/* Garis aksen di bawah header mengikuti status gunung; hanya satu animasi dipakai,
+   dan hanya untuk Level IV, supaya perhatian tidak terpecah. */
+header{border-bottom:1px solid transparent;padding-bottom:1.2vh;transition:border-color .6s}
+.wrap:has(.lv.l1) header{border-bottom-color:#3E5C36}
+.wrap:has(.lv.l2) header{border-bottom-color:#6B5518}
+.wrap:has(.lv.l3) header{border-bottom-color:#7A3A1A}
+.wrap:has(.lv.l4) header{border-bottom-color:#7A2018}
+.lv.l3{text-shadow:0 0 38px rgba(240,160,96,.30)}
+.lv.l4{text-shadow:0 0 42px rgba(255,123,107,.40);animation:denyut4 2s ease-in-out infinite}
+@keyframes denyut4{0%,100%{opacity:1}50%{opacity:.84}}
+.panel{transform:translateY(14px);transition:opacity .62s ease,transform .62s cubic-bezier(.16,.84,.28,1)}
+.panel.on{transform:none}
+.dots i{transition:background .4s,transform .4s}
+.dots i.on{transform:scale(1.25)}
+@media (prefers-reduced-motion:reduce){
+  .panel{transition:none;transform:none}
+  .lv{animation:none!important}
+  .dots i{transition:none;transform:none}
+}
