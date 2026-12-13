@@ -9,8 +9,82 @@
   "background_color": "#F3F2EF",
   "theme_color": "#151412",
   "icons": [
-    { "src": "/ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "/ikon/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/ikon/ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/ikon/ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/ikon/ikon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "categories": [
+    "utilities",
+    "weather",
+    "navigation"
+  ],
+  "shortcuts": [
+    {
+      "name": "Cek lokasi saya",
+      "short_name": "Cek lokasi",
+      "description": "Status gunung, zona rawan, dan arahan resmi untuk titik Anda",
+      "url": "/#/?cek=1",
+      "icons": [
+        {
+          "src": "/ikon/ikon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Status gunung hari ini",
+      "short_name": "Status",
+      "url": "/#/status",
+      "icons": [
+        {
+          "src": "/ikon/ikon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Cek kabar beredar",
+      "short_name": "Cek kabar",
+      "url": "/#/kabar",
+      "icons": [
+        {
+          "src": "/ikon/ikon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Papan Siaga Desa",
+      "short_name": "Papan desa",
+      "url": "/papan.html",
+      "icons": [
+        {
+          "src": "/ikon/ikon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }

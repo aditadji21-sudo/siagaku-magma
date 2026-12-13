@@ -144,7 +144,7 @@
   async function api(path) {
     let r;
     try { r = await fetch(path, { headers: { Accept: "application/json" } }); }
-    catch (_) { throw new Error(navigator.onLine ? "Gagal menghubungi server." : "Tidak ada sinyal, dan data ini belum pernah disimpan di HP ini."); }
+    catch (_) { throw new Error(navigator.onLine ? "Server SiagaKu tidak menjawab." : "Tidak ada sinyal, dan data ini belum pernah disimpan di HP ini."); }
     const sejak = r.headers.get("X-Offline-Sejak");
     if (sejak !== null) tandaiOffline(sejak || "?"); else if (navigator.onLine && state.offlineSejak) tandaiOffline(null);
     if (!r.ok) {
@@ -576,6 +576,28 @@
     cariSuara();
   }
 
+  // ---------- pasang sebagai aplikasi (PWA) ----------
+  // Android/Windows/ChromeOS (Chrome, Edge): pakai dialog pasang bawaan browser. iPhone/iPad dan Safari Mac
+  // tidak punya dialog itu, jadi tampilkan langkah manual. Tidak ada toko aplikasi; yang dipasang tetap web ini.
+  let ajakPasang = null;
+  window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); ajakPasang = e; });
+  window.addEventListener("appinstalled", () => { ajakPasang = null; window.siagakuToast?.("SiagaKu sudah terpasang. Buka dari ikon di layar utama."); });
+  const sudahTerpasang = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  function bukaPasang() {
+    if (ajakPasang) { const e = ajakPasang; ajakPasang = null; return e.prompt(); }
+    const ua = navigator.userAgent;
+    const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    const safariMac = !ios && /Macintosh/.test(ua) && /Safari/.test(ua) && !/Chrome|Chromium|Edg|Firefox/.test(ua);
+    const langkah = ios ? [["Buka halaman ini di ", h("b", {}, "Safari"), "."], ["Ketuk tombol ", h("b", {}, "Bagikan"), " (kotak dengan panah ke atas)."],
+      ["Pilih ", h("b", {}, "Tambah ke Layar Utama"), ", lalu ", h("b", {}, "Tambah"), "."]]
+      : safariMac ? [["Di menu ", h("b", {}, "File"), ", pilih ", h("b", {}, "Tambahkan ke Dock"), "."]]
+      : [["Buka menu browser (", h("b", {}, "⋮"), " atau ", h("b", {}, "…"), ")."],
+        ["Pilih ", h("b", {}, "Instal aplikasi"), " atau ", h("b", {}, "Tambahkan ke layar utama"), ". Di Edge Windows: ", h("b", {}, "Aplikasi › Instal situs ini sebagai aplikasi"), "."]];
+    openSheet(h("h3", {}, "Pasang SiagaKu"),
+      h("ol", { class: "pasang-l" }, langkah.map((l) => h("li", {}, ...l))),
+      h("p", { class: "calc" }, "Yang dipasang adalah web ini, bukan aplikasi dari toko. Halaman dan data yang pernah dibuka tetap bisa dilihat tanpa sinyal, dengan label waktu datanya."));
+  }
+
   function lokasiSaya(fokus) {
     if (!navigator.geolocation) return pilihManual("Perangkat ini tidak mendukung lokasi.");
     navigator.geolocation.getCurrentPosition(
@@ -704,7 +726,8 @@
       h("button", { type: "button", onclick: () => lokasiSaya("ungsi") }, ikon("compass"), "Kalau harus mengungsi, ke mana?"),
       h("a", { href: "#/status" }, ikon("mountains"), "Status gunung hari ini"),
       h("a", { href: "#/kabar" }, ikon("chat-circle-text"), "Ada kabar beredar, benar nggak?"),
-      h("a", { href: "#/desa" }, ikon("megaphone"), "Saya perangkat desa / takmir"));
+      h("a", { href: "#/desa" }, ikon("megaphone"), "Saya perangkat desa / takmir"),
+      sudahTerpasang() ? null : h("button", { type: "button", onclick: bukaPasang }, ikon("download-simple"), "Pasang di HP / laptop (bisa tanpa sinyal)"));
     const tglSide = h("button", { class: "side-grip", type: "button", "aria-expanded": "false", onclick: () => {
       const o = side.classList.toggle("open"); tglSide.setAttribute("aria-expanded", String(o)); tglSide.replaceChildren(ikon(o ? "caret-down" : "caret-up"), o ? "Tutup" : "Status, lapisan & menu");
     } }, ikon("caret-up"), "Status, lapisan & menu");
@@ -914,6 +937,10 @@
     document.querySelectorAll(".nav__link").forEach((a) => { if (a.getAttribute("href") === nav) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     $(".foot").hidden = !seg[0] || seg[0] === "peta";
     window.scrollTo(0, 0);
+    if (!seg[0] && q.get("cek") === "1") {  // pintasan "Cek lokasi saya" dari ikon aplikasi
+      history.replaceState(null, "", "#/");
+      setTimeout(() => lokasiSaya(), 0);
+    }
     switch (seg[0]) {
       case "peta": return pagePeta();
       case "status": return pageStatus();
@@ -934,7 +961,7 @@
       state.meta = meta; state.gunung = g.data; state.glos = glos; state.badge = g.badge;
       $("#foot-badge").replaceWith(Object.assign(badgeEl(g.badge), { id: "foot-badge" }));
     } catch (e) {
-      document.body.prepend(h("div", { class: "warn" }, "Server SiagaKu belum siap: " + e.message));
+      document.body.prepend(h("div", { class: "warn", role: "status" }, h("b", {}, "Status gunung belum bisa dimuat. "), e.message, " Buka lagi saat ada sinyal; setelah itu data tersimpan di HP ini."));
     }
     window.addEventListener("hashchange", route);
     document.querySelector("[data-lokasi]")?.addEventListener("click", () => lokasiSaya());
