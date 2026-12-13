@@ -9,7 +9,7 @@ import re
 import time
 from pathlib import Path
 
-from . import magma, store
+from . import magma, runtime, store
 
 DATA = Path(__file__).parent / "data"
 ATRIBUSI = "Sumber: MAGMA Indonesia, PVMBG. Bukan kanal peringatan resmi."
@@ -18,14 +18,14 @@ PETA_KRB_HALAMAN = "https://magma.esdm.go.id/volcano/krb-map-download"
 
 
 def _load(name):
-    with open(DATA / name, encoding="utf-8") as f:
-        return json.load(f)
+    """Baca berkas data: dari disk (lokal) atau yang tertanam di modul (Cloudflare Worker)."""
+    return json.loads(runtime.load_data(name))
 
 
 GLOSARIUM = _load("glosarium.json")
 PETA_KRB = _load("peta_krb.json")
 ARAH_UNGSI = _load("arah_ungsi.geojson")
-TEMPLATE_NASKAH = (DATA / "template_naskah.txt").read_text(encoding="utf-8")
+TEMPLATE_NASKAH = runtime.load_data("template_naskah.txt")
 
 
 def badge(fetched_at):

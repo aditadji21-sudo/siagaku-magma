@@ -11,11 +11,12 @@ import asyncio
 import math
 import time
 from collections import deque
-from pathlib import Path
 
-import httpx
+from . import runtime
 
 URL = "https://vsi.esdm.go.id/data/api/public/geohazard/map-layer/wms"
+UA = "SiagaKu-hackathon-prototype"
+
 LAYER = {  # nama di SiagaKu -> nama layer resmi (dikutip dari pesan panitia)
     "krb": ("pmbgi:KRB_GA_2023_KSP", "KRB Gunungapi 2023"),
     "rekomendasi": ("pmbgi:ga_rek", "Peta Zona Rekomendasi Gunungapi"),
@@ -39,9 +40,9 @@ def nama_resmi(nama: str, bulan=None) -> str:
 ZMIN, ZMAX = 5, 15
 TTL = 24 * 3600
 BATAS_PER_JAM = 600
-DIR = Path(__file__).resolve().parent.parent / "cache_tiles"
 _riwayat: deque = deque()
 _antre = asyncio.Semaphore(4)  # jangan membanjiri server PVMBG
+
 
 
 def _bbox(z: int, x: int, y: int) -> str:
@@ -61,32 +62,33 @@ def _boleh_minta() -> bool:
     return True
 
 
-async def _ambil(path: Path, params: dict):
+async def _ambil(kunci: str, params: dict):
     """Kembalikan (bytes, fetched_at, basi). Basi=True bila server gagal dan tile lama dipakai."""
-    if path.exists() and time.time() - path.stat().st_mtime < TTL:
-        return path.read_bytes(), path.stat().st_mtime, False
+    data, fetched = await runtime.cache_ada(kunci)
+    if data is not None and fetched and time.time() - fetched < TTL:
+        return data, fetched, False
     async with _antre:
-        if path.exists() and time.time() - path.stat().st_mtime < TTL:  # mungkin sudah diambil permintaan lain
-            return path.read_bytes(), path.stat().st_mtime, False
-        hasil = await _minta(path, params)
+        data2, fetched2 = await runtime.cache_ada(kunci)  # mungkin sudah diambil permintaan lain
+        if data2 is not None and fetched2 and time.time() - fetched2 < TTL:
+            return data2, fetched2, False
+        hasil = await _minta(kunci, params)
     if hasil:
         return hasil
-    if path.exists():
-        return path.read_bytes(), path.stat().st_mtime, True
+    if data is not None:
+        return data, fetched, True
     return None, None, True
 
 
-async def _minta(path: Path, params: dict):
-    if _boleh_minta():
-        try:
-            async with httpx.AsyncClient(timeout=20, headers={"User-Agent": "SiagaKu-hackathon-prototype"}) as c:
-                r = await c.get(URL, params=params)
-            if r.status_code == 200 and r.headers.get("content-type", "").startswith("image/"):
-                path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_bytes(r.content)
-                return r.content, time.time(), False
-        except httpx.HTTPError:
-            pass
+async def _minta(kunci: str, params: dict):
+    if not _boleh_minta():
+        return None
+    try:
+        r = await runtime.http_get(URL, params=params, timeout=20, user_agent=UA)
+    except runtime.HttpError:
+        return None
+    if r.status == 200 and r.content_type.startswith("image/"):
+        tersimpan = await runtime.cache_simpan(kunci, r.body)
+        return r.body, tersimpan, False
     return None
 
 
@@ -95,12 +97,13 @@ async def tile(nama: str, z: int, x: int, y: int):
     p = dict(service="WMS", request="GetMap", version="1.1.1", layers=lyr, styles="", format="image/png",
              transparent="true", width=256, height=256, srs="EPSG:3857", bbox=_bbox(z, x, y))
     sub = nama + ("_%d_%02d" % bulan_ini() if nama == "prakiraan" else "")
-    return await _ambil(DIR / sub / str(z) / str(x) / f"{y}.png", p)
+    return await _ambil(f"{sub}/{z}/{x}/{y}.png", p)
 
 
 async def legenda(nama: str):
     p = dict(service="WMS", request="GetLegendGraphic", version="1.1.1", layer=nama_resmi(nama), format="image/png")
-    return await _ambil(DIR / nama / "legenda.png", p)
+    return await _ambil(f"{nama}/legenda.png", p)
+
 
 
 def valid(nama: str, z: int, x: int, y: int) -> bool:
@@ -156,13 +159,12 @@ async def info_titik(nama: str, lat: float, lon: float, bulan=None):
         if not _boleh_minta():
             return None, None
         try:
-            async with httpx.AsyncClient(timeout=15, headers={"User-Agent": "SiagaKu-hackathon-prototype"}) as c:
-                r = await c.get(URL, params=p)
-            if r.status_code != 200:
-                return None, None
-            props = _urai_teks(r.text)
-        except httpx.HTTPError:
+            r = await runtime.http_get(URL, params=p, timeout=15, user_agent=UA)
+        except runtime.HttpError:
             return None, None
+        if r.status != 200:
+            return None, None
+        props = _urai_teks(r.text)
     if len(_info) > 2000:
         _info.clear()
     _info[kunci] = (props, time.time())

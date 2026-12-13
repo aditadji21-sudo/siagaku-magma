@@ -1,0 +1,24 @@
+[project]
+name = "siagaku"
+version = "1.0.0"
+description = "SiagaKu - papan status gunungapi & arah ungsi (MAGMA Indonesia, PVMBG)"
+readme = "README.md"
+requires-python = ">=3.13"
+# Dependensi yang benar-benar jalan di Worker (Pyodide/wasm). httpx hanya dipakai
+# saat dijalankan lokal (di Worker, HTTP lewat js.fetch pada backend/runtime.py).
+dependencies = ["fastapi>=0.115,<1"]
+
+[dependency-groups]
+dev = [
+  "workers-py",
+  "workers-runtime-sdk",
+]
+
+# Hanya untuk menjalankan di laptop (uvicorn + httpx + dotenv). Tidak ikut
+# dibundel ke Worker. Pasang dengan: uv sync --extra lokal
+[project.optional-dependencies]
+lokal = [
+  "uvicorn[standard]>=0.30",
+  "httpx>=0.27",
+  "python-dotenv>=1.0",
+]

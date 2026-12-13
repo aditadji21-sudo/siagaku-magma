@@ -12,21 +12,14 @@ Aturan yang dijaga di sini:
 """
 import json
 import logging
-import os
 import time
 from collections import deque
 from pathlib import Path
 
-import httpx
-
-from . import store
+from . import runtime, store
 
 log = logging.getLogger("magma")
 FIXTURES = Path(__file__).parent / "fixtures"
-
-BASE = os.getenv("MAGMA_BASE_URL", "").rstrip("/")
-APP_ID = os.getenv("MAGMA_APP_ID", "")
-SECRET = os.getenv("MAGMA_SECRET_KEY", "")
 
 PER_MINUTE_SAFE = 50
 PER_DAY_SAFE = 4500
@@ -38,9 +31,20 @@ class MagmaError(Exception):
     pass
 
 
+def base() -> str:
+    """Alamat MAGMA, dibaca saat dipakai (binding Worker atau .env), bukan saat impor."""
+    return runtime.cfg("MAGMA_BASE_URL").rstrip("/")
+
+
+def kredensial() -> tuple:
+    return base(), runtime.cfg("MAGMA_APP_ID"), runtime.cfg("MAGMA_SECRET_KEY")
+
+
 def is_live() -> bool:
     """True bila kredensial MAGMA lengkap sehingga data bisa diambil."""
-    return bool(BASE and APP_ID and SECRET)
+    b, app_id, secret = kredensial()
+    return bool(b and app_id and secret)
+
 
 
 def fixture(name: str):
@@ -64,20 +68,26 @@ def _count():
     _calls_day.append(now)
 
 
-async def _token(client: httpx.AsyncClient) -> str:
+async def _token() -> str:
     tok, _ = store.get("auth:token")
     if tok and tok.get("token"):
         return tok["token"]
     last_try, _ = store.get("auth:last_login_attempt")
     if last_try and time.time() - last_try < 3600:
         raise MagmaError("Login dibatasi 1x/jam; menunggu jendela berikutnya.")
-    if not (BASE and APP_ID and SECRET):
-        raise MagmaError("MAGMA_BASE_URL / MAGMA_APP_ID / MAGMA_SECRET_KEY belum diisi di .env")
+    b, app_id, secret = kredensial()
+    if not (b and app_id and secret):
+        raise MagmaError("MAGMA_BASE_URL / MAGMA_APP_ID / MAGMA_SECRET_KEY belum diisi di server")
     store.put("auth:last_login_attempt", time.time())
-    r = await client.post(f"{BASE}/api/login/stakeholder", params={"app_id": APP_ID, "secret_key": SECRET})
+    try:
+        r = await runtime.http_get(
+            f"{b}/api/login/stakeholder", params={"app_id": app_id, "secret_key": secret}, timeout=20
+        )
+    except runtime.HttpError as e:
+        raise MagmaError(f"Gagal menghubungi MAGMA: {e}") from None
     _count()
-    if r.status_code != 200:
-        raise MagmaError(f"Login gagal ({r.status_code})")
+    if r.status != 200:
+        raise MagmaError(f"Login gagal ({r.status})")
     data = r.json()
     store.put("auth:token", {"token": data["token"], "expired_at": data.get("expired_at")})
     log.info("Login MAGMA berhasil, token disimpan (expired_at=%s)", data.get("expired_at"))
@@ -88,24 +98,37 @@ async def get_v2(path: str, params: dict | None = None):
     """GET ke /api/v2/** dengan Bearer token. Hanya dipanggil oleh scheduler."""
     if not _budget_ok():
         raise MagmaError("Batas aman request tercapai, dilewati.")
-    async with httpx.AsyncClient(timeout=20) as client:
-        token = await _token(client)
-        r = await client.get(f"{BASE}{path}", params=params, headers={"Authorization": f"Bearer {token}"})
-        _count()
-        if r.status_code == 401:
-            store.put("auth:token", {})  # token dicabut; login ulang mengikuti batas 1x/jam
-            raise MagmaError("Token ditolak (401)")
-        if r.status_code == 429:
-            raise MagmaError(f"Rate limit MAGMA (Retry-After={r.headers.get('Retry-After')})")
-        r.raise_for_status()
-        return r.json()
+    b, _, _ = kredensial()
+    token = await _token()
+    try:
+        r = await runtime.http_get(
+            f"{b}{path}", params=params, headers={"Authorization": f"Bearer {token}"}, timeout=20
+        )
+    except runtime.HttpError as e:
+        raise MagmaError(f"Gagal menghubungi MAGMA: {e}") from None
+    _count()
+    if r.status == 401:
+        store.put("auth:token", {})  # token dicabut; login ulang mengikuti batas 1x/jam
+        raise MagmaError("Token ditolak (401)")
+    if r.status == 429:
+        raise MagmaError(f"Rate limit MAGMA (Retry-After={r.retry_after})")
+    if r.status != 200:
+        raise MagmaError(f"MAGMA menjawab {r.status}")
+    return r.json()
 
 
 async def my_location(lat: float, lng: float):
     """Geospatial API (tanpa token). Live: dipanggil per titik lalu di-cache 24 jam."""
-    if not BASE:
+    b = base()
+    if not b:
         raise MagmaError("MAGMA_BASE_URL belum diisi")
-    async with httpx.AsyncClient(timeout=15) as client:
-        r = await client.get(f"{BASE}/api/public/geohazard/my-location", params={"lat": lat, "lng": lng})
-        r.raise_for_status()
-        return r.json()
+    try:
+        r = await runtime.http_get(
+            f"{b}/api/public/geohazard/my-location", params={"lat": lat, "lng": lng}, timeout=15
+        )
+    except runtime.HttpError as e:
+        raise MagmaError(f"Gagal menghubungi MAGMA: {e}") from None
+    if r.status != 200:
+        raise MagmaError(f"my-location menjawab {r.status}")
+    return r.json()
+

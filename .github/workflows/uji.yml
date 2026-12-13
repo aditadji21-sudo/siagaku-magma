@@ -1,0 +1,40 @@
+name: uji
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 1 * * 1" # Senin 08:00 WIB: pindai kerentanan dependensi berkala (Ketentuan 7.2)
+
+jobs:
+  test:
+    name: Uji kepatuhan aturan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - name: Jalankan pytest (tanpa memanggil MAGMA)
+        env:
+          PYTHONPATH: .
+        run: uv run --with pytest --with fastapi --with httpx --with python-dotenv pytest -q tests
+
+  audit:
+    name: Pindai kerentanan dependensi
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: pip-audit (Python)
+        run: |
+          uv export --frozen --no-dev --no-hashes --format requirements-txt -o req.txt
+          uvx pip-audit -r req.txt
+      - name: npm audit (JavaScript)
+        run: npm audit --omit=optional

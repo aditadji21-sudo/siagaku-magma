@@ -11,15 +11,16 @@ from collections import defaultdict, deque
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from dotenv import load_dotenv
+if os.getenv("SIAGAKU_RUNTIME") != "worker":  # kredensial lokal dari .env; di Worker dari binding
+    import importlib
 
-load_dotenv(Path(__file__).parent.parent / ".env")  # sebelum modul lain membaca env
+    importlib.import_module("dotenv").load_dotenv(Path(__file__).parent.parent / ".env")
 
 from fastapi import FastAPI, HTTPException, Query, Request  # noqa: E402
 from fastapi.responses import FileResponse, JSONResponse, Response  # noqa: E402
 from fastapi.staticfiles import StaticFiles  # noqa: E402
 
-from . import domain, magma, store, sync, wms  # noqa: E402
+from . import domain, magma, runtime, store, sync, wms  # noqa: E402
 
 mimetypes.add_type("application/manifest+json", ".webmanifest")
 
@@ -32,7 +33,8 @@ _tasks: list = []
 
 @asynccontextmanager
 async def lifespan(_app):
-    sync.start(_tasks)
+    if runtime.MODE == "local":  # di Worker penjadwalan dipegang Cron Trigger
+        sync.start(_tasks)
     yield
     for t in _tasks:
         t.cancel()
@@ -56,8 +58,12 @@ RATE_PER_MIN = int(os.getenv("RATE_PER_MIN", "30"))
 @app.middleware("http")
 async def security(request: Request, call_next):
     path = request.url.path
+    if runtime.MODE == "worker":
+        runtime.set_env(request.scope.get("env"), request.scope.get("ctx"))
+        runtime.set_origin(str(request.base_url).rstrip("/"))  # Cache API hanya menerima URL zona sendiri
+        await store.prime()  # hidrasi cache dari KV (isian bertahan lintas isolate)
     if path.startswith(RATE_LIMITED):
-        ip = request.client.host if request.client else "?"
+        ip = request.headers.get("CF-Connecting-IP") or (request.client.host if request.client else "?")
         q, now = RATE[ip], time.time()
         while q and now - q[0] > 60:
             q.popleft()
@@ -71,6 +77,8 @@ async def security(request: Request, call_next):
     resp.headers["Permissions-Policy"] = "geolocation=(self), camera=(), microphone=()"
     if path.startswith("/api/") and not path.startswith("/api/wms/"):
         resp.headers["Cache-Control"] = "no-store"
+    if runtime.MODE == "worker":
+        await store.persist()  # simpan perubahan cache ke KV sebelum isolate didaur ulang
     return resp
 
 
@@ -88,18 +96,18 @@ LON = dict(ge=94.5, le=141.5, description="Bujur (wilayah Indonesia)")
 
 
 @app.get("/api/meta")
-def meta():
+async def meta():
     return {"terhubung": magma.is_live(), "atribusi": domain.ATRIBUSI}
 
 
 @app.get("/api/gunung")
-def api_gunung():
+async def api_gunung():
     data, at = domain.daftar_gunung()
     return {"data": data, "badge": domain.badge(at), "atribusi": domain.ATRIBUSI}
 
 
 @app.get("/api/gunung/{kode}")
-def api_gunung_detail(kode: str):
+async def api_gunung_detail(kode: str):
     d = domain.detail_gunung(_kode(kode))
     if not d:
         raise HTTPException(404, "Gunung tidak ditemukan")
@@ -122,12 +130,12 @@ async def api_geologi_titik(lat: float = Query(..., **LAT), lon: float = Query(.
 
 
 @app.get("/api/arah-ungsi")
-def api_arah_ungsi(lat: float = Query(..., **LAT), lon: float = Query(..., **LON)):
+async def api_arah_ungsi(lat: float = Query(..., **LAT), lon: float = Query(..., **LON)):
     return domain.arah_ungsi(lat, lon)
 
 
 @app.get("/api/naskah/{kode}")
-def api_naskah(kode: str):
+async def api_naskah(kode: str):
     n = domain.naskah(_kode(kode))
     if not n:
         raise HTTPException(404, "Gunung tidak ditemukan")
@@ -135,17 +143,17 @@ def api_naskah(kode: str):
 
 
 @app.get("/api/peta-krb")
-def api_peta_krb():
+async def api_peta_krb():
     return domain.semua_overlay()
 
 
 @app.get("/api/lapisan/radius")
-def api_lapisan_radius():
+async def api_lapisan_radius():
     return domain.lapisan_radius()
 
 
 @app.get("/api/lapisan/pengungsian")
-def api_lapisan_pengungsian():
+async def api_lapisan_pengungsian():
     return domain.ARAH_UNGSI
 
 
@@ -160,7 +168,7 @@ def _png(data, fetched, basi):
 
 
 @app.get("/api/wms/info")
-def api_wms_info():
+async def api_wms_info():
     return {"sumber": "MAGMA Indonesia, PVMBG", "layanan": "WMS publik workspace pmbgi",
             "simpan_jam": wms.TTL // 3600, "zoom": [wms.ZMIN, wms.ZMAX],
             "layer": [{"id": k, "nama_resmi": v[0], "judul": v[1]} for k, v in wms.LAYER.items()]}
@@ -181,12 +189,12 @@ async def api_wms_tile(nama: str, z: int, x: int, y: int):
 
 
 @app.get("/api/glosarium")
-def api_glosarium():
+async def api_glosarium():
     return domain.GLOSARIUM
 
 
 @app.get("/health")
-def health():
+async def health():
     _, at = store.get("volcano_list")
     return {"ok": True, "magma_terhubung": magma.is_live(),
             "cache_age_s": round(time.time() - at) if at else None}
@@ -196,9 +204,19 @@ def health():
 
 
 @app.get("/papan/{kode}")
-def papan(kode: str):
+async def papan(kode: str, _request: Request):
     _kode(kode)
+    if runtime.MODE == "worker":  # berkas frontend dilayani binding ASSETS
+        return await _aset("papan.html")
     return FileResponse(FRONTEND / "papan.html")
 
 
-app.mount("/", StaticFiles(directory=FRONTEND, html=True), name="frontend")
+async def _aset(path: str):
+    data, status, tipe = await runtime.aset_ambil(path)
+    if data is None:
+        raise HTTPException(404, "Berkas tidak ditemukan")
+    return Response(data, media_type=tipe)
+
+
+if runtime.MODE == "local":  # di Worker berkas statis disajikan binding ASSETS
+    app.mount("/", StaticFiles(directory=FRONTEND, html=True), name="frontend")

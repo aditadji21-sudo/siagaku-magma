@@ -1,0 +1,30 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "siagaku-magma",
+  "main": "worker_entry.py",
+  "compatibility_date": "2025-11-02",
+  "compatibility_flags": ["python_workers", "python_dedicated_snapshot"],
+  "workers_dev": true,
+  "account_id": "7cb68f0d3cff459af0fff623e3f00cc3",
+  // Kredensial MAGMA TIDAK ditulis di berkas ini. Pasang sebagai secret:
+  //   npx wrangler secret put MAGMA_APP_ID
+  //   npx wrangler secret put MAGMA_SECRET_KEY
+  "vars": {
+    "SIAGAKU_RUNTIME": "worker",
+    "MAGMA_BASE_URL": "https://magma.esdm.go.id",
+    "RATE_PER_MIN": "30"
+  },
+  "assets": {
+    "directory": "./frontend",
+    "binding": "ASSETS",
+    "not_found_handling": "none"
+  },
+  "kv_namespaces": [
+    { "binding": "SIAGAKU_KV", "id": "b6e2725a462e4233a10b63f721ee5110" }
+  ],
+  // Jadwal pengambilan data: 10 menit (status), 30 menit (VAR + VONA), 6 jam (siaran pers).
+  "triggers": {
+    "crons": ["*/10 * * * *", "*/30 * * * *", "0 */6 * * *"]
+  },
+  "observability": { "enabled": true }
+}

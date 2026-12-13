@@ -9,6 +9,7 @@ Total kira-kira 250 request/hari, jauh di bawah batas 5.000/hari.
 """
 import asyncio
 import logging
+import time
 
 from . import magma, store
 
@@ -23,13 +24,37 @@ JOBS = [
 ]
 
 
+# Pemetaan Cron Trigger Worker -> tugas yang dikerjakan. Interval terjauh tetap 10 menit,
+# jauh di atas batas polling minimum 3 detik dari panitia.
+CRON = {
+    "*/10 * * * *": ["volcano_list"],
+    "*/30 * * * *": ["var_list", "vona_latest"],
+    "0 */6 * * *": ["press_release"],
+}
+_BY_KEY = {j[0]: j for j in JOBS}
+
+
 async def run_job(key, path, params):
     try:
         data = await magma.get_v2(path, params)
         store.put(key, data)
+        store.put("job:" + key, time.time())
         log.info("sync %s ok", key)
     except Exception as e:  # cache lama tetap dipakai, freshness badge yang memberi tahu pengguna
         log.warning("sync %s gagal: %s", key, e)
+
+
+async def run_due(cron: str = ""):
+    """Kerjakan tugas yang jatuh tempo. Dipanggil Cron Trigger Cloudflare (Worker) saja.
+
+    Cache dihidrasi lebih dulu supaya token yang sudah ada dari isolate lain tetap dipakai
+    (login tetap maksimal 1x/jam), lalu hasilnya ditulis ke Workers KV.
+    """
+    await store.prime()
+    for key in CRON.get(cron.strip(), [j[0] for j in JOBS]):
+        _, path, params, _ = _BY_KEY[key]
+        await run_job(key, path, params)
+    await store.persist()
 
 
 async def loop_job(job):
