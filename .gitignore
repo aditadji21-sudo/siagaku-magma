@@ -12,3 +12,4 @@ cache_tiles/
 python_modules/
 .venv-workers/
 req.txt
+frontend/.taste-skill/

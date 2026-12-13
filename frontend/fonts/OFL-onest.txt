@@ -1,0 +1,2 @@
+Onest (c) The Onest Project Authors. Dilisensikan di bawah SIL Open Font License 1.1: https://openfontlicense.org
+Berkas onest-latin.woff2 adalah subset latin dari Google Fonts, disimpan lokal supaya jalan offline dan sesuai CSP font-src self.

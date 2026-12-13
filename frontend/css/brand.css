@@ -1,0 +1,15 @@
+/* Token brand dari tasteskill: node scripts/start.mjs brand --page software --bg #F3F2EF --ink #151412 --accent #B5441B --surface #FFFFFF --muted #5E5A54 --type onest --radius soft
+   (warna SiagaKu sendiri; deal palet untuk software memberi biru/teal/lime, yang tidak dipakai). Huruf disimpan lokal: CSP font-src 'self' dan harus jalan offline. */
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 400 700; font-display: swap; src: url(/fonts/onest-latin.woff2) format("woff2"); }
+:root {
+  --p-bg: #f3f2ef; --p-surface: #ffffff; --p-ink: #151412; --p-muted: #5e5a54;
+  --p-accent: #b5441b; --p-accent-ink: #f3f2ef; --p-action: #b5441b; --p-action-ink: #f3f2ef;
+  --p-inv-bg: #151412; --p-inv-surface: #21201e; --p-inv-ink: #f3f2ef; --p-inv-muted: #969592;
+  --p-inv-accent: #b5441b; --p-inv-accent-ink: #f3f2ef; --p-inv-action: #b5441b; --p-inv-action-ink: #f3f2ef;
+  --font-display: "Onest", system-ui, sans-serif;
+  --font-text: "Onest", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.04em;
+}
