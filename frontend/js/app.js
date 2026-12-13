@@ -619,8 +619,11 @@
       h("div", { class: "map-hint" }, "Ketuk peta untuk cek titik mana saja")));
     const m = buatPeta(el, [-2.2, 117.5], 5);
     m.scrollWheelZoom.enable();
-    const lebar = () => (window.innerWidth > 760 ? 380 : 0);
-    m.fitBounds([[-10.5, 95], [5.5, 141]], { paddingTopLeft: [lebar(), 0], paddingBottomRight: [0, window.innerWidth > 760 ? 0 : 220] });
+    // Padding fitBounds mengikuti tata letak rail: >= 1024px rail di kiri selebar --rail-w; di bawahnya rail jadi sheet di bawah peta.
+    const railKiri = () => matchMedia("(min-width: 1024px)").matches;
+    const lebar = () => (railKiri() ? parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--rail-w")) || 340 : 0);
+    const bawah = () => (railKiri() ? 0 : side.offsetHeight && !side.classList.contains("open") ? side.offsetHeight : 220);
+    m.fitBounds([[-10.5, 95], [5.5, 141]], { paddingTopLeft: [lebar(), 0], paddingBottomRight: [0, bawah()] });
     const cekZoom = () => el.classList.toggle("jauh", m.getZoom() < 10);
     m.on("zoomend", cekZoom); cekZoom();
 
@@ -707,7 +710,7 @@
     peta.forEach((p) => L.svgOverlay(svgCrop(p.url_gambar, p.ukuran_px, p.overlay.crop_px), p.overlay.bounds, { opacity: 0.8, interactive: false }).addTo(L_krb));
     simbol.features.forEach((f) => markerSimbol(m, f, { layer: L_simbol }));
     const pk = peta[0];
-    const fokusSmr = () => pk && m.fitBounds(pk.overlay.bounds, { paddingTopLeft: [lebar(), 0] });
+    const fokusSmr = () => pk && m.fitBounds(pk.overlay.bounds, { paddingTopLeft: [lebar(), 0], paddingBottomRight: [0, bawah()] });
     const fokus = new URLSearchParams(location.hash.split("?")[1] || "").get("fokus") === "smr";
     const item = (judul, ket, layer, on, prov, aksi) => {
       const cb = h("input", { type: "checkbox", checked: on, onchange: () => { cb.checked ? layer.addTo(m) : layer.remove(); if (cb.checked && aksi) aksi(); } });
@@ -741,7 +744,7 @@
         simbol.features[0] ? infoBtn("Simbol pengungsian", simbol.features[0].properties.provenance, "Hasil digitasi otomatis dari peta resmi, lalu dicek visual. Belum diperiksa dua anggota tim.") : null), swSimbol),
       h("div", { class: "simbol-leg" }, [["lokasi", "Lokasi Pengungsian"], ["arah", "Arah Pengungsian"], ["arah_bersyarat", "Arah bersyarat (Jembatan Gladak Perak)"], ["puskesmas", "Puskesmas"], ["pos", "Pos Pengamatan"]]
         .map(([j, t]) => { const i = h("i", {}); i.innerHTML = svgSimbol(j, j.startsWith("arah") ? 90 : null); return h("span", {}, i, t); })),
-      ...peta.map((p) => h("button", { class: "btn btn--secondary", type: "button", onclick: () => { side.classList.remove("open"); if (!m.hasLayer(L_krb)) { L_krb.addTo(m); krbItem.querySelector("input").checked = true; } m.fitBounds(p.overlay.bounds, { paddingTopLeft: [lebar(), 0] }); }, style: "margin-top:8px;width:100%" }, ikon("compass"), `Lihat peta KRB ${namaPeta(p)}`))),
+      ...peta.map((p) => h("button", { class: "btn btn--secondary", type: "button", onclick: () => { side.classList.remove("open"); if (!m.hasLayer(L_krb)) { L_krb.addTo(m); krbItem.querySelector("input").checked = true; } m.fitBounds(p.overlay.bounds, { paddingTopLeft: [lebar(), 0], paddingBottomRight: [0, bawah()] }); }, style: "margin-top:8px;width:100%" }, ikon("compass"), `Lihat peta KRB ${namaPeta(p)}`))),
       grup("Bahaya geologi lain", false, wPrak, wGt, wGempa, wTsu));
     segarkanAktif();
     // Tombol "Lihat peta KRB" mencentang checkbox lewat kode (tanpa event change): hitungan disegarkan setelah klik apa pun.
