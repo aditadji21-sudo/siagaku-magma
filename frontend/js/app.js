@@ -416,7 +416,8 @@
       : r.krb;
     const zSumber = zr ? `peta vektor PVMBG${zr.krb[0]?.tahun_peta ? ", terbit " + zr.krb[0].tahun_peta : ""}` : r.krb ? "Geospatial API MAGMA" : "belum bisa dicek";
     const zonaTeks = zUtama ? `KRB ${KRB_ROMAWI[zUtama.level] || zUtama.level}` : null;
-    const tempat = [r.kab_kota, r.provinsi].filter(Boolean).join(", ");
+    // Nama kab/kota dari Geospatial API MAGMA tidak ditampilkan: uji 13 Des 2026 memberi nama salah
+    // (Kota Malang -> Gresik, Kota Batu -> Kota Surabaya), dan warga mengira GPS-nya yang salah (10.6).
     const tahuZona = !!(zr || r.krb);
     const judul = zUtama ? ["Titik ini di ", istilah(zonaTeks)]
       : tahuZona ? ["Titik ini di luar ", istilah("KRB"), " pada peta PVMBG"] : (g ? `Dekat Gunung ${g.nama}` : "Info untuk titik Anda");
@@ -449,7 +450,7 @@
           h("section", { class: "sum hero", "data-enter": "", "aria-labelledby": "sum-h" },
             pitaStatus(g),
             h("div", { class: "sum-body" },
-              h("p", { class: "loc" }, ikon("map-pin"), h("span", {}, tempat ? tempat.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase()) : "Titik pilihan Anda", h("small", {}, `${lat.toFixed(4)}, ${lon.toFixed(4)}`))),
+              h("p", { class: "loc" }, ikon("map-pin"), h("span", {}, "Titik pilihan Anda", h("small", {}, `${lat.toFixed(4)}, ${lon.toFixed(4)}`))),
               h("h1", { id: "sum-h" }, judul),
               rincianZona ? null : h("p", { class: "sum-ket" }, zUtama ? (zUtama.keterangan || "") : tahuZona ? "Titik ini tidak masuk kawasan KRB I, II, atau III yang tergambar di peta PVMBG. Ini bukan berarti aman: hujan abu bisa sampai jauh, dan arahan BPBD tetap berlaku." : "Layanan peta PVMBG tidak dapat dihubungi; zona belum bisa dicek."),
               rincianZona ? null : skalaLuar, rincianZona, catatanVektor),
