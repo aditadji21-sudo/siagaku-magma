@@ -443,3 +443,36 @@ html .side .btn--secondary { background-color: transparent; border: 1px solid va
 html .side .btn--secondary:hover { background-color: var(--row-hover); }
 /* Freshness badge di rail: titik warna = status data (dikecualikan), latar tanpa tint tonal. */
 html .side .badge { background-color: transparent; border: 1px solid var(--hairline); }
+
+/* Skema "di luar KRB": pin turun sekali, butir abu bergerak 2 putaran lalu diam (tidak loop tanpa henti). */
+.skema-luar { margin: var(--s-3) 0 var(--s-2); max-width: 420px; }
+.skema-luar svg { display: block; overflow: visible; }
+.sk-t { font: 500 11px var(--font-text); fill: var(--ink); }
+.sk-b { font-size: 12px; }
+.sk-m { font-weight: 400; fill: var(--muted); font-size: 10px; }
+.abu { fill: #6b625a; opacity: 0; animation: abu-jalan 3.2s ease-out 2 both; }
+@keyframes abu-jalan {
+  0% { opacity: 0; transform: translate(0, 0); }
+  15% { opacity: .75; }
+  85% { opacity: .55; }
+  100% { opacity: 0; transform: translate(205px, var(--dy)); }
+}
+.pin-luar { animation: pin-turun .5s cubic-bezier(.2,.8,.2,1) .15s both; }
+@keyframes pin-turun { from { transform: translateY(-16px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Skala kelas resmi (gerakan tanah, gempa, tsunami): ruas terisi berurutan sekali saat muncul. */
+.mtr { margin: var(--s-2) 0 var(--s-1); max-width: 360px; color: var(--action); }
+.mtr-r, .mtr-l { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 4px; }
+.mtr-r span { height: 8px; border-radius: 4px; background: color-mix(in oklab, currentColor 18%, transparent); position: relative; overflow: hidden; }
+.mtr-r span.on::after { content: ""; position: absolute; inset: 0; background: currentColor; transform-origin: left;
+  animation: ruas-isi .35s ease-out calc(var(--i) * .12s + .1s) both; }
+@keyframes ruas-isi { from { transform: scaleX(0); } to { transform: none; } }
+.mtr-l { margin-top: 4px; font-size: 12px; line-height: 1.3; color: var(--muted); }
+.mtr-l .aktif { color: var(--ink); font-weight: 600; }
+.geo-kutip { margin-top: var(--s-2); }
+.geo-kutip summary { font-size: 14px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .abu { animation: none; opacity: 0; }
+  .pin-luar, .mtr-r span.on::after { animation: none; }
+}

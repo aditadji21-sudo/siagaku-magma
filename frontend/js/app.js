@@ -296,12 +296,59 @@
       " dan belum diperiksa ulang. Jika ada beda, ikuti gambar asli dan arahan BPBD.");
   }
 
+  // ---------- visual tanpa tafsir baru ----------
+  function sv(tag, attrs = {}, ...kids) {
+    const el = document.createElementNS(SVGNS, tag);
+    for (const [k, v] of Object.entries(attrs)) if (v != null) el.setAttribute(k, v);
+    for (const c of kids.flat()) if (c != null) el.append(c);
+    return el;
+  }
+
+  // Skema posisi titik terhadap cincin KRB. Bukan peta berskala: hanya urutan zona (III paling dekat puncak)
+  // dan fakta bahwa titik tidak masuk poligon mana pun. Butir abu bergerak ke titik karena hujan abu bisa
+  // melewati batas KRB; tidak ada kata "aman" (guidebook 10.6, pesan wajib aplikasi).
+  function skemaLuarKrb(jarakKm, namaGunung) {
+    const cx = 78, cy = 78;
+    const cincin = [[64, "#FFFF66", "I"], [44, "#FFCDDE", "II"], [24, "#FF8497", "III"]];
+    const abu = Array.from({ length: 7 }, (_, i) => sv("circle", { class: "abu", cx, cy: cy - 10, r: 2.4 + (i % 3) * 0.6,
+      style: `--dy:${[-14, 6, -4, 14, -10, 2, 10][i]}px;animation-delay:${i * 0.38}s` }));
+    const label = `Skema: titik Anda di luar cincin KRB I, II, dan III${namaGunung ? ` Gunung ${namaGunung}` : ""}` +
+      `${jarakKm != null ? `, sekitar ${fmtKm(jarakKm)} dari puncak (garis lurus)` : ""}. Hujan abu tetap bisa sampai.`;
+    return h("figure", { class: "skema-luar", role: "img", "aria-label": label },
+      sv("svg", { viewBox: "0 0 340 156", width: "100%", "aria-hidden": "true", focusable: "false" },
+        cincin.map(([r, w]) => sv("circle", { cx, cy, r, fill: w, "fill-opacity": "0.75", stroke: "#151412", "stroke-opacity": "0.18" })),
+        sv("path", { d: `M${cx - 9} ${cy + 6} L${cx} ${cy - 8} L${cx + 9} ${cy + 6} Z`, fill: "#151412" }),
+        cincin.map(([r, , t]) => sv("text", { x: cx, y: cy - r + (r > 30 ? 14 : 11), "text-anchor": "middle", class: "sk-t" }, t)),
+        sv("line", { x1: cx + 70, y1: cy, x2: 276, y2: cy, stroke: "#151412", "stroke-opacity": "0.45", "stroke-dasharray": "3 4" }),
+        jarakKm != null ? sv("text", { x: 212, y: cy - 8, "text-anchor": "middle", class: "sk-t" }, `${fmtKm(jarakKm)} dari puncak`) : null,
+        sv("g", { class: "abu-g" }, abu),
+        sv("g", { class: "pin-luar" },
+          sv("path", { d: "M290 60c-8 0-14 6-14 14 0 10 14 24 14 24s14-14 14-24c0-8-6-14-14-14z", fill: "var(--action)" }),
+          sv("circle", { cx: 290, cy: 74, r: 5, fill: "#fff" })),
+        sv("text", { x: 290, y: 116, "text-anchor": "middle", class: "sk-t sk-b" }, "Titik Anda"),
+        sv("text", { x: 6, y: 150, class: "sk-t sk-m" }, "Skema, bukan skala peta")));
+  }
+
+  // Skala bertingkat untuk kelas resmi PVMBG. Urutan kelas = urutan legenda resmi; nilai yang tidak dikenal
+  // tidak diberi skala (tidak menebak). Nilai kosong = semua ruas kosong ("di luar kawasan pada peta ini").
+  function meterKelas(nilai, kelas) {
+    const norm = (x) => (x || "").toLowerCase().replace(/\s+/g, " ").trim();
+    const urut = kelas.map((k, i) => [norm(k), i]).sort((a, b) => b[0].length - a[0].length);
+    const idx = nilai ? (urut.find(([k]) => norm(nilai).endsWith(k)) || [, -2])[1] : -1;
+    if (idx === -2) return null;
+    return h("div", { class: "mtr", "aria-hidden": "true", style: `--n:${kelas.length}` },
+      h("div", { class: "mtr-r" }, kelas.map((_, i) => h("span", { class: i <= idx ? "on" : "", style: `--i:${i}` }))),
+      h("div", { class: "mtr-l" }, kelas.map((k, i) => h("span", { class: i === idx ? "aktif" : "" }, k))));
+  }
+
   // Blok bahaya geologi lain: dimuat terpisah karena layanan peta PVMBG bisa lambat
   function blokGeologi(lat, lon) {
     const box = h("div", { class: "geo", "aria-live": "polite" }, h("p", { class: "calc" }, "Mengambil data dari peta resmi PVMBG… (bisa beberapa detik)"));
-    const baris = (judul, nilai, ket, catatan) => h("li", {},
+    const baris = (judul, nilai, kelas, ket, catatan) => h("li", {},
       h("div", { class: "geo-h" }, h("span", {}, judul), h("b", {}, nilai || "Di luar kawasan pada peta ini")),
-      ket ? h("p", {}, ket) : null, catatan ? h("p", { class: "calc" }, catatan) : null);
+      meterKelas(nilai, kelas),
+      ket || catatan ? h("details", { class: "kutip geo-kutip" }, h("summary", {}, "Kutipan PVMBG"),
+        ket ? h("p", {}, ket) : null, catatan ? h("p", { class: "calc" }, catatan) : null) : null);
     api(`/api/geologi-titik?lat=${lat.toFixed(5)}&lon=${lon.toFixed(5)}`).then((d) => {
       if (!d.tersedia) return box.replaceChildren(h("p", { class: "warn" }, "Layanan peta PVMBG tidak dapat dihubungi saat ini. Coba lagi nanti."));
       const potong = (x) => x?.terpotong ? "Kalimat di data sumber terpotong; teks lengkap ada di peta resmi PVMBG." : null;
@@ -309,12 +356,13 @@
         d.prakiraan ? h("div", { class: `prakiraan t-${(d.prakiraan.tingkat || "").toLowerCase().replace(/\s+/g, "-")}` },
           h("div", { class: "calc" }, `Prakiraan gerakan tanah · ${d.prakiraan.bulan}${d.prakiraan.bulan_ini ? "" : " (data bulan ini belum tersedia)"}`),
           h("div", { class: "prak-v" }, h("b", {}, d.prakiraan.tingkat)),
+          meterKelas(d.prakiraan.tingkat, ["Rendah", "Menengah", "Tinggi"]),
           h("div", { class: "calc" }, "Dikutip apa adanya dari PVMBG, bukan prakiraan buatan aplikasi.")) : null,
         h("ul", { class: "geo-list2" },
-          baris("Kerentanan gerakan tanah", d.gerakan_tanah?.tingkat, d.gerakan_tanah?.keterangan,
+          baris("Kerentanan gerakan tanah", d.gerakan_tanah?.tingkat, ["Sangat rendah", "Rendah", "Menengah", "Tinggi"], d.gerakan_tanah?.keterangan,
             [d.gerakan_tanah?.tahun_peta ? `Peta zona kerentanan, ${d.gerakan_tanah.tahun_peta}.` : null, potong(d.gerakan_tanah)].filter(Boolean).join(" ") || null),
-          baris("Gempa bumi", d.gempa?.kelas, d.gempa?.keterangan, potong(d.gempa)),
-          baris("Tsunami", d.tsunami?.kelas, d.tsunami?.keterangan,
+          baris("Gempa bumi", d.gempa?.kelas, ["Rendah", "Menengah", "Tinggi"], d.gempa?.keterangan, potong(d.gempa)),
+          baris("Tsunami", d.tsunami?.kelas, ["Rendah", "Menengah", "Tinggi"], d.tsunami?.keterangan,
             [d.tsunami?.tahun_peta ? `Peta KRB tsunami, ${d.tsunami.tahun_peta}.` : null, potong(d.tsunami)].filter(Boolean).join(" ") || null)),
         d.gagal.length ? h("p", { class: "warn" }, `Sebagian data belum bisa diambil: ${d.gagal.join(", ")}.`) : null,
         h("p", { class: "calc" }, "\"Di luar kawasan pada peta ini\" bukan berarti bebas bahaya. ", `Sumber: MAGMA Indonesia, PVMBG, diambil ${tgl(d.diambil)}. `,
@@ -422,8 +470,7 @@
     const judul = zUtama ? ["Titik ini di ", istilah(zonaTeks)]
       : tahuZona ? ["Titik ini di luar ", istilah("KRB"), " pada peta PVMBG"] : (g ? `Dekat Gunung ${g.nama}` : "Info untuk titik Anda");
     // Di luar poligon KRB: tangga tetap tampil tapi kosong, supaya posisi titik terbaca tanpa kalimat panjang.
-    const skalaLuar = tahuZona && !zUtama ? h("div", { class: "krb-skala" }, tangga(3, 0, "tangga-krb"),
-      h("div", { class: "krb-skala-l", "aria-hidden": "true" }, h("span", {}, "KRB I"), h("span", {}, "II"), h("span", {}, "III · paling rawan"))) : null;
+    const skalaLuar = tahuZona && !zUtama ? skemaLuarKrb(r.jarak_km, g?.nama) : null;
     const jenis = zr ? [...new Set(zr.krb.flatMap((z) => BAHAYA_KODE[z.kode] || []))] : [];
     const rincianZona = zr && (zr.krb.length || zr.zona_rekomendasi.length) ? h("div", { class: "zona-rinci" },
       zUtama ? h("div", { class: "krb-skala" }, tangga(3, zUtama.level, "tangga-krb"),
