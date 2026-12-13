@@ -33,6 +33,44 @@
     u.setAttribute("href", `/ikon/ikon.svg#${nama}`); s.append(u);
     return s;
   }
+  // Tanggal ISO dari data → "13 Des 2026 15:59" (lebih mudah dibaca warga)
+  const BLN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
+  function tgl(x) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}:\d{2}))?/.exec(String(x || ""));
+    return m ? `${+m[3]} ${BLN[+m[2] - 1]} ${m[1]}${m[4] ? " " + m[4] : ""}` : (x || "");
+  }
+
+  // Ilustrasi jenis bahaya: gambar animasi buatan tim (skematis, bukan skala, bukan prakiraan).
+  // Definisi resmi diambil dari glosarium MAGMA bila ada; kalimat singkat di bawah gambar dari SiagaKu.
+  const BAHAYA = {
+    "awan-panas": { judul: "Awan panas", singkat: "Abu dan gas sangat panas meluncur cepat lewat lembah.", glos: "Awan panas guguran" },
+    "aliran-lava": { judul: "Aliran lava", singkat: "Batuan cair menyala mengalir menuruni lereng.", glos: null },
+    "lahar": { judul: "Lahar", singkat: "Lumpur dari air hujan dan material gunung, deras lewat sungai.", glos: "Lahar hujan" },
+    "lontaran-batu-pijar": { judul: "Lontaran batu pijar", singkat: "Batu panas menyala dilempar dari kawah saat meletus.", glos: "Lontaran batu" },
+    "hujan-abu": { judul: "Hujan abu", singkat: "Abu halus terbawa angin, lalu turun di permukiman.", glos: "Hujan abu" },
+  };
+  const BAHAYA_KODE = { "0703": ["awan-panas", "aliran-lava", "lahar"], "0702": ["awan-panas", "aliran-lava", "lahar"], "0701": ["lahar"],
+    "0603": ["lontaran-batu-pijar", "hujan-abu"], "0602": ["lontaran-batu-pijar", "hujan-abu"], "0601": ["hujan-abu", "lontaran-batu-pijar"] };
+  const gambarBahaya = (k, alt = "") => h("img", { src: `/ilustrasi/${k}.svg`, alt, width: "160", height: "100", loading: "lazy", decoding: "async" });
+  function bukaBahaya(k) {
+    const b = BAHAYA[k], g = b.glos && state.glos.find((x) => x.kunci === b.glos);
+    openSheet(h("h3", { id: "sheet-h" }, b.judul),
+      h("div", { class: "ilus-besar" }, gambarBahaya(k, `Ilustrasi ${b.judul.toLowerCase()}`)),
+      h("p", { style: "margin:0;font-size:17px" }, b.singkat),
+      g ? h("div", { class: "kutip-glos" }, h("p", { class: "qlabel" }, "Definisi resmi (glosarium MAGMA)"), h("p", { style: "margin:0" }, g.definisi)) : null,
+      h("p", { class: "calc" }, "Gambar ilustrasi SiagaKu: bukan skala, bukan peta, bukan prakiraan."));
+  }
+  function kartuBahaya(k) {
+    const b = BAHAYA[k];
+    return h("button", { class: "bahaya", type: "button", onclick: () => bukaBahaya(k), "aria-label": `${b.judul}: ${b.singkat} Ketuk untuk penjelasan.` },
+      gambarBahaya(k), h("b", {}, b.judul), h("span", {}, b.singkat));
+  }
+  // Tangga tingkat: KRB (I–III) dan Level status (I–IV). Visual saja; teksnya tetap ada di sebelahnya.
+  function tangga(n, aktif, kelas) {
+    return h("div", { class: `tangga ${kelas}`, "aria-hidden": "true" },
+      Array.from({ length: n }, (_, i) => h("span", { class: i + 1 <= aktif ? `on t${i + 1}` : `t${i + 1}` })));
+  }
+
   // ---------- offline ----------
   const fmtWaktu = (iso) => { const d = new Date(iso); return isNaN(d) ? "waktu tidak diketahui" : d.toLocaleString("id-ID", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); };
   function tandaiOffline(sejak) {
@@ -136,7 +174,7 @@
   }
   function sumberFooter(d) {
     return h("div", { class: "src" }, badgeEl(d?.badge || state.badge),
-      h("span", {}, "Sumber: MAGMA Indonesia, PVMBG", d?.tanggal_laporan ? ` · laporan ${d.tanggal_laporan}` : "", ". Bukan kanal peringatan resmi."),
+      h("span", {}, "Sumber: MAGMA Indonesia, PVMBG", d?.tanggal_laporan ? ` · laporan ${tgl(d.tanggal_laporan)}` : "", ". Bukan kanal peringatan resmi."),
       infoBtn("Data status dan rekomendasi", { ...MAGMA_PROV, laporan: d?.tanggal_laporan }));
   }
 
@@ -236,11 +274,11 @@
     api(`/api/geologi-titik?lat=${lat.toFixed(5)}&lon=${lon.toFixed(5)}`).then((d) => {
       if (!d.tersedia) return box.replaceChildren(h("p", { class: "warn" }, "Layanan peta PVMBG tidak dapat dihubungi saat ini. Coba lagi nanti."));
       const potong = (x) => x?.terpotong ? "Kalimat di data sumber terpotong; teks lengkap ada di peta resmi PVMBG." : null;
-      box.replaceChildren(
+      box.replaceChildren(...[
         d.prakiraan ? h("div", { class: `prakiraan t-${(d.prakiraan.tingkat || "").toLowerCase().replace(/\s+/g, "-")}` },
-          h("div", { class: "calc" }, `Prakiraan gerakan tanah PVMBG · ${d.prakiraan.bulan}${d.prakiraan.bulan_ini ? "" : " (data bulan ini belum tersedia)"}`),
-          h("div", { class: "prak-v" }, "Potensi ", h("b", {}, d.prakiraan.tingkat)),
-          h("div", { class: "calc" }, "Dikutip apa adanya dari peta prakiraan bulanan PVMBG untuk titik ini. Ini bukan prakiraan buatan aplikasi.")) : null,
+          h("div", { class: "calc" }, `Prakiraan gerakan tanah · ${d.prakiraan.bulan}${d.prakiraan.bulan_ini ? "" : " (data bulan ini belum tersedia)"}`),
+          h("div", { class: "prak-v" }, h("b", {}, d.prakiraan.tingkat)),
+          h("div", { class: "calc" }, "Dikutip apa adanya dari PVMBG, bukan prakiraan buatan aplikasi.")) : null,
         h("ul", { class: "geo-list2" },
           baris("Kerentanan gerakan tanah", d.gerakan_tanah?.tingkat, d.gerakan_tanah?.keterangan,
             [d.gerakan_tanah?.tahun_peta ? `Peta zona kerentanan, ${d.gerakan_tanah.tahun_peta}.` : null, potong(d.gerakan_tanah)].filter(Boolean).join(" ") || null),
@@ -248,8 +286,8 @@
           baris("Tsunami", d.tsunami?.kelas, d.tsunami?.keterangan,
             [d.tsunami?.tahun_peta ? `Peta KRB tsunami, ${d.tsunami.tahun_peta}.` : null, potong(d.tsunami)].filter(Boolean).join(" ") || null)),
         d.gagal.length ? h("p", { class: "warn" }, `Sebagian data belum bisa diambil: ${d.gagal.join(", ")}.`) : null,
-        h("p", { class: "calc" }, "\"Di luar kawasan pada peta ini\" bukan berarti bebas bahaya. ", `Dikutip dari ${d.sumber}, diambil ${d.diambil}. `,
-          infoBtn("Bahaya geologi di titik ini", { sumber: d.sumber, penerbit: "MAGMA Indonesia, PVMBG", diambil: d.diambil, metode: "atribut di titik ini (GetFeatureInfo), dikutip apa adanya" })));
+        h("p", { class: "calc" }, "\"Di luar kawasan pada peta ini\" bukan berarti bebas bahaya. ", `Sumber: MAGMA Indonesia, PVMBG, diambil ${tgl(d.diambil)}. `,
+          infoBtn("Bahaya geologi di titik ini", { sumber: d.sumber, penerbit: "MAGMA Indonesia, PVMBG", diambil: d.diambil, metode: "atribut di titik ini (GetFeatureInfo), dikutip apa adanya" }))].filter(Boolean));
     }).catch((e) => box.replaceChildren(h("p", { class: "warn" }, e.message)));
     return box;
   }
@@ -261,10 +299,10 @@
     if (!p) {
       const peta = g?.peta_krb || [];
       return [
-        h("p", { style: "margin:0 0 8px" }, "Titik ini belum tercakup peta KRB resmi yang sudah kami tempatkan di peta digital."),
-        peta.length ? h("p", { style: "margin:0 0 8px" }, "Peta KRB resmi gunung ini (memuat lokasi dan arah pengungsian): ",
-          peta.map((x) => h("a", { href: x.url_gambar, target: "_blank", rel: "noopener" }, `${x.judul} (${x.penerbit}, ${x.tahun})`))) : null,
-        h("p", { style: "margin:0" }, h("a", { href: g?.peta_krb_halaman || "https://magma.esdm.go.id/volcano/krb-map-download", target: "_blank", rel: "noopener" }, "Daftar Peta KRB di MAGMA")),
+        h("p", { style: "margin:0 0 8px" }, "Jalur dan tempat mengungsi ada di peta KRB resmi gunung ini:"),
+        h("div", { class: "btn-row" },
+          peta.map((x) => h("a", { class: "btn btn--secondary", href: x.url_gambar, target: "_blank", rel: "noopener" }, ikon("map-trifold"), `Peta KRB ${x.judul.replace(/^Peta Kawasan Rawan Bencana Gunung ?[Aa]pi /, "").split(",")[0]} (${x.tahun})`)),
+          h("a", { class: "btn btn--secondary", href: g?.peta_krb_halaman || "https://magma.esdm.go.id/volcano/krb-map-download", target: "_blank", rel: "noopener" }, "Semua peta KRB di MAGMA")),
         h("p", { class: "calc" }, "Perintah dan tempat mengungsi ditetapkan pemerintah daerah/BPBD."),
       ];
     }
@@ -309,13 +347,18 @@
     return h("div", { class: `pita l${l}` },
       h("span", { class: "pita-k" }, !g ? "Gunung api" : halamanGunung ? "Status hari ini" : `Gunung ${g.nama}`),
       h("span", { class: "pita-v" }, !g ? "Tidak ada gunung api di dekat titik ini" : l ? istilah(g.status) : "Status belum bisa diambil dari MAGMA"),
-      g?.sejak ? h("span", { class: "pita-s" }, `berlaku sejak ${g.sejak}`) : null);
+      l ? tangga(4, l, "tangga-lv") : null,
+      g?.sejak ? h("span", { class: "pita-s" }, `berlaku sejak ${tgl(g.sejak)}`) : null);
   }
   function blokRekomendasi(d) {
-    return h("section", { class: "blk" },
+    return h("section", { class: "blk", id: "rek" },
       h("h2", {}, "Yang diminta PVMBG"),
-      h("p", { class: "qlabel" }, `Rekomendasi resmi, dikutip utuh${d.tanggal_laporan ? ` (laporan ${d.tanggal_laporan})` : ""}`),
-      h("div", { class: "quote" }, d.rekomendasi ? `"${d.rekomendasi.trim()}"` : "Rekomendasi belum tersedia."),
+      h("p", { class: "qlabel" }, `Dikutip utuh dari PVMBG${d.tanggal_laporan ? `, laporan ${tgl(d.tanggal_laporan)}` : ""}`),
+      // Kutipan tetap utuh kata per kata; hanya dipecah per baris/nomor agar mudah dibaca.
+      h("div", { class: "quote" }, d.rekomendasi ? d.rekomendasi.trim().split(/\n+/).map((t) => {
+        const m = /^(\d+)\.\s*(.*)$/.exec(t.trim());
+        return m ? h("p", { class: "rek-i" }, h("span", { class: "rek-n" }, m[1]), h("span", {}, m[2])) : h("p", { class: "rek-h" }, t.trim());
+      }) : "Rekomendasi belum tersedia."),
       h("div", { class: "btn-row" }, tombolBacakan(d.kode, "Bacakan rekomendasi"),
         d.url_laporan ? h("a", { class: "btn btn--secondary", href: d.url_laporan, target: "_blank", rel: "noopener" }, "Laporan lengkap di MAGMA") : null));
   }
@@ -344,12 +387,19 @@
     const zonaTeks = zUtama ? `KRB ${KRB_ROMAWI[zUtama.level] || zUtama.level}` : null;
     const tempat = [r.kab_kota, r.provinsi].filter(Boolean).join(", ");
     const tahuZona = !!(zr || r.krb);
-    const judul = zUtama ? [istilah(zonaTeks), zUtama.gunung ? ` · ${zUtama.gunung}` : ""]
-      : tahuZona ? "Tidak tercantum di peta vektor KRB PVMBG" : (g ? `Dekat Gunung ${g.nama}` : "Info untuk titik Anda");
+    const judul = zUtama ? ["Titik ini di ", istilah(zonaTeks)]
+      : tahuZona ? "Tidak tercantum di peta KRB PVMBG" : (g ? `Dekat Gunung ${g.nama}` : "Info untuk titik Anda");
+    const jenis = zr ? [...new Set(zr.krb.flatMap((z) => BAHAYA_KODE[z.kode] || []))] : [];
     const rincianZona = zr && (zr.krb.length || zr.zona_rekomendasi.length) ? h("div", { class: "zona-rinci" },
-      zr.krb.map((z) => h("div", {}, h("b", {}, `KRB ${KRB_ROMAWI[z.tingkat] || z.tingkat}`, KRB_JENIS[z.kode] ? ` (bahaya ${KRB_JENIS[z.kode]})` : ""), ` · ${z.keterangan}`)),
-      zr.zona_rekomendasi.map((z) => h("div", {}, h("b", {}, `Di dalam Zona Rekomendasi Gunung ${z.gunung}`), ` (peta zona rekomendasi PVMBG ${z.tahun || ""}). Baca isi rekomendasinya di bawah.`)),
-      h("div", { class: "calc" }, `Dikutip dari ${zr.sumber}, diambil ${zr.diambil}. `, infoBtn("Zona resmi di titik ini", { sumber: zr.sumber, penerbit: "MAGMA Indonesia, PVMBG", diambil: zr.diambil, metode: "atribut zona di titik ini (GetFeatureInfo), dikutip apa adanya" }))) : null;
+      zUtama ? h("div", { class: "krb-skala" }, tangga(3, zUtama.level, "tangga-krb"),
+        h("div", { class: "krb-skala-l", "aria-hidden": "true" }, h("span", {}, "KRB I"), h("span", {}, "II"), h("span", {}, "III · paling rawan"))) : null,
+      jenis.length ? [h("p", { class: "qlabel", style: "margin:var(--s-3) 0 0" }, "Bahaya yang mungkin sampai ke sini"),
+        h("div", { class: "bahaya-grid" }, jenis.map(kartuBahaya))] : null,
+      zr.zona_rekomendasi.map((z) => h("a", { class: "rek-pill", href: "#rek", onclick: (e) => { e.preventDefault(); $("#rek")?.scrollIntoView({ behavior: "smooth" }); } },
+        ikon("megaphone"), `Di dalam zona rekomendasi ${z.gunung}: baca arahan PVMBG`)),
+      zr.krb.length ? h("details", { class: "kutip" }, h("summary", {}, "Kutipan resmi PVMBG untuk titik ini"),
+        zr.krb.map((z) => h("p", {}, h("b", {}, `KRB ${KRB_ROMAWI[z.tingkat] || z.tingkat}`, KRB_JENIS[z.kode] ? ` (bahaya ${KRB_JENIS[z.kode]})` : ""), `: ${z.keterangan}`))) : null,
+      h("p", { class: "calc", style: "margin:0" }, `Sumber: MAGMA Indonesia, PVMBG, diambil ${tgl(zr.diambil)}. `, infoBtn("Zona resmi di titik ini", { sumber: zr.sumber, penerbit: "MAGMA Indonesia, PVMBG", diambil: zr.diambil, metode: "atribut zona di titik ini (GetFeatureInfo), dikutip apa adanya" }))) : null;
 
     // Peta vektor bisa tidak memuat semua kawasan yang tercetak di peta KRB (mis. lingkaran lontaran batu/hujan abu Lewotobi).
     const catatanVektor = zr && !zr.krb.length ? h("p", { class: "warn", style: "margin:10px 0 0" },
@@ -365,17 +415,17 @@
           h("section", { class: "sum hero", "data-enter": "", "aria-labelledby": "sum-h" },
             pitaStatus(g),
             h("div", { class: "sum-body" },
-              h("p", { class: "loc" }, ikon("map-pin"), `${lat.toFixed(4)}, ${lon.toFixed(4)}${tempat ? " · " + tempat : ""}`),
+              h("p", { class: "loc" }, ikon("map-pin"), h("span", {}, tempat ? tempat.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase()) : "Titik pilihan Anda", h("small", {}, `${lat.toFixed(4)}, ${lon.toFixed(4)}`))),
               h("h1", { id: "sum-h" }, judul),
               rincianZona ? null : h("p", { class: "sum-ket" }, zUtama ? (zUtama.keterangan || "") : tahuZona ? "Ini bukan pernyataan bahwa lokasi aman." : "Layanan peta PVMBG tidak dapat dihubungi; zona belum bisa dicek."),
               rincianZona, catatanVektor),
             h("dl", { class: "facts" },
-              h("div", { class: "fact" }, h("dt", {}, "Zona"), h("dd", { class: "v" }, zUtama ? istilah(zonaTeks) : tahuZona ? "Tidak tercantum" : "-"), h("dd", { class: "s" }, zSumber)),
+              h("div", { class: "fact" }, h("dt", {}, "Peta zona"), h("dd", { class: "v" }, zUtama ? zonaTeks : tahuZona ? "Tidak tercantum" : "-"), h("dd", { class: "s" }, zSumber)),
               h("div", { class: "fact" }, h("dt", {}, "Jarak ke puncak"), h("dd", { class: "v" }, r.jarak_km != null ? fmtKm(r.jarak_km) : "-"), h("dd", { class: "s" }, "dihitung aplikasi, garis lurus")))),
           h("p", { class: "must" }, r.pesan_wajib),
           h("div", { class: "aksi no-print" },
             h("button", { class: "btn btn--primary", type: "button", onclick: (e) => simpanOffline(lat, lon, zonaTeks ? `${zonaTeks}${zUtama?.gunung ? " · " + zUtama.gunung : ""}` : (g ? `Dekat ${g.nama}` : "Titik saya"), g?.kode, e.currentTarget) }, ikon("download-simple"), "Simpan untuk offline"),
-            h("p", { class: "calc" }, "Disimpan hanya di HP ini, tidak dikirim ke mana pun. Saat sinyal hilang, kartu ini tetap bisa dibuka dengan label tanggal data."),
+            h("p", { class: "calc" }, "Tersimpan hanya di HP ini. Bisa dibuka tanpa sinyal."),
             g ? h("div", { class: "btn-row" },
               tombolBacakan(g.kode),
               h("button", { class: "btn btn--secondary", type: "button", onclick: () => window.print() }, ikon("printer"), "Cetak"),
@@ -548,12 +598,17 @@
 
     side.replaceChildren(
       h("div", { class: "side-top hero", "data-enter": "" },
-        h("h1", {}, "Info gunung api untuk titik tempat Anda"),
-        h("p", {}, "Ketahui posisi Anda terhadap gunung api: zona rawan, status hari ini, rekomendasi resmi PVMBG, dan arah pengungsian."),
+        h("h1", {}, "Cek bahaya gunung api di tempat Anda"),
+        h("p", {}, "Zona rawan, status gunung, dan arahan resmi PVMBG untuk satu titik."),
         h("button", { class: "btn btn--primary side-cta", type: "button", onclick: () => lokasiSaya() }, ikon("map-pin"), "Cek lokasi saya"),
         h("p", { class: "side-or" }, "atau ketuk titik di peta · ", h("button", { class: "linkbtn", type: "button", onclick: () => { fk.hidden = !fk.hidden; } }, "masukkan koordinat")),
         fk, tglSide),
       h("div", { class: "side-more" },
+        sec("Saya mau…", h("nav", { class: "side-menu" },
+          h("button", { type: "button", onclick: () => lokasiSaya("ungsi") }, ikon("compass"), "Kalau harus mengungsi, ke mana?"),
+          h("a", { href: "#/status" }, ikon("mountains"), "Status gunung hari ini"),
+          h("a", { href: "#/kabar" }, ikon("chat-circle-text"), "Ada kabar beredar, benar nggak?"),
+          h("a", { href: "#/desa" }, ikon("megaphone"), "Saya perangkat desa / takmir"))),
         sec("Status gunung api hari ini",
           h("div", { style: "margin:-4px 0 8px" }, badgeEl(state.badge)),
           !adaStatus ? null : atas.length ? h("div", { class: "chips" }, atas.map((g) => h("a", { class: "vchip", href: `#/gunung/${g.kode}` },
@@ -563,12 +618,8 @@
           kotakCari()),
         titikTersimpan().length ? sec("Tersimpan di HP ini", h("nav", { class: "side-menu" }, titikTersimpan().map((t) =>
           h("a", { href: `#/titik/${t.lat},${t.lon}` }, ikon("download-simple"), `${t.judul}`, h("small", { class: "muted", style: "margin-left:auto;font-weight:400" }, fmtWaktu(t.waktu)))))) : null,
+        sec("Kenali bahaya gunung api", h("div", { class: "bahaya-grid kecil" }, Object.keys(BAHAYA).map(kartuBahaya))),
         sec("Lapisan peta", h("p", { class: "calc", style: "margin:-4px 0 4px" }, "Hanya data resmi. Ketuk i untuk melihat sumbernya."), lapisanBox),
-        sec("Saya mau…", h("nav", { class: "side-menu" },
-          h("button", { type: "button", onclick: () => lokasiSaya("ungsi") }, ikon("compass"), "Kalau harus mengungsi, ke mana?"),
-          h("a", { href: "#/status" }, ikon("mountains"), "Status gunung hari ini"),
-          h("a", { href: "#/kabar" }, ikon("chat-circle-text"), "Ada kabar beredar, benar nggak?"),
-          h("a", { href: "#/desa" }, ikon("megaphone"), "Saya perangkat desa / takmir"))),
         h("div", { class: "side-foot" }, "Sumber: MAGMA Indonesia, PVMBG. ", h("b", {}, "Bukan kanal peringatan resmi."), " Ikuti arahan BPBD setempat. ", infoBtn("Data status dan rekomendasi", MAGMA_PROV))));
 
     m.on("click", (e) => {
@@ -621,7 +672,7 @@
     const jumlah = (l) => state.gunung.filter((x) => x.level === l).length;
     // momen counter-rolls (Taste Skill): angka asli dari data MAGMA, berputar sekali lalu diam
     wrap.append(h("div", { class: "stats", "data-moment": "counter-rolls" },
-      [4, 3, 2, 1].map((l) => h("div", { class: `stat st${l}` }, h("p", { class: "t-stat" }, String(jumlah(l))), h("p", { class: "t-small" }, `gunung ${LEVEL_NAMA[l]}`)))));
+      [4, 3, 2, 1].map((l) => h("div", { class: `stat st${l}` }, h("p", { class: "t-stat" }, String(jumlah(l))), h("p", { class: "t-small" }, `gunung ${["", "Normal", "Waspada", "Siaga", "Awas"][l]} (Level ${["", "I", "II", "III", "IV"][l]})`)))));
     for (const l of [4, 3, 2]) {
       const g = state.gunung.filter((x) => x.level === l).sort((a, b) => a.nama.localeCompare(b.nama));
       const sec = h("section", { class: "grp-sec", "aria-labelledby": `grp-${l}` },

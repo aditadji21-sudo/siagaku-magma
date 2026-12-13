@@ -33,7 +33,7 @@ def badge(fetched_at):
         return {"kode": "merah", "teks": "Status belum bisa diambil dari MAGMA. Buka magma.esdm.go.id"}
     menit = (time.time() - fetched_at) / 60
     if menit <= 30:
-        return {"kode": "hijau", "teks": f"Diperbarui {int(menit)} menit lalu"}
+        return {"kode": "hijau", "teks": "Diperbarui baru saja" if menit < 1 else f"Diperbarui {int(menit)} menit lalu"}
     if menit <= 360:
         return {"kode": "kuning", "teks": f"Data {int(menit // 60)} jam lalu. Cek juga magma.esdm.go.id"}
     return {"kode": "merah", "teks": "Data mungkin sudah berubah. Buka magma.esdm.go.id"}
