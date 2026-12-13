@@ -1,0 +1,627 @@
+{
+ "sumber": "MAGMA Indonesia, PVMBG — daftar gunung api (nama dan koordinat saja, tanpa status)",
+ "catatan": "Dipakai hanya agar peta tetap menampilkan lokasi gunung saat status dari MAGMA API belum bisa diambil. Status tidak pernah diambil dari file ini.",
+ "data": [
+  {
+   "ga_code": "AGU",
+   "ga_nama_gapi": "Agung",
+   "ga_lat_gapi": -8.342,
+   "ga_lon_gapi": 115.508,
+   "ga_elev_gapi": 3142,
+   "ga_kab_gapi": "Karangasem",
+   "ga_prov_gapi": "Bali"
+  },
+  {
+   "ga_code": "AMB",
+   "ga_nama_gapi": "Ambang",
+   "ga_lat_gapi": 0.75,
+   "ga_lon_gapi": 124.42,
+   "ga_elev_gapi": 1795,
+   "ga_kab_gapi": "Kotamobagu",
+   "ga_prov_gapi": "Sulawesi Utara"
+  },
+  {
+   "ga_code": "KRA",
+   "ga_nama_gapi": "Anak Krakatau",
+   "ga_lat_gapi": -6.102,
+   "ga_lon_gapi": 105.423,
+   "ga_elev_gapi": 157,
+   "ga_kab_gapi": "KABUPATEN LAMPUNG SELATAN",
+   "ga_prov_gapi": "Lampung"
+  },
+  {
+   "ga_code": "RAN",
+   "ga_nama_gapi": "Anak Ranakah",
+   "ga_lat_gapi": -8.62,
+   "ga_lon_gapi": 120.52,
+   "ga_elev_gapi": 2350,
+   "ga_kab_gapi": "Ruteng",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "WEL",
+   "ga_nama_gapi": "Arjuno Welirang",
+   "ga_lat_gapi": -7.725,
+   "ga_lon_gapi": 112.58,
+   "ga_elev_gapi": 3339,
+   "ga_kab_gapi": "Tretes",
+   "ga_prov_gapi": "Jawa Timur"
+  },
+  {
+   "ga_code": "AWU",
+   "ga_nama_gapi": "Awu",
+   "ga_lat_gapi": 3.682846,
+   "ga_lon_gapi": 125.45598,
+   "ga_elev_gapi": 1320,
+   "ga_kab_gapi": "KABUPATEN KEPULAUAN SANGIHE",
+   "ga_prov_gapi": "Sulawesi Utara"
+  },
+  {
+   "ga_code": "BAN",
+   "ga_nama_gapi": "Banda Api",
+   "ga_lat_gapi": -4.523,
+   "ga_lon_gapi": 129.881,
+   "ga_elev_gapi": 641,
+   "ga_kab_gapi": "Ambon",
+   "ga_prov_gapi": "Maluku"
+  },
+  {
+   "ga_code": "BAT",
+   "ga_nama_gapi": "Batur",
+   "ga_lat_gapi": -8.242,
+   "ga_lon_gapi": 115.375,
+   "ga_elev_gapi": 1717,
+   "ga_kab_gapi": "Denpasar",
+   "ga_prov_gapi": "Bali"
+  },
+  {
+   "ga_code": "TAR",
+   "ga_nama_gapi": "Batutara",
+   "ga_lat_gapi": -7.792,
+   "ga_lon_gapi": 123.579,
+   "ga_elev_gapi": 748,
+   "ga_kab_gapi": "Patar - Lembata",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "BRO",
+   "ga_nama_gapi": "Bromo",
+   "ga_lat_gapi": -7.942,
+   "ga_lon_gapi": 112.95,
+   "ga_elev_gapi": 2329,
+   "ga_kab_gapi": "KOTA PROBOLINGGO",
+   "ga_prov_gapi": "Jawa Timur"
+  },
+  {
+   "ga_code": "TEL",
+   "ga_nama_gapi": "Bur Ni Telong",
+   "ga_lat_gapi": 4.769,
+   "ga_lon_gapi": 96.821,
+   "ga_elev_gapi": 2623,
+   "ga_kab_gapi": "Takengon",
+   "ga_prov_gapi": "Aceh"
+  },
+  {
+   "ga_code": "CER",
+   "ga_nama_gapi": "Ciremai",
+   "ga_lat_gapi": -6.892,
+   "ga_lon_gapi": 108.4,
+   "ga_elev_gapi": 3078,
+   "ga_kab_gapi": "Kuningan",
+   "ga_prov_gapi": "Jawa Barat"
+  },
+  {
+   "ga_code": "COL",
+   "ga_nama_gapi": "Colo",
+   "ga_lat_gapi": -0.162,
+   "ga_lon_gapi": 121.601,
+   "ga_elev_gapi": 404,
+   "ga_kab_gapi": "Kampung Awo",
+   "ga_prov_gapi": "Sulawesi Tengah"
+  },
+  {
+   "ga_code": "DEM",
+   "ga_nama_gapi": "Dempo",
+   "ga_lat_gapi": -4.03,
+   "ga_lon_gapi": 103.13,
+   "ga_elev_gapi": 3173,
+   "ga_kab_gapi": "KOTA PAGAR ALAM",
+   "ga_prov_gapi": "Sumatera Selatan"
+  },
+  {
+   "ga_code": "DIE",
+   "ga_nama_gapi": "Dieng",
+   "ga_lat_gapi": -7.2,
+   "ga_lon_gapi": 109.92,
+   "ga_elev_gapi": 2565,
+   "ga_kab_gapi": null,
+   "ga_prov_gapi": "Jawa Tengah"
+  },
+  {
+   "ga_code": "DUK",
+   "ga_nama_gapi": "Dukono",
+   "ga_lat_gapi": 1.693,
+   "ga_lon_gapi": 127.894,
+   "ga_elev_gapi": 1087,
+   "ga_kab_gapi": "Galela",
+   "ga_prov_gapi": "Maluku Utara"
+  },
+  {
+   "ga_code": "EBU",
+   "ga_nama_gapi": "Ebulobo",
+   "ga_lat_gapi": -8.82,
+   "ga_lon_gapi": 121.18,
+   "ga_elev_gapi": 2124,
+   "ga_kab_gapi": "Boa Wae",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "EGO",
+   "ga_nama_gapi": "Egon",
+   "ga_lat_gapi": -8.676,
+   "ga_lon_gapi": 122.455,
+   "ga_elev_gapi": 1661,
+   "ga_kab_gapi": "Maumere",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "GAL",
+   "ga_nama_gapi": "Galunggung",
+   "ga_lat_gapi": -7.25,
+   "ga_lon_gapi": 108.058,
+   "ga_elev_gapi": 2168,
+   "ga_kab_gapi": "Tasikmalaya",
+   "ga_prov_gapi": "Jawa Barat"
+  },
+  {
+   "ga_code": "GML",
+   "ga_nama_gapi": "Gamalama",
+   "ga_lat_gapi": 0.8,
+   "ga_lon_gapi": 127.33,
+   "ga_elev_gapi": 1715,
+   "ga_kab_gapi": "Ternate",
+   "ga_prov_gapi": "Maluku Utara"
+  },
+  {
+   "ga_code": "GMK",
+   "ga_nama_gapi": "Gamkonora",
+   "ga_lat_gapi": 1.38,
+   "ga_lon_gapi": 127.53,
+   "ga_elev_gapi": 1635,
+   "ga_kab_gapi": "Ibu",
+   "ga_prov_gapi": "Maluku Utara"
+  },
+  {
+   "ga_code": "GED",
+   "ga_nama_gapi": "Gede",
+   "ga_lat_gapi": -6.77,
+   "ga_lon_gapi": 106.965,
+   "ga_elev_gapi": 2958,
+   "ga_kab_gapi": "Ciloto, Cipanas",
+   "ga_prov_gapi": "Jawa Barat"
+  },
+  {
+   "ga_code": "GUN",
+   "ga_nama_gapi": "Guntur",
+   "ga_lat_gapi": -7.143,
+   "ga_lon_gapi": 107.84,
+   "ga_elev_gapi": 2249,
+   "ga_kab_gapi": "Tarogong, Cipanas",
+   "ga_prov_gapi": "Jawa Barat"
+  },
+  {
+   "ga_code": "HOB",
+   "ga_nama_gapi": "Hobal",
+   "ga_lat_gapi": -8.5444,
+   "ga_lon_gapi": 123.585,
+   "ga_elev_gapi": -50,
+   "ga_kab_gapi": "Lembata",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "IBU",
+   "ga_nama_gapi": "Ibu",
+   "ga_lat_gapi": 1.488,
+   "ga_lon_gapi": 127.63,
+   "ga_elev_gapi": 1325,
+   "ga_kab_gapi": "Jailolo",
+   "ga_prov_gapi": "Maluku Utara"
+  },
+  {
+   "ga_code": "IJE",
+   "ga_nama_gapi": "Ijen",
+   "ga_lat_gapi": -8.058,
+   "ga_lon_gapi": 114.242,
+   "ga_elev_gapi": 2386,
+   "ga_kab_gapi": "KABUPATEN BANYUWANGI",
+   "ga_prov_gapi": "Jawa Timur"
+  },
+  {
+   "ga_code": "WER",
+   "ga_nama_gapi": "Ile Werung",
+   "ga_lat_gapi": -8.53,
+   "ga_lon_gapi": 123.57,
+   "ga_elev_gapi": 1018,
+   "ga_kab_gapi": "Lembata",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "BOL",
+   "ga_nama_gapi": "Ili Boleng",
+   "ga_lat_gapi": -8.342,
+   "ga_lon_gapi": 123.258,
+   "ga_elev_gapi": 1659,
+   "ga_kab_gapi": "Wai Werang",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "LEW",
+   "ga_nama_gapi": "Ili Lewotolok",
+   "ga_lat_gapi": -8.272,
+   "ga_lon_gapi": 123.505,
+   "ga_elev_gapi": 1423,
+   "ga_kab_gapi": "Larantuka",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "LIK",
+   "ga_nama_gapi": "Inielika",
+   "ga_lat_gapi": -8.73,
+   "ga_lon_gapi": 120.98,
+   "ga_elev_gapi": 1559,
+   "ga_kab_gapi": "Bajawa",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "RIE",
+   "ga_nama_gapi": "Inierie",
+   "ga_lat_gapi": -8.875,
+   "ga_lon_gapi": 120.95,
+   "ga_elev_gapi": 2245,
+   "ga_kab_gapi": "Bajawa",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "IYA",
+   "ga_nama_gapi": "Iya",
+   "ga_lat_gapi": -8.897,
+   "ga_lon_gapi": 121.645,
+   "ga_elev_gapi": 637,
+   "ga_kab_gapi": "Ende",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "KAB",
+   "ga_nama_gapi": "Kaba",
+   "ga_lat_gapi": -3.52,
+   "ga_lon_gapi": 102.62,
+   "ga_elev_gapi": 1952,
+   "ga_kab_gapi": "Bengkulu",
+   "ga_prov_gapi": "Bengkulu"
+  },
+  {
+   "ga_code": "KAR",
+   "ga_nama_gapi": "Karangetang",
+   "ga_lat_gapi": 2.78,
+   "ga_lon_gapi": 125.406,
+   "ga_elev_gapi": 1784,
+   "ga_kab_gapi": "Manado",
+   "ga_prov_gapi": "Sulawesi Utara"
+  },
+  {
+   "ga_code": "KLM",
+   "ga_nama_gapi": "Kelimutu",
+   "ga_lat_gapi": -8.77,
+   "ga_lon_gapi": 121.82,
+   "ga_elev_gapi": 1639,
+   "ga_kab_gapi": "Ende",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "KLD",
+   "ga_nama_gapi": "Kelud",
+   "ga_lat_gapi": -7.93,
+   "ga_lon_gapi": 112.308,
+   "ga_elev_gapi": 1731,
+   "ga_kab_gapi": "Kediri",
+   "ga_prov_gapi": "Jawa Timur"
+  },
+  {
+   "ga_code": "KER",
+   "ga_nama_gapi": "Kerinci",
+   "ga_lat_gapi": -1.697,
+   "ga_lon_gapi": 101.264,
+   "ga_elev_gapi": 3805,
+   "ga_kab_gapi": "Sungai Penuh, Solok",
+   "ga_prov_gapi": "Jambi, Sumatera Barat"
+  },
+  {
+   "ga_code": "KIE",
+   "ga_nama_gapi": "Kie Besi",
+   "ga_lat_gapi": 0.32,
+   "ga_lon_gapi": 127.4,
+   "ga_elev_gapi": 1357,
+   "ga_kab_gapi": "Ternate",
+   "ga_prov_gapi": "Maluku Utara"
+  },
+  {
+   "ga_code": "LAM",
+   "ga_nama_gapi": "Lamongan",
+   "ga_lat_gapi": -7.979,
+   "ga_lon_gapi": 113.342,
+   "ga_elev_gapi": 1651,
+   "ga_kab_gapi": "Lumajang",
+   "ga_prov_gapi": "Jawa Timur"
+  },
+  {
+   "ga_code": "LER",
+   "ga_nama_gapi": "Lereboleng",
+   "ga_lat_gapi": -8.365,
+   "ga_lon_gapi": 122.833,
+   "ga_elev_gapi": 1095,
+   "ga_kab_gapi": "Larantuka",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "LWK",
+   "ga_nama_gapi": "Lewotobi Laki-laki",
+   "ga_lat_gapi": -8.5389,
+   "ga_lon_gapi": 122.7682,
+   "ga_elev_gapi": 1584,
+   "ga_kab_gapi": "Larantuka",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "LWP",
+   "ga_nama_gapi": "Lewotobi Perempuan",
+   "ga_lat_gapi": -8.5539,
+   "ga_lon_gapi": 122.7805,
+   "ga_elev_gapi": 1703,
+   "ga_kab_gapi": "Larantuka",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "LOK",
+   "ga_nama_gapi": "Lokon",
+   "ga_lat_gapi": 1.358,
+   "ga_lon_gapi": 124.792,
+   "ga_elev_gapi": 1580,
+   "ga_kab_gapi": "Tomohon, Tondano, Manado",
+   "ga_prov_gapi": "Sulawesi Utara"
+  },
+  {
+   "ga_code": "MAH",
+   "ga_nama_gapi": "Mahawu",
+   "ga_lat_gapi": 1.352,
+   "ga_lon_gapi": 124.865,
+   "ga_elev_gapi": 1299,
+   "ga_kab_gapi": "Tomohon",
+   "ga_prov_gapi": "Sulawesi Utara"
+  },
+  {
+   "ga_code": "MAR",
+   "ga_nama_gapi": "Marapi",
+   "ga_lat_gapi": -0.381,
+   "ga_lon_gapi": 100.473,
+   "ga_elev_gapi": 2891,
+   "ga_kab_gapi": "Bukittinggi, Padang Panjang",
+   "ga_prov_gapi": "Sumatera Barat"
+  },
+  {
+   "ga_code": "MER",
+   "ga_nama_gapi": "Merapi",
+   "ga_lat_gapi": -7.542,
+   "ga_lon_gapi": 110.442,
+   "ga_elev_gapi": 2968,
+   "ga_kab_gapi": "Boyolali",
+   "ga_prov_gapi": "Daerah Istimewa Yogyakarta dan Jawa Tengah"
+  },
+  {
+   "ga_code": "PAP",
+   "ga_nama_gapi": "Papandayan",
+   "ga_lat_gapi": -7.32,
+   "ga_lon_gapi": 107.73,
+   "ga_elev_gapi": 2665,
+   "ga_kab_gapi": "Garut",
+   "ga_prov_gapi": "Jawa Barat"
+  },
+  {
+   "ga_code": "PEU",
+   "ga_nama_gapi": "Peut Sague",
+   "ga_lat_gapi": 4.914,
+   "ga_lon_gapi": 96.329,
+   "ga_elev_gapi": 2801,
+   "ga_kab_gapi": "Pidie",
+   "ga_prov_gapi": "Daerah Istimewa Aceh"
+  },
+  {
+   "ga_code": "RAU",
+   "ga_nama_gapi": "Raung",
+   "ga_lat_gapi": -8.125,
+   "ga_lon_gapi": 114.042,
+   "ga_elev_gapi": 3332,
+   "ga_kab_gapi": "Banyuwangi, Bondowoso",
+   "ga_prov_gapi": "Jawa Timur"
+  },
+  {
+   "ga_code": "RIN",
+   "ga_nama_gapi": "Rinjani",
+   "ga_lat_gapi": -8.42,
+   "ga_lon_gapi": 116.47,
+   "ga_elev_gapi": 3726,
+   "ga_kab_gapi": "Karangasem",
+   "ga_prov_gapi": "Nusa Tenggara Barat"
+  },
+  {
+   "ga_code": "ROK",
+   "ga_nama_gapi": "Rokatenda",
+   "ga_lat_gapi": -8.32,
+   "ga_lon_gapi": 121.708,
+   "ga_elev_gapi": 875,
+   "ga_kab_gapi": "Desa Awa, Kampung Roka",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "RUA",
+   "ga_nama_gapi": "Ruang",
+   "ga_lat_gapi": 2.3031,
+   "ga_lon_gapi": 125.3667,
+   "ga_elev_gapi": 725,
+   "ga_kab_gapi": "Tagulandang",
+   "ga_prov_gapi": "Sulawesi Utara"
+  },
+  {
+   "ga_code": "SAL",
+   "ga_nama_gapi": "Salak",
+   "ga_lat_gapi": -6.72,
+   "ga_lon_gapi": 106.73,
+   "ga_elev_gapi": 2211,
+   "ga_kab_gapi": "Bogor",
+   "ga_prov_gapi": "Jawa Barat"
+  },
+  {
+   "ga_code": "SAN",
+   "ga_nama_gapi": "Sangeangapi",
+   "ga_lat_gapi": -8.2,
+   "ga_lon_gapi": 119.07,
+   "ga_elev_gapi": 1949,
+   "ga_kab_gapi": "Bima",
+   "ga_prov_gapi": "Nusa Tenggara Barat"
+  },
+  {
+   "ga_code": "SMR",
+   "ga_nama_gapi": "Semeru",
+   "ga_lat_gapi": -8.108,
+   "ga_lon_gapi": 112.92,
+   "ga_elev_gapi": 3676,
+   "ga_kab_gapi": "Malang, Lumajang, Probolinggo, Pasuruan",
+   "ga_prov_gapi": "Jawa Timur"
+  },
+  {
+   "ga_code": "SEU",
+   "ga_nama_gapi": "Seulawah Agam",
+   "ga_lat_gapi": 5.448,
+   "ga_lon_gapi": 95.658,
+   "ga_elev_gapi": 1810,
+   "ga_kab_gapi": "Banda Aceh, Sigli",
+   "ga_prov_gapi": "Daerah Istimewa Aceh"
+  },
+  {
+   "ga_code": "SIN",
+   "ga_nama_gapi": "Sinabung",
+   "ga_lat_gapi": 3.17,
+   "ga_lon_gapi": 98.392,
+   "ga_elev_gapi": 2460,
+   "ga_kab_gapi": "Kabanjahe, Berastagi",
+   "ga_prov_gapi": "Sumatera Utara"
+  },
+  {
+   "ga_code": "SIR",
+   "ga_nama_gapi": "Sirung",
+   "ga_lat_gapi": -8.508,
+   "ga_lon_gapi": 124.13,
+   "ga_elev_gapi": 862,
+   "ga_kab_gapi": "Kakamauta",
+   "ga_prov_gapi": "Nusa Tenggara Timur"
+  },
+  {
+   "ga_code": "SLA",
+   "ga_nama_gapi": "Slamet",
+   "ga_lat_gapi": -7.242,
+   "ga_lon_gapi": 109.208,
+   "ga_elev_gapi": 3428,
+   "ga_kab_gapi": "Bumiayu, Purwokerto, Purbalingga",
+   "ga_prov_gapi": "Jawa Tengah"
+  },
+  {
+   "ga_code": "SOP",
+   "ga_nama_gapi": "Soputan",
+   "ga_lat_gapi": 1.1145,
+   "ga_lon_gapi": 124.737,
+   "ga_elev_gapi": 1809,
+   "ga_kab_gapi": "Amurang",
+   "ga_prov_gapi": "Sulawesi Utara"
+  },
+  {
+   "ga_code": "SOR",
+   "ga_nama_gapi": "Sorikmarapi",
+   "ga_lat_gapi": 0.686,
+   "ga_lon_gapi": 99.537,
+   "ga_elev_gapi": 2145,
+   "ga_kab_gapi": null,
+   "ga_prov_gapi": "Sumatera Utara"
+  },
+  {
+   "ga_code": "SBG",
+   "ga_nama_gapi": "Sumbing",
+   "ga_lat_gapi": -7.384,
+   "ga_lon_gapi": 110.07,
+   "ga_elev_gapi": 3371,
+   "ga_kab_gapi": "Temanggung",
+   "ga_prov_gapi": "Jawa Tengah"
+  },
+  {
+   "ga_code": "SUN",
+   "ga_nama_gapi": "Sundoro",
+   "ga_lat_gapi": -7.3,
+   "ga_lon_gapi": 109.992,
+   "ga_elev_gapi": 3160,
+   "ga_kab_gapi": "Temanggung",
+   "ga_prov_gapi": "Jawa Tengah"
+  },
+  {
+   "ga_code": "TAL",
+   "ga_nama_gapi": "Talang",
+   "ga_lat_gapi": -0.978,
+   "ga_lon_gapi": 100.679,
+   "ga_elev_gapi": 2597,
+   "ga_kab_gapi": "Solok",
+   "ga_prov_gapi": "Sumatera Barat"
+  },
+  {
+   "ga_code": "TAM",
+   "ga_nama_gapi": "Tambora",
+   "ga_lat_gapi": -8.25,
+   "ga_lon_gapi": 118,
+   "ga_elev_gapi": 2850,
+   "ga_kab_gapi": "Dompu, Bima",
+   "ga_prov_gapi": "Nusa Tenggara Barat"
+  },
+  {
+   "ga_code": "TAN",
+   "ga_nama_gapi": "Tandikat",
+   "ga_lat_gapi": -0.39,
+   "ga_lon_gapi": 100.331,
+   "ga_elev_gapi": 2438,
+   "ga_kab_gapi": "Padang, Bukittinggi, Padang Panjang",
+   "ga_prov_gapi": "Sumatera Barat"
+  },
+  {
+   "ga_code": "TGK",
+   "ga_nama_gapi": "Tangkoko",
+   "ga_lat_gapi": 1.518,
+   "ga_lon_gapi": 125.185,
+   "ga_elev_gapi": 1334,
+   "ga_kab_gapi": "Bitung",
+   "ga_prov_gapi": "Sulawesi Utara"
+  },
+  {
+   "ga_code": "TPR",
+   "ga_nama_gapi": "Tangkuban Parahu",
+   "ga_lat_gapi": -6.77,
+   "ga_lon_gapi": 107.6,
+   "ga_elev_gapi": 2084,
+   "ga_kab_gapi": "KABUPATEN SUBANG, KABUPATEN BANDUNG BARAT",
+   "ga_prov_gapi": "Jawa Barat"
+  },
+  {
+   "ga_code": "WUR",
+   "ga_nama_gapi": "Wurlali",
+   "ga_lat_gapi": -7.125,
+   "ga_lon_gapi": 128.675,
+   "ga_elev_gapi": 868,
+   "ga_kab_gapi": "-",
+   "ga_prov_gapi": "Maluku"
+  }
+ ]
+}

@@ -15,18 +15,15 @@ from . import magma, store
 log = logging.getLogger("sync")
 
 JOBS = [
-    # (cache key, path, params, interval detik, fixture mock)
-    ("volcano_list", "/api/v2/volcano/list", None, 600, "volcano_list.json"),
-    ("var_list", "/api/v2/volcano/var", None, 1800, "var_list.json"),
-    ("vona_latest", "/api/v2/volcano/vona/latest", None, 1800, "vona_latest.json"),
-    ("press_release", "/api/v2/press-release", {"page": 1, "limit": 10}, 21600, "press_release.json"),
+    # (cache key, path, params, interval detik)
+    ("volcano_list", "/api/v2/volcano/list", None, 600),
+    ("var_list", "/api/v2/volcano/var", None, 1800),
+    ("vona_latest", "/api/v2/volcano/vona/latest", None, 1800),
+    ("press_release", "/api/v2/press-release", {"page": 1, "limit": 10}, 21600),
 ]
 
 
-async def run_job(key, path, params, fixture_name):
-    if not magma.is_live():
-        store.put(key, magma.fixture(fixture_name))
-        return
+async def run_job(key, path, params):
     try:
         data = await magma.get_v2(path, params)
         store.put(key, data)
@@ -36,14 +33,15 @@ async def run_job(key, path, params, fixture_name):
 
 
 async def loop_job(job):
-    key, path, params, interval, fx = job
+    key, path, params, interval = job
     while True:
-        await run_job(key, path, params, fx)
-        if not magma.is_live():
-            return  # mode demo cukup dimuat sekali
+        await run_job(key, path, params)
         await asyncio.sleep(interval)
 
 
 def start(loop_tasks: list):
+    if not magma.is_live():
+        log.warning("Kredensial MAGMA belum lengkap di .env: status gunung tidak diambil, aplikasi menampilkan 'belum tersedia'.")
+        return
     for job in JOBS:
         loop_tasks.append(asyncio.create_task(loop_job(job)))

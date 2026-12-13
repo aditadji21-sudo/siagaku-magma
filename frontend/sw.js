@@ -4,7 +4,7 @@
      supaya aplikasi menampilkan label "data tersimpan per ..." (Ket. Teknis 8.4).
    - Tile peta: hanya tile yang pernah dilihat pengguna (tidak ada unduh massal; sesuai kebijakan
      tile OpenStreetMap dan arahan panitia soal WMS). */
-const V = "v8";
+const V = "v9";
 const SHELL = `siagaku-shell-${V}`, DATA = `siagaku-data-${V}`, TILE = `siagaku-tile-${V}`;
 const ASET = ["/", "/css/app.css", "/js/app.js", "/vendor/leaflet/leaflet.css", "/vendor/leaflet/leaflet.js",
   "/vendor/leaflet/images/marker-icon.png", "/vendor/leaflet/images/marker-icon-2x.png", "/vendor/leaflet/images/marker-shadow.png",

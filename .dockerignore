@@ -1,0 +1,12 @@
+.env
+.env.*
+.git
+node_modules
+cache_tiles
+data_mentah
+tools
+tests
+**/__pycache__
+**/*.pyc
+.pytest_cache
+backend/data/cache.db

@@ -26,7 +26,6 @@ mimetypes.add_type("application/manifest+json", ".webmanifest")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(levelname)s %(message)s")
 ROOT = Path(__file__).parent.parent
 FRONTEND = ROOT / "frontend"
-LEAFLET = ROOT / "node_modules" / "leaflet" / "dist"
 
 _tasks: list = []
 
@@ -90,7 +89,7 @@ LON = dict(ge=94.5, le=141.5, description="Bujur (wilayah Indonesia)")
 
 @app.get("/api/meta")
 def meta():
-    return {"mode": "live" if magma.is_live() else "demo", "atribusi": domain.ATRIBUSI}
+    return {"terhubung": magma.is_live(), "atribusi": domain.ATRIBUSI}
 
 
 @app.get("/api/gunung")
@@ -189,7 +188,7 @@ def api_glosarium():
 @app.get("/health")
 def health():
     _, at = store.get("volcano_list")
-    return {"ok": True, "mode": "live" if magma.is_live() else "demo",
+    return {"ok": True, "magma_terhubung": magma.is_live(),
             "cache_age_s": round(time.time() - at) if at else None}
 
 
@@ -202,5 +201,4 @@ def papan(kode: str):
     return FileResponse(FRONTEND / "papan.html")
 
 
-app.mount("/vendor/leaflet", StaticFiles(directory=LEAFLET), name="leaflet")
 app.mount("/", StaticFiles(directory=FRONTEND, html=True), name="frontend")

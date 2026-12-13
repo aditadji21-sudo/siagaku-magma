@@ -29,10 +29,8 @@ TEMPLATE_NASKAH = (DATA / "template_naskah.txt").read_text(encoding="utf-8")
 
 
 def badge(fetched_at):
-    if not magma.is_live():
-        return {"kode": "demo", "teks": "MODE DEMO: contoh data dari dokumentasi API, bukan status terkini"}
     if fetched_at is None:
-        return {"kode": "merah", "teks": "Data belum tersedia. Buka magma.esdm.go.id"}
+        return {"kode": "merah", "teks": "Status belum bisa diambil dari MAGMA. Buka magma.esdm.go.id"}
     menit = (time.time() - fetched_at) / 60
     if menit <= 30:
         return {"kode": "hijau", "teks": f"Diperbarui {int(menit)} menit lalu"}
@@ -64,9 +62,15 @@ def _var_map():
     return out, var_at
 
 
+GUNUNG_KOORDINAT = _load("gunung_koordinat.json")["data"]
+
+
 def daftar_gunung():
+    """Status dari cache MAGMA API. Bila belum pernah berhasil diambil, hanya nama dan lokasi (level None)."""
     vl, at = store.get("volcano_list")
     vl = vl.get("data", vl) if isinstance(vl, dict) else (vl or [])
+    if not vl:
+        vl, at = GUNUNG_KOORDINAT, None
     out = []
     for g in vl:
         lvl = g.get("ga_status")
@@ -79,7 +83,7 @@ def daftar_gunung():
             "kabupaten": g.get("ga_kab_gapi"),
             "provinsi": g.get("ga_prov_gapi"),
             "level": lvl,
-            "status": LEVEL_LABEL.get(lvl, "Tidak diketahui"),
+            "status": LEVEL_LABEL.get(lvl, "Status belum tersedia"),
             "sejak": (g.get("since") or {}).get("date"),
             "has_vona": g.get("has_vona"),
         })
@@ -207,22 +211,29 @@ async def geologi_resmi(lat: float, lon: float):
     }
 
 
+_LOC: dict = {}
+
+
 async def cek_titik(lat: float, lon: float):
-    key = f"loc:{lat:.3f},{lon:.3f}"
-    cached, cat = store.get(key)
-    contoh = False
-    if cached and cat and time.time() - cat < 86400 and magma.is_live():
+    # Hasil per titik hanya di memori (koordinat warga tidak ditulis ke disk), berlaku 24 jam.
+    key = (round(lat, 3), round(lon, 3))
+    cached, cat = _LOC.get(key, (None, None))
+    if cached and time.time() - cat < 86400:
         loc = cached
     else:
-        loc, contoh = await magma.my_location(round(lat, 5), round(lon, 5))
-        if magma.is_live():
-            store.put(key, loc)
+        try:
+            loc = await magma.my_location(round(lat, 5), round(lon, 5))
+            if len(_LOC) > 5000:
+                _LOC.clear()
+            _LOC[key] = (loc, time.time())
+        except Exception:  # zona utama tetap dari peta vektor PVMBG (WMS)
+            loc = cached
     d = (loc or {}).get("data") or {}
     vol = d.get("volcano")
     gunung, _ = daftar_gunung()
     # Pilih gunung: jika titik di KRB, pakai gunung KRB tsb; jika tidak, gunung terdekat.
     target = None
-    if vol and vol.get("namobj") and not contoh:
+    if vol and vol.get("namobj"):
         nm = vol["namobj"].strip().lower()
         target = next((g for g in gunung if (g["nama"] or "").lower() == nm), None)
     jarak_semua = sorted(
@@ -237,7 +248,6 @@ async def cek_titik(lat: float, lon: float):
     zr = await zona_resmi(lat, lon)
     return {
         "zona_resmi": zr,
-        "contoh_respons": contoh,
         "provinsi": d.get("provinsi"),
         "kab_kota": d.get("kab_kota"),
         "krb": {
@@ -314,6 +324,10 @@ def naskah(kode: str):
     d = detail_gunung(kode)
     if not d:
         return None
+    if d["level"] is None:  # jangan membacakan naskah tanpa data resmi
+        return {"teks": f"Status Gunung {d['nama']} belum bisa diambil dari MAGMA saat ini. "
+                        "Cek magma.esdm.go.id atau tanyakan ke BPBD setempat. Ini bukan peringatan resmi.",
+                "rekomendasi_asli": None, "badge": d["badge"]}
     teks = TEMPLATE_NASKAH.format(
         nama=d["nama"],
         status=d["status"],

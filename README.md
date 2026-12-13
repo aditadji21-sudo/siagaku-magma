@@ -1,19 +1,27 @@
-# SiagaKu (prototype lokal)
+# SiagaKu
 
 Info gunung api per lokasi dari MAGMA API (PVMBG). Bukan kanal peringatan resmi.
 
-## Jalankan
+## Jalankan (lokal)
     pip install -r requirements.txt
-    npm install            # Leaflet (BSD-2) disajikan lokal, tanpa CDN
-    copy .env.example .env # lalu isi (lihat bawah)
     python -m uvicorn backend.app:app --port 8000 --no-access-log   # tanpa access log: koordinat tidak tercatat
-    python -m pytest -q tests                                     # test kepatuhan aturan
+    python -m pytest -q tests                                     # test kepatuhan aturan (DB sementara, tanpa memanggil MAGMA)
 Buka http://localhost:8000 · Papan desa: http://localhost:8000/papan/SMR
+Leaflet (BSD-2) sudah disertakan di frontend/vendor/leaflet, tanpa CDN dan tanpa npm.
 
-## .env
-- MAGMA_MODE=mock  -> contoh data dari dokumentasi Postman (banner MODE DEMO)
-- MAGMA_MODE=live  -> isi MAGMA_BASE_URL, MAGMA_APP_ID, MAGMA_SECRET_KEY
-Kredensial hanya di .env (sudah di .gitignore). Jangan commit, jangan kirim ke grup.
+## Kredensial MAGMA
+Isi di .env (lokal) atau environment variable platform (deploy): MAGMA_BASE_URL, MAGMA_APP_ID, MAGMA_SECRET_KEY.
+Jangan commit, jangan kirim ke grup. Tidak ada mode demo: bila kredensial kosong atau MAGMA tidak bisa dihubungi,
+web menulis "Status belum bisa diambil dari MAGMA" dan Papan tidak membacakan naskah. Zona, bahaya geologi,
+peta KRB, dan arah pengungsian tetap jalan (dari WMS publik PVMBG dan peta KRB resmi).
+Cek: GET /health -> magma_terhubung, cache_age_s.
+
+## Deploy (Docker)
+    docker build -t siagaku .
+    docker run -p 8000:8000 -e MAGMA_BASE_URL=... -e MAGMA_APP_ID=... -e MAGMA_SECRET_KEY=... siagaku
+Platform yang membaca Dockerfile (Render, Railway, Fly.io, dll.) cukup diarahkan ke repo ini; isi tiga variabel di atas
+di menu environment platform. Wajib HTTPS (service worker/offline dan "Pakai lokasi saya" hanya jalan di HTTPS).
+Cache (backend/data/cache.db, cache_tiles/) dibuat otomatis; di platform tanpa disk tetap, cache kosong lagi setiap restart.
 
 ## Aturan yang dijaga
 - Status & rekomendasi dikutip utuh; atribusi "MAGMA Indonesia, PVMBG" + tanggal laporan di setiap kartu.

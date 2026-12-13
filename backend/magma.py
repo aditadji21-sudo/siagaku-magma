@@ -1,9 +1,9 @@
 """Klien MAGMA API.
 
-Dua mode (lihat .env):
-- MAGMA_MODE=mock : memakai contoh respons dari dokumentasi Postman resmi (folder fixtures/).
-                    Bukan status terkini. UI menampilkan banner MODE DEMO.
-- MAGMA_MODE=live : memanggil MAGMA API asli dengan app_id/secret_key dari .env (hanya di server).
+Selalu memanggil MAGMA API asli dengan MAGMA_BASE_URL, MAGMA_APP_ID, MAGMA_SECRET_KEY dari .env (hanya di server).
+Tidak ada data contoh di aplikasi: bila kredensial belum diisi atau MAGMA tidak bisa dihubungi,
+aplikasi menulis "belum tersedia" dan memakai cache lama dengan label waktu (Ket. Teknis 8.4).
+Folder fixtures/ hanya dipakai oleh test.
 
 Aturan yang dijaga di sini:
 - Token hanya di server, login maksimal 1x/jam (token disimpan dan dipakai ulang).
@@ -24,7 +24,6 @@ from . import store
 log = logging.getLogger("magma")
 FIXTURES = Path(__file__).parent / "fixtures"
 
-MODE = os.getenv("MAGMA_MODE", "mock").strip().lower()
 BASE = os.getenv("MAGMA_BASE_URL", "").rstrip("/")
 APP_ID = os.getenv("MAGMA_APP_ID", "")
 SECRET = os.getenv("MAGMA_SECRET_KEY", "")
@@ -40,10 +39,12 @@ class MagmaError(Exception):
 
 
 def is_live() -> bool:
-    return MODE == "live"
+    """True bila kredensial MAGMA lengkap sehingga data bisa diambil."""
+    return bool(BASE and APP_ID and SECRET)
 
 
 def fixture(name: str):
+    """Contoh respons dari dokumentasi Postman. HANYA untuk test, tidak pernah disajikan ke pengguna."""
     with open(FIXTURES / name, encoding="utf-8") as f:
         return json.load(f)
 
@@ -102,11 +103,9 @@ async def get_v2(path: str, params: dict | None = None):
 
 async def my_location(lat: float, lng: float):
     """Geospatial API (tanpa token). Live: dipanggil per titik lalu di-cache 24 jam."""
-    if not is_live():
-        return fixture("my_location.json"), True
     if not BASE:
         raise MagmaError("MAGMA_BASE_URL belum diisi")
     async with httpx.AsyncClient(timeout=15) as client:
         r = await client.get(f"{BASE}/api/public/geohazard/my-location", params={"lat": lat, "lng": lng})
         r.raise_for_status()
-        return r.json(), False
+        return r.json()

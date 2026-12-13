@@ -1,7 +1,7 @@
 """Test kepatuhan aturan (PRD v0.3 bagian 12). Jalankan: python -m pytest -q tests"""
 from fastapi.testclient import TestClient
 
-from backend import domain, magma
+from backend import domain, magma, store
 from backend.app import app
 
 client = TestClient(app)
@@ -14,10 +14,9 @@ def _semua_gunung():
 
 def test_status_sama_dengan_sumber():
     """Status consistency check: level di aplikasi = level di data MAGMA (cache/fixture)."""
-    sumber = {g["ga_code"]: g["ga_status"] for g in magma.fixture("volcano_list.json")} if not magma.is_live() else None
+    sumber = {g["ga_code"]: g["ga_status"] for g in magma.fixture("volcano_list.json")}
     for g in _semua_gunung():
-        if sumber is not None:
-            assert g["level"] == sumber[g["kode"]], g["kode"]
+        assert g["level"] == sumber[g["kode"]], g["kode"]
         assert g["status"] == domain.LEVEL_LABEL[g["level"]]
 
 
@@ -39,7 +38,7 @@ def test_atribusi_dan_badge():
     with client:
         d = client.get("/api/gunung/SMR").json()
         assert "MAGMA Indonesia, PVMBG" in d["atribusi"]
-        assert d["badge"]["kode"] in {"hijau", "kuning", "merah", "demo"}
+        assert d["badge"]["kode"] in {"hijau", "kuning", "merah"}
 
 
 def test_cek_titik_tidak_menyatakan_aman():
@@ -120,3 +119,13 @@ def test_lewotobi_tercakup_dan_kawah_cocok():
     assert any(p["kode"] == "LWK" for p in domain.peta_krb_di_titik(lat, lon))
     a = domain.arah_ungsi(-8.56, 122.74)
     assert a["lokasi_terdekat"] and all(f["properties"]["id"].startswith("LWK") for f in a["lokasi_terdekat"])
+
+
+def test_tanpa_data_magma_tidak_ada_status_palsu(monkeypatch):
+    """Bila status belum pernah berhasil diambil: lokasi gunung tetap ada, level kosong, badge merah."""
+    asli = store.get
+    monkeypatch.setattr(store, "get", lambda k: (None, None) if k == "volcano_list" else asli(k))
+    data, at = domain.daftar_gunung()
+    assert data and at is None
+    assert all(g["level"] is None and g["status"] == "Status belum tersedia" for g in data)
+    assert domain.badge(at)["kode"] == "merah"

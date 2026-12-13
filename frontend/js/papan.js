@@ -15,10 +15,9 @@
   function setBadge(k, teks) { const b = $("#badge"); b.className = "badge " + (k || ""); b.textContent = teks; }
 
   function tampil(d) {
-    $("#demo").hidden = d.badge?.kode !== "demo";
     $("#nama").textContent = `Gunung ${d.nama}`;
     $("#level").textContent = d.status;
-    $("#level").className = `lv l${d.level}`;
+    $("#level").className = `lv l${d.level || 0}`;
     $("#sejak").textContent = d.sejak ? `berlaku sejak ${d.sejak}` : "";
     $("#rek").textContent = d.rekomendasi ? `"${d.rekomendasi.trim()}"` : "Rekomendasi belum tersedia.";
     $("#laporan").textContent = d.tanggal_laporan ? `laporan ${d.tanggal_laporan}` : "";

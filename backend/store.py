@@ -1,11 +1,12 @@
 """Cache SQLite sederhana: setiap data disimpan bersama waktu ambil (fetched_at)."""
 import json
+import os
 import sqlite3
 import threading
 import time
 from pathlib import Path
 
-DB_PATH = Path(__file__).parent / "data" / "cache.db"
+DB_PATH = Path(os.getenv("SIAGAKU_DB") or Path(__file__).parent / "data" / "cache.db")
 _lock = threading.Lock()
 
 
