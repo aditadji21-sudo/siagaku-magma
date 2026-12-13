@@ -157,9 +157,10 @@ select.pick:focus { border-color: var(--action); box-shadow: 0 0 0 3px color-mix
 }
 
 /* ---------- beranda: peta + panel ---------- */
-.view-map { position: relative; height: calc(100svh - var(--nav)); min-height: 480px; }
+.view-map { position: relative; height: calc(100svh - var(--nav)); min-height: 480px;
+  isolation: isolate; }  /* z-index Leaflet (400-1000) dan rail (1001) tetap di dalam area peta, tidak menutupi menu header */
 #bigmap { position: absolute; inset: 0; }
-.leaflet-container { font-family: var(--font-text); background: #e8e6e1; }
+.leaflet-container { font-family: var(--font-text); background: #e8e6e1; isolation: isolate; }  /* peta kecil di halaman lain: sama */
 .leaflet-container a { color: var(--ink); }
 .leaflet-container a.btn--primary { color: var(--action-ink); }
 .leaflet-popup-content-wrapper { border-radius: var(--r-md); }
