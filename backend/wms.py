@@ -28,7 +28,7 @@ LAYER = {  # nama di SiagaKu -> nama layer resmi (dikutip dari pesan panitia)
 
 
 def bulan_ini():
-    t = time.localtime()
+    t = time.gmtime(time.time() + 7 * 3600)  # bulan menurut WIB, bukan UTC server
     return t.tm_year, t.tm_mon
 
 

@@ -163,7 +163,7 @@ def _png(data, fetched, basi):
     return Response(data, media_type="image/png", headers={
         "Cache-Control": "public, max-age=3600",
         "X-Sumber": "MAGMA Indonesia, PVMBG (WMS pmbgi)",
-        "X-Diambil": time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(fetched)),
+        "X-Diambil": time.strftime("%Y-%m-%dT%H:%M:%S+07:00", domain.wib(fetched)),
         "X-Basi": "1" if basi else "0"})
 
 

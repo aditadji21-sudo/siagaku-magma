@@ -11,6 +11,20 @@ from pathlib import Path
 
 from . import magma, runtime, store
 
+
+# Server (Cloudflare Workers) berjalan di UTC; time.localtime() di sana = UTC, bukan WIB.
+# Semua jam yang ditampilkan ke warga dihitung eksplisit di WIB (UTC+7, tanpa musim panas).
+WIB_DETIK = 7 * 3600
+
+
+def wib(t: float) -> time.struct_time:
+    return time.gmtime(t + WIB_DETIK)
+
+
+def jam_wib(t: float) -> str:
+    """Epoch detik -> "2026-12-13 17:20" dalam WIB (frontend menambahkan label "WIB")."""
+    return time.strftime("%Y-%m-%d %H:%M", wib(t))
+
 DATA = Path(__file__).parent / "data"
 ATRIBUSI = "Sumber: MAGMA Indonesia, PVMBG. Bukan kanal peringatan resmi."
 LEVEL_LABEL = {1: "Level I (Normal)", 2: "Level II (Waspada)", 3: "Level III (Siaga)", 4: "Level IV (Awas)"}
@@ -160,7 +174,7 @@ async def zona_resmi(lat: float, lon: float):
         "krb": zona,
         "zona_rekomendasi": zrek,
         "sumber": "MAGMA Indonesia, PVMBG — layanan peta WMS publik (pmbgi:KRB_GA_2023_KSP, pmbgi:ga_rek)",
-        "diambil": time.strftime("%Y-%m-%d %H:%M", time.localtime(max(t for t in (t1, t2) if t))),
+        "diambil": jam_wib(max(t for t in (t1, t2) if t)),
     }
 
 
@@ -208,7 +222,7 @@ async def geologi_resmi(lat: float, lon: float):
         "tsunami": {"kelas": t.get("unsur"), "tahun_peta": t.get("tahun"), **ket(t)} if t else None,
         "gagal": [n for n, v in (("gerakan tanah", zk), ("prakiraan", pk), ("gempa", gb), ("tsunami", ts)) if v is None],
         "sumber": "MAGMA Indonesia, PVMBG — layanan peta WMS publik (zkgt_indonesia, prakiraan bulanan, krb_gempa_bumi_indonesia, krb_tsunami_indonesia)",
-        "diambil": time.strftime("%Y-%m-%d %H:%M", time.localtime(max(waktu))) if waktu else None,
+        "diambil": jam_wib(max(waktu)) if waktu else None,
     }
 
 
